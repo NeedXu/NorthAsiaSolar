@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "mode": "live",
-  "attemptedAt": "2026-11-28T00:57:28.108358+00:00",
+  "attemptedAt": "2026-11-29T00:49:44.401625+00:00",
   "lastSuccessAt": "2026-11-16T01:03:35.681620+00:00",
   "status": "partial",
   "sources": [
@@ -25,7 +25,7 @@
       "name": "韩国政府政策简报（光伏检索）",
       "url": "https://www.korea.kr/news/policyNewsList.do?srchWord=%ED%83%9C%EC%96%91%EA%B4%91",
       "state": "ok",
-      "matched": 6,
+      "matched": 5,
       "language": "ko",
       "sourceType": "government"
     },
@@ -89,7 +89,7 @@
       "name": "台湾科技新报",
       "url": "https://technews.tw/feed/",
       "state": "ok",
-      "matched": 1,
+      "matched": 0,
       "language": "zh-Hant",
       "sourceType": "media"
     },
@@ -105,7 +105,7 @@
       "name": "隆基日本官方",
       "url": "https://www.longi.com/jp/news/",
       "state": "ok",
-      "matched": 4,
+      "matched": 3,
       "language": "ja",
       "sourceType": "company"
     },
@@ -121,7 +121,7 @@
       "name": "PV magazine（补充）",
       "url": "https://www.pv-magazine.com/feed/",
       "state": "ok",
-      "matched": 1,
+      "matched": 2,
       "language": "en",
       "sourceType": "media"
     },
@@ -135,6 +135,39 @@
     }
   ],
   "items": [
+    {
+      "id": "139331a23ccc30c778593edc",
+      "market": "韩国",
+      "title": "新型优化太阳能卫星的Perovskite-Silicon tandem 太阳能电池",
+      "originalTitle": "New model optimizes perovskite-silicon tandem solar cells for satellites",
+      "date": "2026-11-28",
+      "publishedAt": "2026-11-28T09:33:00+00:00",
+      "topic": "市场趋势",
+      "priority": "中",
+      "source": "PV magazine（补充）",
+      "url": "https://www.pv-magazine.com/2026/11/28/new-model-optimizes-perovskite-silicon-tandem-solar-cells-for-satellites/",
+      "summary": "韩国Yonsei大学领导的团队已经开发了一项新的光学和热模拟框架,以优化太阳能电池对卫星发电系统的Perovskite-Silicon tandem。",
+      "originalSummary": "team led by South Korea’s Yonsei University has developed a novel optical and thermal simulation framework to optimize perovskite-silicon tandem solar cells for satellite power systems.",
+      "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
+      "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
+      "watch": "核对合作对象、MOU与正式合同的区别、项目容量、供货方和实际投运日期；产品发布另查功率、认证、质保与本地准入。",
+      "tech": "钙钛矿叠层",
+      "dataKind": "live",
+      "analysisKind": "evidence-cues",
+      "language": "en",
+      "sourceType": "media",
+      "jurisdiction": "地域适用性待复核",
+      "marketBasis": "正文明确提及市场",
+      "eventType": "市场/企业动态",
+      "policyDirection": "未判定",
+      "policyStage": "法规效力/执行阶段待核实",
+      "evidence": [],
+      "articleRead": true,
+      "translationStatus": "translated",
+      "collectedAt": "2026-11-29T00:49:44.401625+00:00",
+      "translationProvider": "M2M100-418M 本地开源机译",
+      "translatedAt": "2026-11-29T00:52:11.323123+00:00"
+    },
     {
       "id": "a787684b9ff89375dd05487b",
       "market": "日本",
@@ -164,7 +197,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-11-28T00:57:28.108358+00:00",
+      "collectedAt": "2026-11-29T00:49:44.401625+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-28T00:59:26.167825+00:00"
     },
@@ -203,7 +236,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-11-28T00:57:28.108358+00:00",
+      "collectedAt": "2026-11-29T00:49:44.401625+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-28T00:59:18.007920+00:00"
     },
@@ -236,7 +269,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-11-28T00:57:28.108358+00:00",
+      "collectedAt": "2026-11-29T00:49:44.401625+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-28T00:59:23.658019+00:00"
     },
@@ -314,7 +347,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-11-28T00:57:28.108358+00:00",
+      "collectedAt": "2026-11-29T00:49:44.401625+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-28T00:59:30.664904+00:00"
     },
@@ -347,7 +380,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-11-28T00:57:28.108358+00:00",
+      "collectedAt": "2026-11-29T00:49:44.401625+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-28T00:59:33.597024+00:00"
     },
@@ -458,7 +491,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-11-28T00:57:28.108358+00:00",
+      "collectedAt": "2026-11-29T00:49:44.401625+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-28T00:59:52.803544+00:00"
     },
@@ -497,7 +530,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-11-28T00:57:28.108358+00:00",
+      "collectedAt": "2026-11-29T00:49:44.401625+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-28T00:59:14.797058+00:00"
@@ -720,22 +753,22 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-11-28T00:57:28.108358+00:00",
+      "collectedAt": "2026-11-29T00:49:44.401625+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-28T00:59:43.870525+00:00"
     },
     {
-      "id": "2a9264e16d69974b25fd14e7",
+      "id": "366c4ccabbff7e4b954b7d4e",
       "market": "日本",
-      "title": "天合光能连续12个季度被评为彭博新能源财经一级储能制造商",
+      "title": "特里娜存储将连续12季度成为BloombergNEF的“能源存储层1”能源存储厂",
       "originalTitle": "トリナ・ストレージ、12四半期連続で BloombergNEFの「Energy Storage Tier 1」エネルギー貯蔵メーカーに選出",
       "date": "2026-11-25",
       "publishedAt": "2026-11-25T08:32:50+00:00",
       "topic": "竞争动态",
       "priority": "中",
       "source": "天合光能日本官方",
-      "url": "https://www.trinasolar.com/jp/%E3%83%88%E3%83%AA%E3%83%8A%E3%82%B9%E3%83%88%E3%83%AC%E3%83%BC%E3%82%B812%E5%9B%9B%E5%8D%8A%E6%9C%9F%E9%80%A3%E7%B6%9A%E3%81%A7-BloombergNEF%E3%81%AEEnergy-Storage-Tier-1%E3%82%A8%E3%83%8D%E3%83%AB%E3%82%AE%E3%83%BC%E8%B2%AF%E8%94%B5%E3%83%A1%E3%83%BC%E3%82%AB%E3%83%BC%E3%81%AB%E9%81%B8%E5%87%BA/",
-      "summary": "tschland / Schweiz/ Österreich France / Suisse / Belgique España Italia Polska NA America LAC América Latina Brasil 关于天合光能组件 储能暂停",
+      "url": "https://www.trinasolar.com/jp/%e3%83%88%e3%83%aa%e3%83%8a%e3%82%b9%e3%83%88%e3%83%ac%e3%83%bc%e3%82%b812%e5%9b%9b%e5%8d%8a%e6%9c%9f%e9%80%a3%e7%b6%9a%e3%81%a7-BloombergNEF%e3%81%aeEnergy-Storage-Tier-1%e3%82%a8%e3%83%8d%e3%83%ab%e3%82%ae%e3%83%bc%e8%b2%af%e8%94%b5%e3%83%a1%e3%83%bc%e3%82%ab%e3%83%bc%e3%81%ab%e9%81%b8%e5%87%ba/",
+      "summary": "tschland / Schweiz / Österreich France / Suisse / Belgique España Italia Polska NA America LAC América Latina Brasil 关于 特里纳太阳能 模块 电源 电源 电源 电源",
       "originalSummary": "tschland / Schweiz/ Österreich France / Suisse / Belgique España Italia Polska NA America LAC América Latina Brasil トリナ・ソーラーについて モジュール 蓄電 サステナビリティ パートナーリソース トリナ・ソーラーについて 企業概要 技術革新 品質 ニュース ダウンロード モジュール Vertex Nシリーズ Vertex S+シリーズ 蓄電 大型産業用蓄電池 住宅蓄電池システム サステナビリティ 環境 社会 ガバナンス 方針およびレポート パートナーリソース ダウンロード 太陽光発電用語集 お問い合わせ Select region / language Globa",
       "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
       "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
@@ -753,9 +786,9 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-11-28T00:57:28.108358+00:00",
-      "translationProvider": "Google 网页机译（未经人工校核）",
-      "translatedAt": "2026-11-26T01:00:06.352475+00:00"
+      "collectedAt": "2026-11-29T00:49:44.401625+00:00",
+      "translationProvider": "M2M100-418M 本地开源机译",
+      "translatedAt": "2026-11-29T00:52:18.791456+00:00"
     },
     {
       "id": "62ee2311e3d5fd89d6c5f0c9",
@@ -969,7 +1002,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-11-28T00:57:28.108358+00:00",
+      "collectedAt": "2026-11-29T00:49:44.401625+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-26T01:00:22.643932+00:00"
     },
@@ -1164,7 +1197,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-11-28T00:57:28.108358+00:00",
+      "collectedAt": "2026-11-29T00:49:44.401625+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-21T00:56:03.033951+00:00"
@@ -1237,7 +1270,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-11-28T00:57:28.108358+00:00",
+      "collectedAt": "2026-11-29T00:49:44.401625+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-21T00:56:20.158189+00:00"
     },
@@ -1914,7 +1947,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-11-28T00:57:28.108358+00:00",
+      "collectedAt": "2026-11-29T00:49:44.401625+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-21T00:56:28.226977+00:00"
     },
@@ -1980,7 +2013,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-11-28T00:57:28.108358+00:00",
+      "collectedAt": "2026-11-29T00:49:44.401625+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-21T00:56:33.442180+00:00"
     },
@@ -2097,7 +2130,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-11-28T00:57:28.108358+00:00",
+      "collectedAt": "2026-11-29T00:49:44.401625+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-15T00:48:36.020342+00:00"
     },
@@ -2350,7 +2383,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-11-28T00:57:28.108358+00:00",
+      "collectedAt": "2026-11-29T00:49:44.401625+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-12T00:58:31.248705+00:00"
     },
@@ -2461,7 +2494,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-11-28T00:57:28.108358+00:00",
+      "collectedAt": "2026-11-29T00:49:44.401625+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-14T00:47:50.386678+00:00"
     },
@@ -2572,7 +2605,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-11-28T00:57:28.108358+00:00",
+      "collectedAt": "2026-11-29T00:49:44.401625+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-10T00:47:44.930862+00:00"
     },
@@ -3118,7 +3151,7 @@
       "collectedAt": "2026-11-09T00:47:14.595159+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-11-28T01:00:43.954396+00:00"
+      "translatedAt": "2026-11-29T00:52:04.331633+00:00"
     },
     {
       "id": "01996e8c12d8548b3e10a1f6",
@@ -3221,7 +3254,7 @@
       "evidence": [],
       "articleRead": false,
       "translationStatus": "translated",
-      "collectedAt": "2026-11-28T00:57:28.108358+00:00",
+      "collectedAt": "2026-11-29T00:49:44.401625+00:00",
       "datePrecision": "day",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-04T12:42:43.281521+00:00"
@@ -3571,7 +3604,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-11-28T00:57:28.108358+00:00",
+      "collectedAt": "2026-11-29T00:49:44.401625+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-04T12:27:09.963540+00:00"
@@ -3616,7 +3649,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-11-28T00:57:28.108358+00:00",
+      "collectedAt": "2026-11-29T00:49:44.401625+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-04T12:27:15.852513+00:00"
@@ -3729,7 +3762,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-11-23T00:51:41.483597+00:00",
+      "collectedAt": "2026-11-29T00:49:44.401625+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-07T00:46:47.799702+00:00"
     },
@@ -3755,7 +3788,7 @@
       "originalSummary": "South Korea’s Ministry of Climate, Energy and Environment (MCEE) has unveiled its KRW1,000 trillion (US$747 billion) Korean Green Transformation (K-GX) industrial strategy.",
       "translationStatus": "translated",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-11-28T01:00:57.411502+00:00"
+      "translatedAt": "2026-11-29T00:52:25.039579+00:00"
     },
     {
       "id": "ecd33be5da742c15ff9a7d34",
@@ -3792,7 +3825,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-11-28T00:57:28.108358+00:00",
+      "collectedAt": "2026-11-29T00:49:44.401625+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-04T12:27:23.345332+00:00"
@@ -3865,7 +3898,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-11-28T00:57:28.108358+00:00",
+      "collectedAt": "2026-11-29T00:49:44.401625+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-04T12:16:26.695227+00:00"
@@ -3899,7 +3932,7 @@
       "evidence": [],
       "articleRead": false,
       "translationStatus": "translated",
-      "collectedAt": "2026-11-28T00:57:28.108358+00:00",
+      "collectedAt": "2026-11-29T00:49:44.401625+00:00",
       "datePrecision": "day",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-04T12:37:36.031964+00:00"
@@ -3933,7 +3966,7 @@
       "evidence": [],
       "articleRead": false,
       "translationStatus": "translated",
-      "collectedAt": "2026-11-28T00:57:28.108358+00:00",
+      "collectedAt": "2026-11-29T00:49:44.401625+00:00",
       "datePrecision": "day",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-04T12:37:40.881409+00:00"
@@ -4012,7 +4045,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-11-23T00:51:41.483597+00:00",
+      "collectedAt": "2026-11-29T00:49:44.401625+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-07T00:46:56.226146+00:00"
     },
@@ -4124,8 +4157,8 @@
   ],
   "translation": {
     "status": "partial",
-    "at": "2026-11-28T00:59:12.133595+00:00",
-    "translatedThisRun": 18,
+    "at": "2026-11-29T00:51:42.514462+00:00",
+    "translatedThisRun": 4,
     "remaining": 1,
     "validationFailures": 1,
     "error": null,
