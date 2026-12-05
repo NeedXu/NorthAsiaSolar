@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "mode": "live",
-  "attemptedAt": "2026-12-04T02:00:32.969145+00:00",
+  "attemptedAt": "2026-12-05T01:03:42.955459+00:00",
   "lastSuccessAt": "2026-11-16T01:03:35.681620+00:00",
   "status": "partial",
   "sources": [
@@ -25,7 +25,7 @@
       "name": "韩国政府政策简报（光伏检索）",
       "url": "https://www.korea.kr/news/policyNewsList.do?srchWord=%ED%83%9C%EC%96%91%EA%B4%91",
       "state": "ok",
-      "matched": 7,
+      "matched": 8,
       "language": "ko",
       "sourceType": "government"
     },
@@ -81,7 +81,7 @@
       "name": "韩国能源日报",
       "url": "https://www.energydaily.co.kr/rss/allArticle.xml",
       "state": "ok",
-      "matched": 0,
+      "matched": 1,
       "language": "ko",
       "sourceType": "media"
     },
@@ -97,7 +97,7 @@
       "name": "天合光能日本官方",
       "url": "https://www.trinasolar.com/jp/feed/",
       "state": "ok",
-      "matched": 3,
+      "matched": 4,
       "language": "ja",
       "sourceType": "company"
     },
@@ -135,6 +135,150 @@
     }
   ],
   "items": [
+    {
+      "id": "18f1e0ca80a1ac56b5244316",
+      "market": "韩国",
+      "title": "韩国将在 2027 年气候预算中为电网存储和太阳能提供资金",
+      "originalTitle": "South Korea to fund grid storage and solar in 2027 climate budget",
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T13:45:00+00:00",
+      "topic": "市场趋势",
+      "priority": "中",
+      "source": "PV magazine（补充）",
+      "url": "https://www.pv-magazine.com/2026/12/04/south-korea-to-fund-grid-storage-and-solar-in-2027-climate-budget/",
+      "summary": "太阳能支持 为了实现到 2030 年可再生能源发电量 100 吉瓦的目标，该部表示将大幅扩大对可再生能源的融资和部署支持。",
+      "originalSummary": "Solar support To reach its target of 100 GW of renewables by 2030 , the ministry said it will significantly expand financing and deployment support for renewable energy.",
+      "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
+      "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
+      "watch": "核对合作对象、MOU与正式合同的区别、项目容量、供货方和实际投运日期；产品发布另查功率、认证、质保与本地准入。",
+      "tech": "住宅屋顶组件",
+      "dataKind": "live",
+      "analysisKind": "evidence-cues",
+      "language": "en",
+      "sourceType": "media",
+      "jurisdiction": "地域适用性待复核",
+      "marketBasis": "正文明确提及市场",
+      "eventType": "市场/企业动态",
+      "policyDirection": "未判定",
+      "policyStage": "法规效力/执行阶段待核实",
+      "evidence": [],
+      "articleRead": true,
+      "translationStatus": "translated",
+      "collectedAt": "2026-12-05T01:03:42.955459+00:00",
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-05T01:05:37.440160+00:00"
+    },
+    {
+      "id": "be70726aefe5d9beaed6e5f0",
+      "market": "韩国",
+      "title": "KETI开发废旧太阳能组件资源回收技术...成功回收99.8%材料",
+      "originalTitle": "KETI, 폐태양광 모듈 자원순환 기술 개발… 소재 99.8% 회수 성공",
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T05:25:53+00:00",
+      "topic": "竞争动态",
+      "priority": "中",
+      "source": "韩国 Industry News",
+      "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=90862",
+      "summary": "[行业新闻记者 Jeong Han-kyo] 随着太阳能发电厂的扩建以及过期太阳能组件的处理和回收成为行业面临的重大挑战，国内研究人员正在致力于从组件制造阶段进行再处理。",
+      "originalSummary": "[인더스트리뉴스 정한교 기자] 태양광발전소 보급 확대와 함께 수명을 다한 태양광 모듈의 처리 및 재활용이 산업계의 주요 과제로 떠오른 가운데, 국내 연구진이 모듈 제조 단계부터 재활용을 고려한 새로운 구조와 고속 소재 분리 기술을 개발했다.",
+      "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
+      "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
+      "watch": "核对合作对象、MOU与正式合同的区别、项目容量、供货方和实际投运日期；产品发布另查功率、认证、质保与本地准入。",
+      "tech": "未分类",
+      "dataKind": "live",
+      "analysisKind": "evidence-cues",
+      "language": "ko",
+      "sourceType": "media",
+      "jurisdiction": "地域适用性待复核",
+      "marketBasis": "正文明确提及市场",
+      "eventType": "合作/供货",
+      "policyDirection": "未判定",
+      "policyStage": "法规效力/执行阶段待核实",
+      "evidence": [
+        {
+          "label": "项目/合作/产品原文线索",
+          "original": "KETI 박노창 스마트에너지연구본부장은 “이번 성과와 더불어 재생 가능한 소재와 관련 제조 기술 개발을 확대함은 물론, 산업계와의 협력을 넓혀 지속가능한 태양광 산업 생태계 조성에 기여하겠다”라고 밝혔다.",
+          "chinese": "KETI智能能源研究部负责人Nochang Park表示：“凭借这一成果，我们不仅将扩大可再生材料及相关制造技术的开发，还将扩大与业界的合作，打造可持续的太阳能产业生态系统。"
+        }
+      ],
+      "articleRead": true,
+      "translationStatus": "translated",
+      "collectedAt": "2026-12-05T01:03:42.955459+00:00",
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-05T01:05:46.854537+00:00"
+    },
+    {
+      "id": "bd8c98754e49a3131f187592",
+      "market": "韩国",
+      "title": "韩国南方电力公司利用“细雾”创新太阳能发电效率……现有设施发电量增加20%的挑战",
+      "originalTitle": "남부발전, ‘미세 안개’로 태양광 발전효율 혁신…기존 설비 발전량 20% 향상 도전",
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T04:32:33+00:00",
+      "topic": "技术创新",
+      "priority": "中",
+      "source": "韩国能源日报",
+      "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=205822",
+      "summary": "研发完成后将建成的太阳能组件FOG Master (SFM-50) - AI实施的鸟瞰图[韩国南方电力公司提供] [能源日报记者宋秉勋]",
+      "originalSummary": "연구개발 후 구축될 태양광 모듈 포그 마스터(Solar Module FOG Master: SFM-50)- AI 구현 조감 이미지[한국남부발전 제공] [에너지데일리 송병훈 기자 ] 한국남부발전이 기후변화에 따른 태양광 발전설비의 고온 성능 저하 문제를 해결하기 위해 미세 안개의 증발잠열과 스마트 제어기술을 결합한 차세대 냉각시스템 개발에 나섰다.",
+      "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
+      "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
+      "watch": "核对合作对象、MOU与正式合同的区别、项目容量、供货方和实际投运日期；产品发布另查功率、认证、质保与本地准入。",
+      "tech": "未分类",
+      "dataKind": "live",
+      "analysisKind": "evidence-cues",
+      "language": "ko",
+      "sourceType": "media",
+      "jurisdiction": "地域适用性待复核",
+      "marketBasis": "正文明确提及市场",
+      "eventType": "市场/企业动态",
+      "policyDirection": "未判定",
+      "policyStage": "法规效力/执行阶段待核实",
+      "evidence": [],
+      "articleRead": true,
+      "translationStatus": "translated",
+      "collectedAt": "2026-12-05T01:03:42.955459+00:00",
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-05T01:05:54.376027+00:00"
+    },
+    {
+      "id": "412c9b8121586d32ec9b0ce7",
+      "market": "日本",
+      "title": "天合光能发布日文版《2025年ESG报告》",
+      "originalTitle": "トリナ・ソーラー 「2025年 ESGレポート」日本語版を公開",
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T03:56:04+00:00",
+      "topic": "竞争动态",
+      "priority": "中",
+      "source": "天合光能日本官方",
+      "url": "https://www.trinasolar.com/jp/%e3%83%88%e3%83%aa%e3%83%8a%e3%82%bd%e3%83%bc%e3%83%a9%e3%83%bc-2025%e5%b9%b4-ESG%e3%83%ac%e3%83%9d%e3%83%bc%e3%83%88%e6%97%a5%e6%9c%ac%e8%aa%9e%e7%89%88%e3%82%92%e5%85%ac%e9%96%8b/",
+      "summary": "tschland / Schweiz/ Österreich France / Suisse / Belgique España Italia Polska NA America LAC América Latina Brasil 关于天合光能组件 储能暂停",
+      "originalSummary": "tschland / Schweiz/ Österreich France / Suisse / Belgique España Italia Polska NA America LAC América Latina Brasil トリナ・ソーラーについて モジュール 蓄電 サステナビリティ パートナーリソース トリナ・ソーラーについて 企業概要 技術革新 品質 ニュース ダウンロード モジュール Vertex Nシリーズ Vertex S+シリーズ 蓄電 大型産業用蓄電池 住宅蓄電池システム サステナビリティ 環境 社会 ガバナンス 方針およびレポート パートナーリソース ダウンロード 太陽光発電用語集 お問い合わせ Select region / language Globa",
+      "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
+      "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
+      "watch": "核对合作对象、MOU与正式合同的区别、项目容量、供货方和实际投运日期；产品发布另查功率、认证、质保与本地准入。",
+      "tech": "钙钛矿叠层",
+      "dataKind": "live",
+      "analysisKind": "evidence-cues",
+      "language": "ja",
+      "sourceType": "company",
+      "jurisdiction": "地域适用性待复核",
+      "marketBasis": "正文明确提及市场",
+      "eventType": "项目签约/建设",
+      "policyDirection": "未判定",
+      "policyStage": "法规效力/执行阶段待核实",
+      "evidence": [
+        {
+          "label": "项目/合作/产品原文线索",
+          "original": "2 ．「グリーン・コンピューティング・パワー」への転換 トリナ・ソーラーは、「ソーラー＋コンピューティング」という重要な戦略的方針を打ち出し、「ソーラー・蓄電・送電網・コンピューティング」の連携パークの建設を積極的に進めています。",
+          "chinese": "2、向“绿色算力”转型 天合光能制定了“太阳能+计算”的重要战略方针，积极打造“光、储能、电网、计算”协同园区。"
+        }
+      ],
+      "articleRead": true,
+      "translationStatus": "translated",
+      "collectedAt": "2026-12-05T01:03:42.955459+00:00",
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-05T01:05:51.681981+00:00"
+    },
     {
       "id": "befc378a7b3e0c5736ebd598",
       "market": "韩国",
@@ -175,10 +319,50 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-04T02:00:32.969145+00:00",
+      "collectedAt": "2026-12-05T01:03:42.955459+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-04T02:02:41.142841+00:00"
+    },
+    {
+      "id": "95bdfa1ebb156b6ff6094a8f",
+      "market": "日本",
+      "title": "“关于推进太阳能电池废物再资源化等的法律”下位法令的制定等相关的审议会议(第四次)举行",
+      "originalTitle": "「太陽電池廃棄物の再資源化等の推進に関する法律」の下位法令の策定等に係る検討会（第４回）の開催について",
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-03T15:00:00+00:00",
+      "topic": "政策与补贴",
+      "priority": "高",
+      "source": "日本环境省",
+      "url": "https://www.env.go.jp/press/press_05891.html",
+      "summary": "新闻发布资料 主页 新闻、广告 新闻发布列表“关于促进太阳能电池废物再资源化等的法律”的下位法令的制定等相关的审议会议(第四次)的举行 印刷这篇文章2026年12月04日 重生循环“关于促进太阳能电池废物再资源化等的法律”的下位法令的制定等相关的审议会议",
+      "originalSummary": "報道発表資料 ホーム 報道・広報 報道発表一覧 「太陽電池廃棄物の再資源化等の推進に関する法律」の下位法令の策定等に係る検討会（第４回）の開催について この記事を印刷 2026年12月04日 再生循環 「太陽電池廃棄物の再資源化等の推進に関する法律」の下位法令の策定等に係る検討会（第４回）の開催について To English １．令和８年12月10日（木）に、「太陽電池廃棄物の再資源化等の推進に関する法律」の下位法令の策定等に係る検討会（第４回）を以下のとおり開催しますのでお知らせします。",
+      "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
+      "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
+      "watch": "先核对政府原文的适用地区、对象、金额、申请期限和施行日期；不能将补助线索视为已生效支持政策。",
+      "tech": "未分类",
+      "dataKind": "live",
+      "analysisKind": "evidence-cues",
+      "language": "ja",
+      "sourceType": "government",
+      "jurisdiction": "日本（公告适用范围待核实）",
+      "marketBasis": "官方发布机构辖区，公告适用范围待核实",
+      "eventType": "政策公告",
+      "policyDirection": "未判定",
+      "policyStage": "法规效力/执行阶段待核实",
+      "evidence": [
+        {
+          "label": "政策公告原文线索",
+          "original": "「太陽電池廃棄物の再資源化等の推進に関する法律」の下位法令の策定等に係る検討会（第４回）の開催について",
+          "chinese": "“关于推进太阳能电池废物再资源化等的法律”下位法令的制定等相关的审议会议(第四次)举行"
+        }
+      ],
+      "articleRead": true,
+      "translationStatus": "translated",
+      "collectedAt": "2026-12-05T01:03:42.955459+00:00",
+      "datePrecision": "timestamp",
+      "translationProvider": "M2M100-418M 本地开源机译",
+      "translatedAt": "2026-12-05T01:06:22.344086+00:00"
     },
     {
       "id": "581545910c474a3e90148a7e",
@@ -211,7 +395,7 @@
       "translationStatus": "translated",
       "collectedAt": "2026-12-04T02:00:32.969145+00:00",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-04T02:03:18.998889+00:00"
+      "translatedAt": "2026-12-05T01:06:47.988006+00:00"
     },
     {
       "id": "09272d4d6406fce5fa91226e",
@@ -314,7 +498,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-04T02:00:32.969145+00:00",
+      "collectedAt": "2026-12-05T01:03:42.955459+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-03T02:03:48.268436+00:00"
     },
@@ -493,7 +677,7 @@
       "translationStatus": "translated",
       "collectedAt": "2026-12-02T01:44:28.483816+00:00",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-04T02:03:33.358995+00:00"
+      "translatedAt": "2026-12-05T01:06:55.897966+00:00"
     },
     {
       "id": "e5b834b30da6b6df1d9c5e53",
@@ -785,7 +969,7 @@
       "evidence": [],
       "articleRead": false,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-04T02:00:32.969145+00:00",
+      "collectedAt": "2026-12-05T01:03:42.955459+00:00",
       "datePrecision": "day",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-02T01:46:47.954292+00:00"
@@ -1035,7 +1219,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-04T02:00:32.969145+00:00",
+      "collectedAt": "2026-12-05T01:03:42.955459+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-28T00:59:33.597024+00:00"
     },
@@ -1408,7 +1592,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-04T02:00:32.969145+00:00",
+      "collectedAt": "2026-12-05T01:03:42.955459+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-28T00:59:43.870525+00:00"
     },
@@ -1441,7 +1625,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-04T02:00:32.969145+00:00",
+      "collectedAt": "2026-12-05T01:03:42.955459+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-30T00:58:20.615570+00:00"
     },
@@ -1657,7 +1841,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-04T02:00:32.969145+00:00",
+      "collectedAt": "2026-12-05T01:03:42.955459+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-26T01:00:22.643932+00:00"
     },
@@ -1852,7 +2036,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-03T02:01:53.449361+00:00",
+      "collectedAt": "2026-12-05T01:03:42.955459+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-21T00:56:03.033951+00:00"
@@ -1925,7 +2109,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-04T02:00:32.969145+00:00",
+      "collectedAt": "2026-12-05T01:03:42.955459+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-21T00:56:20.158189+00:00"
     },
@@ -2602,7 +2786,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-04T02:00:32.969145+00:00",
+      "collectedAt": "2026-12-05T01:03:42.955459+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-21T00:56:28.226977+00:00"
     },
@@ -2668,7 +2852,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-04T02:00:32.969145+00:00",
+      "collectedAt": "2026-12-05T01:03:42.955459+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-21T00:56:33.442180+00:00"
     },
@@ -2785,7 +2969,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-04T02:00:32.969145+00:00",
+      "collectedAt": "2026-12-05T01:03:42.955459+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-15T00:48:36.020342+00:00"
     },
@@ -3038,7 +3222,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-04T02:00:32.969145+00:00",
+      "collectedAt": "2026-12-05T01:03:42.955459+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-12T00:58:31.248705+00:00"
     },
@@ -3149,7 +3333,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-04T02:00:32.969145+00:00",
+      "collectedAt": "2026-12-05T01:03:42.955459+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-01T01:24:01.715773+00:00"
     },
@@ -3806,7 +3990,7 @@
       "collectedAt": "2026-11-09T00:47:14.595159+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-04T02:03:11.640606+00:00"
+      "translatedAt": "2026-12-05T01:06:40.034783+00:00"
     },
     {
       "id": "01996e8c12d8548b3e10a1f6",
@@ -3909,7 +4093,7 @@
       "evidence": [],
       "articleRead": false,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-04T02:00:32.969145+00:00",
+      "collectedAt": "2026-12-05T01:03:42.955459+00:00",
       "datePrecision": "day",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-04T12:42:43.281521+00:00"
@@ -4153,7 +4337,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-04T02:00:32.969145+00:00",
+      "collectedAt": "2026-12-05T01:03:42.955459+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-04T12:37:37.417477+00:00"
@@ -4259,7 +4443,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-04T02:00:32.969145+00:00",
+      "collectedAt": "2026-12-05T01:03:42.955459+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-04T12:27:09.963540+00:00"
@@ -4304,7 +4488,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-04T02:00:32.969145+00:00",
+      "collectedAt": "2026-12-05T01:03:42.955459+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-04T12:27:15.852513+00:00"
@@ -4377,7 +4561,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-04T02:00:32.969145+00:00",
+      "collectedAt": "2026-12-05T01:03:42.955459+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-04T12:27:19.599501+00:00"
@@ -4417,7 +4601,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-04T02:00:32.969145+00:00",
+      "collectedAt": "2026-12-05T01:03:42.955459+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-07T00:46:47.799702+00:00"
     },
@@ -4443,7 +4627,7 @@
       "originalSummary": "South Korea’s Ministry of Climate, Energy and Environment (MCEE) has unveiled its KRW1,000 trillion (US$747 billion) Korean Green Transformation (K-GX) industrial strategy.",
       "translationStatus": "translated",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-04T02:03:39.454727+00:00"
+      "translatedAt": "2026-12-05T01:07:10.671106+00:00"
     },
     {
       "id": "ecd33be5da742c15ff9a7d34",
@@ -4480,7 +4664,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-04T02:00:32.969145+00:00",
+      "collectedAt": "2026-12-05T01:03:42.955459+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-04T12:27:23.345332+00:00"
@@ -4553,7 +4737,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-04T02:00:32.969145+00:00",
+      "collectedAt": "2026-12-05T01:03:42.955459+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-04T12:16:26.695227+00:00"
@@ -4587,7 +4771,7 @@
       "evidence": [],
       "articleRead": false,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-04T02:00:32.969145+00:00",
+      "collectedAt": "2026-12-05T01:03:42.955459+00:00",
       "datePrecision": "day",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-04T12:37:36.031964+00:00"
@@ -4621,7 +4805,7 @@
       "evidence": [],
       "articleRead": false,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-04T02:00:32.969145+00:00",
+      "collectedAt": "2026-12-05T01:03:42.955459+00:00",
       "datePrecision": "day",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-04T12:37:40.881409+00:00"
@@ -4812,8 +4996,8 @@
   ],
   "translation": {
     "status": "partial",
-    "at": "2026-12-04T02:02:38.030262+00:00",
-    "translatedThisRun": 6,
+    "at": "2026-12-05T01:05:33.362492+00:00",
+    "translatedThisRun": 9,
     "remaining": 1,
     "validationFailures": 1,
     "error": null,
