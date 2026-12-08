@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "mode": "live",
-  "attemptedAt": "2026-12-07T06:36:40.552623+00:00",
-  "lastSuccessAt": "2026-11-16T01:03:35.681620+00:00",
-  "status": "partial",
+  "attemptedAt": "2026-12-08T10:02:10.481182+00:00",
+  "lastSuccessAt": "2026-12-08T10:02:10.481182+00:00",
+  "status": "ok",
   "sources": [
     {
       "name": "东京都政府",
@@ -17,7 +17,7 @@
       "name": "日本环境省",
       "url": "https://www.env.go.jp/press/",
       "state": "ok",
-      "matched": 1,
+      "matched": 2,
       "language": "ja",
       "sourceType": "government"
     },
@@ -32,24 +32,24 @@
     {
       "name": "台湾经济部",
       "url": "https://www.moea.gov.tw/Mns/populace/news/NewsRSSdetail.aspx?Kind=1",
-      "state": "error",
-      "error": "HTTPError",
+      "state": "ok",
+      "matched": 0,
       "language": "zh-Hant",
       "sourceType": "government"
     },
     {
       "name": "台湾经济部能源署",
       "url": "https://www.moeaea.gov.tw/ECW/populace/news/NewsRSSdetail.aspx?Kind=1",
-      "state": "error",
-      "error": "HTTPError",
+      "state": "ok",
+      "matched": 0,
       "language": "zh-Hant",
       "sourceType": "government"
     },
     {
       "name": "台湾能源署业务/补助公告",
       "url": "https://www.moeaea.gov.tw/ECW/populace/news/NewsRSSdetail.aspx?Kind=3",
-      "state": "error",
-      "error": "HTTPError",
+      "state": "ok",
+      "matched": 1,
       "language": "zh-Hant",
       "sourceType": "government"
     },
@@ -65,7 +65,7 @@
       "name": "韩国 Industry News",
       "url": "https://www.industrynews.co.kr/rss/allArticle.xml",
       "state": "ok",
-      "matched": 1,
+      "matched": 0,
       "language": "ko",
       "sourceType": "media"
     },
@@ -73,7 +73,7 @@
       "name": "韩国电气新闻",
       "url": "https://www.electimes.com/rss/allArticle.xml",
       "state": "ok",
-      "matched": 0,
+      "matched": 1,
       "language": "ko",
       "sourceType": "media"
     },
@@ -89,7 +89,7 @@
       "name": "台湾科技新报",
       "url": "https://technews.tw/feed/",
       "state": "ok",
-      "matched": 0,
+      "matched": 1,
       "language": "zh-Hant",
       "sourceType": "media"
     },
@@ -136,6 +136,118 @@
   ],
   "items": [
     {
+      "id": "c1c31fe4a656d5bd04b3560b",
+      "market": "台湾",
+      "title": "反攻的号角响起，太阳能有望成为 AI 资料中心新宠",
+      "originalTitle": "反攻的號角響起，太陽能有望成為 AI 資料中心新寵",
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T07:56:58+00:00",
+      "topic": "竞争动态",
+      "priority": "中",
+      "source": "台湾科技新报",
+      "url": "https://technews.tw/2026/12/08/solar-energy-fast-power-supply-capture-ai-business/",
+      "summary": "法人表示，目前天然气涡轮设备交期已延长至约 5 年，相较之下，太阳能搭配电池储能系统（BESS）最快可于 18 至 20 个月完成部署，在电网基础设施建置速度难以跟上算力需求的情况下，电力取得速度（Time to Power）正逐渐成为 AI 算力竞赛的重要因素。",
+      "originalSummary": "法人表示，目前天然氣渦輪設備交期已延長至約 5 年，相較之下，太陽能搭配電池儲能系統（BESS）最快可於 18 至 20 個月完成部署，在電網基礎設施建置速度難以跟上算力需求的情況下，電力取得速度（Time to Power）正逐漸成為 AI 算力競賽的重要因素。",
+      "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
+      "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
+      "watch": "核对合作对象、MOU与正式合同的区别、项目容量、供货方和实际投运日期；产品发布另查功率、认证、质保与本地准入。",
+      "tech": "数据中心光伏应用",
+      "dataKind": "live",
+      "analysisKind": "evidence-cues",
+      "language": "zh-Hant",
+      "sourceType": "media",
+      "jurisdiction": "地域适用性待复核",
+      "marketBasis": "本地语言来源定位，地域适用性待复核",
+      "eventType": "合作/供货",
+      "policyDirection": "未判定",
+      "policyStage": "法规效力/执行阶段待核实",
+      "evidence": [
+        {
+          "label": "项目/合作/产品原文线索",
+          "original": "以 Meta 為例，其與能源業者 Enbridge 的合作項目包括 365 MW 太陽能及 200 MW 電池儲能系統；Google 則透過斥資 47.5 億美元收購能源基礎設施開發商 Intersect，強化資料中心、再生能源、儲能及模組化天然氣發電的整合能力。",
+          "chinese": "以 Meta 为例，其与能源业者 Enbridge 的合作项目包括 365 MW 太阳能及 200 MW 电池储能系统；Google 则透过斥资 47.5 亿美元收购能源基础设施开发商 Intersect，强化资料中心、再生能源、储能及模组化天然气发电的整合能力。"
+        }
+      ],
+      "articleRead": true,
+      "translationStatus": "translated",
+      "collectedAt": "2026-12-08T10:02:10.481182+00:00",
+      "translationProvider": "繁体转简体（保留原文）",
+      "translatedAt": "2026-12-08T10:03:57.898871+00:00"
+    },
+    {
+      "id": "502329f6f8bda333cdcd058c",
+      "market": "韩国",
+      "title": "布桑西·能源企业,福利设施分发太阳能100kW",
+      "originalTitle": "부산시·에너지기업, 복지시설에 태양광 100kW 나눔",
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T06:28:27+00:00",
+      "topic": "竞争动态",
+      "priority": "中",
+      "source": "韩国电气新闻",
+      "url": "https://www.electimes.com/news/articleView.html?idxno=375817",
+      "summary": "五地方发电设施无偿支持今年南部残疾人康复院...年度电费500万元节省汉福克塞·东方恩菲·格兰太阳技术团等参与布山市和能源领域机构·企业在过去5年内社区福利",
+      "originalSummary": "5곳에 발전설비 무상 지원 올해 남구장애인복지관…연간 전기료 500만원 절감 한화큐셀·동양이엔피·그랜드썬기술단 등 참여 부산시와 에너지 분야 기관·기업이 지난 5년간 지역 사회복지시설 5곳에 총 100kW 규모의 태양광 발전설비를 지원하며 에너지 나눔을 실천하고 있다.",
+      "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
+      "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
+      "watch": "核对合作对象、MOU与正式合同的区别、项目容量、供货方和实际投运日期；产品发布另查功率、认证、质保与本地准入。",
+      "tech": "未分类",
+      "dataKind": "live",
+      "analysisKind": "evidence-cues",
+      "language": "ko",
+      "sourceType": "media",
+      "jurisdiction": "地域适用性待复核",
+      "marketBasis": "本地语言来源定位，地域适用性待复核",
+      "eventType": "项目竣工/投运",
+      "policyDirection": "未判定",
+      "policyStage": "法规效力/执行阶段待核实",
+      "evidence": [
+        {
+          "label": "项目/合作/产品原文线索",
+          "original": "부산시는 8일 오후 남구장애인복지관에서 ‘태양광발전 에너지나눔 ESG 사업’ 5차년도 준공식을 개최한다고 밝혔다.。",
+          "chinese": "布桑西8日下午在南古残疾人康复院举行“太阳光发电能源共享ESG业务”第5届准备仪式。"
+        }
+      ],
+      "articleRead": true,
+      "translationStatus": "translated",
+      "collectedAt": "2026-12-08T10:02:10.481182+00:00",
+      "translationProvider": "M2M100-418M 本地开源机译",
+      "translatedAt": "2026-12-08T10:04:28.537619+00:00"
+    },
+    {
+      "id": "58a19b08e9531822185964b5",
+      "market": "日本",
+      "title": "(假称)关于新发田太阳能发电业务相关的计划阶段环境考虑书的环境部长意见提交",
+      "originalTitle": "（仮称）新発田太陽光発電事業に係る計画段階環境配慮書に対する環境大臣意見の提出について",
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-07T15:00:00+00:00",
+      "topic": "政策与补贴",
+      "priority": "高",
+      "source": "日本环境省",
+      "url": "https://www.env.go.jp/press/press_05909.html",
+      "summary": "报导资料 主 报导・广报 报导公告列表(假名)新发田太阳光发电事业相关计划阶段环境考虑书 环境大臣意见提交 此文章印刷 2026年12月08日 整体政策(假名)新发田太阳光发电事业相关计划阶段环境考虑书 环境大臣意见提交 环境大臣意见提交",
+      "originalSummary": "報道発表資料 ホーム 報道・広報 報道発表一覧 （仮称）新発田太陽光発電事業に係る計画段階環境配慮書に対する環境大臣意見の提出について この記事を印刷 2026年12月08日 総合政策 （仮称）新発田太陽光発電事業に係る計画段階環境配慮書に対する環境大臣意見の提出について 環境省は、「（仮称）新発田太陽光発電事業計画段階環境配慮書」（合同会社NRE-55インベストメント）に対する環境大臣意見を経済産業大臣に提出した。",
+      "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
+      "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
+      "watch": "先核对政府原文的适用地区、对象、金额、申请期限和施行日期；不能将补助线索视为已生效支持政策。",
+      "tech": "防眩光组件",
+      "dataKind": "live",
+      "analysisKind": "evidence-cues",
+      "language": "ja",
+      "sourceType": "government",
+      "jurisdiction": "日本（公告适用范围待核实）",
+      "marketBasis": "官方发布机构辖区，公告适用范围待核实",
+      "eventType": "政策公告",
+      "policyDirection": "未判定",
+      "policyStage": "法规效力/执行阶段待核实",
+      "evidence": [],
+      "articleRead": true,
+      "translationStatus": "translated",
+      "collectedAt": "2026-12-08T10:02:10.481182+00:00",
+      "datePrecision": "day",
+      "translationProvider": "M2M100-418M 本地开源机译",
+      "translatedAt": "2026-12-08T10:04:16.771565+00:00"
+    },
+    {
       "id": "d0e067cf514a8beb0f08ba95",
       "market": "日本",
       "title": "里莱斯能源将切断 储电系统的“日本优化模型”接近Venture Pro的力量",
@@ -164,9 +276,9 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-07T06:36:40.552623+00:00",
+      "collectedAt": "2026-12-08T10:02:10.481182+00:00",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-07T06:39:53.431697+00:00"
+      "translatedAt": "2026-12-08T10:05:32.867375+00:00"
     },
     {
       "id": "cbfb661f92f8d035c5433bcf",
@@ -205,7 +317,7 @@
       "translationStatus": "translated",
       "collectedAt": "2026-12-07T06:36:40.552623+00:00",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-07T06:39:19.244873+00:00"
+      "translatedAt": "2026-12-08T10:04:56.796736+00:00"
     },
     {
       "id": "18f1e0ca80a1ac56b5244316",
@@ -313,17 +425,17 @@
       "translatedAt": "2026-12-05T01:05:54.376027+00:00"
     },
     {
-      "id": "412c9b8121586d32ec9b0ce7",
+      "id": "ff6d1744c9e638c46f809acd",
       "market": "日本",
-      "title": "天合光能发布日文版《2025年ESG报告》",
+      "title": "特里娜·索勒《2025年ESG报告》日本版",
       "originalTitle": "トリナ・ソーラー 「2025年 ESGレポート」日本語版を公開",
       "date": "2026-12-04",
       "publishedAt": "2026-12-04T03:56:04+00:00",
       "topic": "竞争动态",
       "priority": "中",
       "source": "天合光能日本官方",
-      "url": "https://www.trinasolar.com/jp/%e3%83%88%e3%83%aa%e3%83%8a%e3%82%bd%e3%83%bc%e3%83%a9%e3%83%bc-2025%e5%b9%b4-ESG%e3%83%ac%e3%83%9d%e3%83%bc%e3%83%88%e6%97%a5%e6%9c%ac%e8%aa%9e%e7%89%88%e3%82%92%e5%85%ac%e9%96%8b/",
-      "summary": "tschland / Schweiz/ Österreich France / Suisse / Belgique España Italia Polska NA America LAC América Latina Brasil 关于天合光能组件 储能暂停",
+      "url": "https://www.trinasolar.com/jp/%E3%83%88%E3%83%AA%E3%83%8A%E3%82%BD%E3%83%BC%E3%83%A9%E3%83%BC-2025%E5%B9%B4-ESG%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88%E6%97%A5%E6%9C%AC%E8%AA%9E%E7%89%88%E3%82%92%E5%85%AC%E9%96%8B/",
+      "summary": "tschland / Schweiz / Österreich France / Suisse / Belgique España Italia Polska NA America LAC América Latina Brasil 关于 特里纳太阳能 模块 电源 电源 电源 电源",
       "originalSummary": "tschland / Schweiz/ Österreich France / Suisse / Belgique España Italia Polska NA America LAC América Latina Brasil トリナ・ソーラーについて モジュール 蓄電 サステナビリティ パートナーリソース トリナ・ソーラーについて 企業概要 技術革新 品質 ニュース ダウンロード モジュール Vertex Nシリーズ Vertex S+シリーズ 蓄電 大型産業用蓄電池 住宅蓄電池システム サステナビリティ 環境 社会 ガバナンス 方針およびレポート パートナーリソース ダウンロード 太陽光発電用語集 お問い合わせ Select region / language Globa",
       "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
       "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
@@ -342,14 +454,14 @@
         {
           "label": "项目/合作/产品原文线索",
           "original": "2 ．「グリーン・コンピューティング・パワー」への転換 トリナ・ソーラーは、「ソーラー＋コンピューティング」という重要な戦略的方針を打ち出し、「ソーラー・蓄電・送電網・コンピューティング」の連携パークの建設を積極的に進めています。",
-          "chinese": "2、向“绿色算力”转型 天合光能制定了“太阳能+计算”的重要战略方针，积极打造“光、储能、电网、计算”协同园区。"
+          "chinese": "该段中文节译未通过校验，请核对下方原文。"
         }
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-07T06:36:40.552623+00:00",
-      "translationProvider": "Google 网页机译（未经人工校核）",
-      "translatedAt": "2026-12-05T01:05:51.681981+00:00"
+      "collectedAt": "2026-12-08T10:02:10.481182+00:00",
+      "translationProvider": "M2M100-418M 本地开源机译",
+      "translatedAt": "2026-12-08T10:05:51.954744+00:00"
     },
     {
       "id": "befc378a7b3e0c5736ebd598",
@@ -391,7 +503,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-07T06:36:40.552623+00:00",
+      "collectedAt": "2026-12-08T10:02:10.481182+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-04T02:02:41.142841+00:00"
@@ -431,10 +543,10 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-07T06:36:40.552623+00:00",
+      "collectedAt": "2026-12-08T10:02:10.481182+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-07T06:39:09.840016+00:00"
+      "translatedAt": "2026-12-08T10:04:46.891988+00:00"
     },
     {
       "id": "581545910c474a3e90148a7e",
@@ -467,7 +579,7 @@
       "translationStatus": "translated",
       "collectedAt": "2026-12-04T02:00:32.969145+00:00",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-07T06:40:07.114220+00:00"
+      "translatedAt": "2026-12-08T10:05:59.621985+00:00"
     },
     {
       "id": "09272d4d6406fce5fa91226e",
@@ -570,7 +682,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-07T06:36:40.552623+00:00",
+      "collectedAt": "2026-12-08T10:02:10.481182+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-03T02:03:48.268436+00:00"
     },
@@ -749,7 +861,7 @@
       "translationStatus": "translated",
       "collectedAt": "2026-12-02T01:44:28.483816+00:00",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-07T06:39:43.191084+00:00"
+      "translatedAt": "2026-12-08T10:05:21.910260+00:00"
     },
     {
       "id": "e5b834b30da6b6df1d9c5e53",
@@ -1041,7 +1153,7 @@
       "evidence": [],
       "articleRead": false,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-07T06:36:40.552623+00:00",
+      "collectedAt": "2026-12-08T10:02:10.481182+00:00",
       "datePrecision": "day",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-02T01:46:47.954292+00:00"
@@ -1291,7 +1403,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-07T06:36:40.552623+00:00",
+      "collectedAt": "2026-12-08T10:02:10.481182+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-28T00:59:33.597024+00:00"
     },
@@ -1664,7 +1776,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-07T06:36:40.552623+00:00",
+      "collectedAt": "2026-12-08T10:02:10.481182+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-28T00:59:43.870525+00:00"
     },
@@ -1913,7 +2025,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-07T06:36:40.552623+00:00",
+      "collectedAt": "2026-12-08T10:02:10.481182+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-26T01:00:22.643932+00:00"
     },
@@ -2181,7 +2293,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-07T06:36:40.552623+00:00",
+      "collectedAt": "2026-12-08T10:02:10.481182+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-21T00:56:20.158189+00:00"
     },
@@ -2858,7 +2970,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-07T06:36:40.552623+00:00",
+      "collectedAt": "2026-12-08T10:02:10.481182+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-21T00:56:28.226977+00:00"
     },
@@ -2924,7 +3036,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-07T06:36:40.552623+00:00",
+      "collectedAt": "2026-12-08T10:02:10.481182+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-21T00:56:33.442180+00:00"
     },
@@ -3041,7 +3153,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-07T06:36:40.552623+00:00",
+      "collectedAt": "2026-12-08T10:02:10.481182+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-15T00:48:36.020342+00:00"
     },
@@ -3294,7 +3406,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-07T06:36:40.552623+00:00",
+      "collectedAt": "2026-12-08T10:02:10.481182+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-12T00:58:31.248705+00:00"
     },
@@ -4062,7 +4174,7 @@
       "collectedAt": "2026-11-09T00:47:14.595159+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-07T06:39:35.797345+00:00"
+      "translatedAt": "2026-12-08T10:05:14.027992+00:00"
     },
     {
       "id": "01996e8c12d8548b3e10a1f6",
@@ -4165,7 +4277,7 @@
       "evidence": [],
       "articleRead": false,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-07T06:36:40.552623+00:00",
+      "collectedAt": "2026-12-08T10:02:10.481182+00:00",
       "datePrecision": "day",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-04T12:42:43.281521+00:00"
@@ -4409,7 +4521,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-07T06:36:40.552623+00:00",
+      "collectedAt": "2026-12-08T10:02:10.481182+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-04T12:37:37.417477+00:00"
@@ -4515,7 +4627,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-07T06:36:40.552623+00:00",
+      "collectedAt": "2026-12-08T10:02:10.481182+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-04T12:27:09.963540+00:00"
@@ -4560,7 +4672,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-07T06:36:40.552623+00:00",
+      "collectedAt": "2026-12-08T10:02:10.481182+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-04T12:27:15.852513+00:00"
@@ -4633,7 +4745,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-07T06:36:40.552623+00:00",
+      "collectedAt": "2026-12-08T10:02:10.481182+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-04T12:27:19.599501+00:00"
@@ -4699,7 +4811,7 @@
       "originalSummary": "South Korea’s Ministry of Climate, Energy and Environment (MCEE) has unveiled its KRW1,000 trillion (US$747 billion) Korean Green Transformation (K-GX) industrial strategy.",
       "translationStatus": "translated",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-07T06:39:59.813777+00:00"
+      "translatedAt": "2026-12-08T10:05:40.450541+00:00"
     },
     {
       "id": "ecd33be5da742c15ff9a7d34",
@@ -4736,7 +4848,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-07T06:36:40.552623+00:00",
+      "collectedAt": "2026-12-08T10:02:10.481182+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-04T12:27:23.345332+00:00"
@@ -4776,7 +4888,7 @@
       ],
       "articleRead": false,
       "translationStatus": "translated",
-      "collectedAt": "2026-11-16T01:03:35.681620+00:00",
+      "collectedAt": "2026-12-08T10:02:10.481182+00:00",
       "translationProvider": "繁体转简体（保留原文）",
       "translatedAt": "2026-11-04T12:27:06.866299+00:00"
     },
@@ -4809,7 +4921,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-07T06:36:40.552623+00:00",
+      "collectedAt": "2026-12-08T10:02:10.481182+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-04T12:16:26.695227+00:00"
@@ -4843,7 +4955,7 @@
       "evidence": [],
       "articleRead": false,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-07T06:36:40.552623+00:00",
+      "collectedAt": "2026-12-08T10:02:10.481182+00:00",
       "datePrecision": "day",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-04T12:37:36.031964+00:00"
@@ -4877,7 +4989,7 @@
       "evidence": [],
       "articleRead": false,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-07T06:36:40.552623+00:00",
+      "collectedAt": "2026-12-08T10:02:10.481182+00:00",
       "datePrecision": "day",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-04T12:37:40.881409+00:00"
@@ -4917,7 +5029,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-03T02:01:53.449361+00:00",
+      "collectedAt": "2026-12-08T10:02:10.481182+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-04T12:17:03.692923+00:00"
     },
@@ -5068,8 +5180,8 @@
   ],
   "translation": {
     "status": "partial",
-    "at": "2026-12-07T06:38:48.729800+00:00",
-    "translatedThisRun": 7,
+    "at": "2026-12-08T10:03:57.898083+00:00",
+    "translatedThisRun": 11,
     "remaining": 1,
     "validationFailures": 1,
     "error": null,
