@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "mode": "live",
-  "attemptedAt": "2026-12-10T13:20:17.192318+00:00",
-  "lastSuccessAt": "2026-12-10T13:20:17.192318+00:00",
+  "attemptedAt": "2026-12-11T13:56:05.161887+00:00",
+  "lastSuccessAt": "2026-12-11T13:56:05.161887+00:00",
   "status": "ok",
   "sources": [
     {
@@ -17,7 +17,7 @@
       "name": "日本环境省",
       "url": "https://www.env.go.jp/press/",
       "state": "ok",
-      "matched": 1,
+      "matched": 0,
       "language": "ja",
       "sourceType": "government"
     },
@@ -65,7 +65,7 @@
       "name": "韩国 Industry News",
       "url": "https://www.industrynews.co.kr/rss/allArticle.xml",
       "state": "ok",
-      "matched": 1,
+      "matched": 2,
       "language": "ko",
       "sourceType": "media"
     },
@@ -81,7 +81,7 @@
       "name": "韩国能源日报",
       "url": "https://www.energydaily.co.kr/rss/allArticle.xml",
       "state": "ok",
-      "matched": 0,
+      "matched": 1,
       "language": "ko",
       "sourceType": "media"
     },
@@ -121,7 +121,7 @@
       "name": "PV magazine（补充）",
       "url": "https://www.pv-magazine.com/feed/",
       "state": "ok",
-      "matched": 0,
+      "matched": 1,
       "language": "en",
       "sourceType": "media"
     },
@@ -136,9 +136,225 @@
   ],
   "items": [
     {
+      "id": "8f572625aaac64f2ae0add06",
+      "market": "台湾",
+      "title": "台湾减轻允许建造的太阳能要求",
+      "originalTitle": "Taiwan eases permitting requirements for building-mounted solar",
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T11:30:00+00:00",
+      "topic": "竞争动态",
+      "priority": "中",
+      "source": "PV magazine（补充）",
+      "url": "https://www.pv-magazine.com/2026/12/11/taiwan-eases-permitting-requirements-for-building-mounted-solar/",
+      "summary": "可再生能源设施,免除某些建筑许可,以便将面板上安装的太阳能电源系统纳入。",
+      "originalSummary": "of renewable energy facilities that are exempt from certain construction permits in order to incorporate facade-mounted solar PV systems.",
+      "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
+      "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
+      "watch": "核对合作对象、MOU与正式合同的区别、项目容量、供货方和实际投运日期；产品发布另查功率、认证、质保与本地准入。",
+      "tech": "未分类",
+      "dataKind": "live",
+      "analysisKind": "evidence-cues",
+      "language": "en",
+      "sourceType": "media",
+      "jurisdiction": "地域适用性待复核",
+      "marketBasis": "正文明确提及市场",
+      "eventType": "项目签约/建设",
+      "policyDirection": "未判定",
+      "policyStage": "法规效力/执行阶段待核实",
+      "evidence": [
+        {
+          "label": "项目/合作/产品原文线索",
+          "original": "nterior have amended regulations governing the installation of renewable energy facilities that are exempt from certain construction permits in order to incorporate facade-mounted solar PV systems.。",
+          "chinese": "内部已经修改了关于安装免于某些建筑许可的可再生能源设施的规定,以便将面板装置的太阳能电源系统纳入。"
+        }
+      ],
+      "articleRead": true,
+      "translationStatus": "translated",
+      "collectedAt": "2026-12-11T13:56:05.161887+00:00",
+      "translationProvider": "M2M100-418M 本地开源机译",
+      "translatedAt": "2026-12-11T13:59:30.158017+00:00"
+    },
+    {
+      "id": "536e4483eee0af1150b67cca",
+      "market": "韩国",
+      "title": "VPP实验室招募太阳能运营商参与济州岛可再生能源招标",
+      "originalTitle": "브이피피랩, 제주 재생에너지 입찰 참여 태양광 사업자 모집",
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T06:38:27+00:00",
+      "topic": "政策与补贴",
+      "priority": "中",
+      "source": "韩国 Industry News",
+      "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=91356",
+      "summary": "[行业新闻记者Lee Geon-oh]可再生能源IT公司VPPlab正在招募太阳能发电运营商参与济州可再生能源招标系统，直至24日。",
+      "originalSummary": "[인더스트리뉴스 이건오 기자] 재생에너지 IT 기업 브이피피랩(VPPlab)이 제주 재생에너지 입찰제도에 참여할 태양광 발전사업자를 오는 24일까지 모집한다.",
+      "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
+      "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
+      "watch": "先核对政府原文的适用地区、对象、金额、申请期限和施行日期；不能将补助线索视为已生效支持政策。",
+      "tech": "未分类",
+      "dataKind": "live",
+      "analysisKind": "evidence-cues",
+      "language": "ko",
+      "sourceType": "media",
+      "jurisdiction": "地域适用性待复核",
+      "marketBasis": "本地语言来源定位，地域适用性待复核",
+      "eventType": "政府招标/采购",
+      "policyDirection": "未判定",
+      "policyStage": "法规效力/执行阶段待核实",
+      "evidence": [
+        {
+          "label": "项目/合作/产品原文线索",
+          "original": "브이피피랩, 제주 재생에너지 입찰 참여 태양광 사업자 모집",
+          "chinese": "VPP实验室招募太阳能运营商参与济州岛可再生能源招标"
+        }
+      ],
+      "articleRead": true,
+      "translationStatus": "translated",
+      "collectedAt": "2026-12-11T13:56:05.161887+00:00",
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-11T13:58:12.700916+00:00"
+    },
+    {
+      "id": "fe8c3d1c7c47367c9c6e9b91",
+      "market": "韩国",
+      "title": "高敞市城松面首个“庆阳阳光收入村”...通过电网补贴推广太阳能",
+      "originalTitle": "고창 성송면에 첫 ‘계통햇빛소득마을’… 전력망 지원금으로 태양광 추진",
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T05:38:54+00:00",
+      "topic": "政策与补贴",
+      "priority": "中",
+      "source": "韩国 Industry News",
+      "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=91342",
+      "summary": "[行业新闻记者李建五]全罗北道高敞郡城松面正在推进第一个“系统阳光收入村”，利用电网建设补贴与居民分享太阳能发电利润。",
+      "originalSummary": "[인더스트리뉴스 이건오 기자] 전북 고창군 성송면에 전력망 건설 지원금을 활용해 태양광발전 수익을 주민과 나누는 첫 ‘계통햇빛소득마을’이 추진된다.",
+      "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
+      "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
+      "watch": "先核对政府原文的适用地区、对象、金额、申请期限和施行日期；不能将补助线索视为已生效支持政策。",
+      "tech": "未分类",
+      "dataKind": "live",
+      "analysisKind": "evidence-cues",
+      "language": "ko",
+      "sourceType": "media",
+      "jurisdiction": "地域适用性待复核",
+      "marketBasis": "本地语言来源定位，地域适用性待复核",
+      "eventType": "项目竣工/投运",
+      "policyDirection": "未判定",
+      "policyStage": "法规效力/执行阶段待核实",
+      "evidence": [
+        {
+          "label": "项目/合作/产品原文线索",
+          "original": "하반기까지 햇빛소득마을 신청과 발전사업허가 등 관련 절차를 지원한 뒤 사업 여건에 맞춰 태양광 설비 설치와 상업운전을 추진할 방침이다.",
+          "chinese": "计划下半年前支持申请阳光收入村、发电经营许可等相关手续，然后根据企业情况推动太阳能发电设施安装和商业运营。"
+        }
+      ],
+      "articleRead": true,
+      "translationStatus": "translated",
+      "collectedAt": "2026-12-11T13:56:05.161887+00:00",
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-11T13:58:19.838676+00:00"
+    },
+    {
+      "id": "02aea4ea9764b19a973f91bc",
+      "market": "日本",
+      "title": "利用AI.net提供的储能解决方案“爱电池”，实现电力价值和利润最大化",
+      "originalTitle": "AI.netが提供する蓄電所ソリューション「ラブバッテリー」で電力価値と収益を最大化",
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T03:00:00+00:00",
+      "topic": "市场趋势",
+      "priority": "中",
+      "source": "日本 SOLAR JOURNAL",
+      "url": "https://solarjournal.jp/product/68320/",
+      "summary": "» 了解有关 Love Battery 的更多信息 « 联系 AI.net LLC 东京新宿区西新宿 7-20-1 住友不动山西新宿大楼 27 楼 电话：03-6279-7005 Kiminori Hiromachi 采访和文字 转载自 SOLAR JOURNAL vol.59（2026 年秋季号）赞助",
+      "originalSummary": "» ラブバッテリーをもっと知る « 問い合わせ AI.net合同会社 東京都新宿区西新宿7丁目20番1号 住友不動産西新宿ビル27階 TEL：03-6279-7005 取材・文／廣町公則 SOLAR JOURNAL vol.59（2026年秋号）より転載 sponsored by AI.net合同会社",
+      "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
+      "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
+      "watch": "核对合作对象、MOU与正式合同的区别、项目容量、供货方和实际投运日期；产品发布另查功率、认证、质保与本地准入。",
+      "tech": "未分类",
+      "dataKind": "live",
+      "analysisKind": "evidence-cues",
+      "language": "ja",
+      "sourceType": "media",
+      "jurisdiction": "地域适用性待复核",
+      "marketBasis": "本地语言来源定位，地域适用性待复核",
+      "eventType": "市场/企业动态",
+      "policyDirection": "未判定",
+      "policyStage": "法规效力/执行阶段待核实",
+      "evidence": [],
+      "articleRead": true,
+      "translationStatus": "translated",
+      "collectedAt": "2026-12-11T13:56:05.161887+00:00",
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-11T13:58:15.078793+00:00"
+    },
+    {
+      "id": "cc56ff964e66f2f6d2f177b5",
+      "market": "韩国",
+      "title": "首次成功太阳能发电复合电压远程控制试验",
+      "originalTitle": "태양광 발전단지 전압 원격 제어 시험 첫 성공",
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T00:58:51+00:00",
+      "topic": "市场趋势",
+      "priority": "中",
+      "source": "韩国电气新闻",
+      "url": "https://www.electimes.com/news/articleView.html?idxno=375960",
+      "summary": "​​​​​​与韩国电力交易所、韩华解决方案、Baekhyun E&S、GS Energy等进行联合测试。首次确认IBR对维持电网电压的贡献能力并取得成果远程无功功率控制能力确认测试概念图。 [照片=全]",
+      "originalSummary": "​​​​​​전력거래소, 한화솔루션·백현이앤에스·GS에너지 등과 공동시험 IBR의 계통전압 유지 기여능력 최초 확인하고는 성과 거둬 원격 무효전력 제어능력 확인시험 개념도.[사진=전력거래소] 전력거래소가 국내 최초로 태양광 발전단지의 전압을 원격으로 제어하는 시험에 성공했다.",
+      "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
+      "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
+      "watch": "核对合作对象、MOU与正式合同的区别、项目容量、供货方和实际投运日期；产品发布另查功率、认证、质保与本地准入。",
+      "tech": "未分类",
+      "dataKind": "live",
+      "analysisKind": "evidence-cues",
+      "language": "ko",
+      "sourceType": "media",
+      "jurisdiction": "地域适用性待复核",
+      "marketBasis": "正文明确提及市场",
+      "eventType": "市场/企业动态",
+      "policyDirection": "未判定",
+      "policyStage": "法规效力/执行阶段待核实",
+      "evidence": [],
+      "articleRead": true,
+      "translationStatus": "translated",
+      "collectedAt": "2026-12-11T13:56:05.161887+00:00",
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-11T13:58:25.878186+00:00"
+    },
+    {
+      "id": "9c131555602af38a486f28e5",
+      "market": "韩国",
+      "title": "韩国电力交易所韩国首座太阳能电站电压控制远程测试成功",
+      "originalTitle": "전력거래소, 국내 최초 태양광발전소 전압제어 원격시험 성공했다",
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T00:41:15+00:00",
+      "topic": "市场趋势",
+      "priority": "中",
+      "source": "韩国能源日报",
+      "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=206065",
+      "summary": "通过将数十个太阳能逆变器集成到一个发电综合体中，根据系统操作员的命令远程控制电压和无功功率的技术在韩国首次开发和验证，增加了可再生能源对系统的贡献。",
+      "originalSummary": "태양광 인버터 수십 대를 하나의 발전단지처럼 통합해 계통 운영자의 지령에 따라 전압과 무효전력을 원격으로 제어하는 기술이 국내 최초로 개발·검증되면서, 재생에너지의 계통 기여도를 높이기 위한 기술적 기반이 마련된 것이다.",
+      "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
+      "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
+      "watch": "核对合作对象、MOU与正式合同的区别、项目容量、供货方和实际投运日期；产品发布另查功率、认证、质保与本地准入。",
+      "tech": "未分类",
+      "dataKind": "live",
+      "analysisKind": "evidence-cues",
+      "language": "ko",
+      "sourceType": "media",
+      "jurisdiction": "地域适用性待复核",
+      "marketBasis": "正文明确提及市场",
+      "eventType": "市场/企业动态",
+      "policyDirection": "未判定",
+      "policyStage": "法规效力/执行阶段待核实",
+      "evidence": [],
+      "articleRead": true,
+      "translationStatus": "translated",
+      "collectedAt": "2026-12-11T13:56:05.161887+00:00",
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-11T13:58:31.737305+00:00"
+    },
+    {
       "id": "de33c1399942b0988ff7a716",
       "market": "韩国",
-      "title": "声音,以太阳能引导周围的电站",
+      "title": "阴城郡通过太阳能引领发电厂周边村庄的经济独立",
       "originalTitle": "음성군, 태양광으로 발전소 주변마을 경제자립 이끈다",
       "date": "2026-12-10",
       "publishedAt": "2026-12-10T04:49:57+00:00",
@@ -146,7 +362,7 @@
       "priority": "中",
       "source": "韩国 Industry News",
       "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=91242",
-      "summary": "张청北道声音军将电站周边地区支持业务和居民参与的太阳能发电业务结合起来,为村庄建立可持续收入创造基础。",
+      "summary": "[行业新闻记者 Jeong Han-kyo] 忠清北道阴城郡通过将发电厂周边地区支援项目与居民参与型太阳能发电项目联系起来，为村庄的可持续创收奠定了基础。",
       "originalSummary": "[인더스트리뉴스 정한교 기자] 충청북도 음성군이 발전소 주변지역 지원사업과 주민참여형 태양광 발전사업을 연계해 마을의 지속 가능한 소득 창출 기반을 마련했다.",
       "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
       "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
@@ -165,13 +381,13 @@
       "articleRead": true,
       "translationStatus": "translated",
       "collectedAt": "2026-12-10T13:20:17.192318+00:00",
-      "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-10T13:23:22.016058+00:00"
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-11T13:58:37.736242+00:00"
     },
     {
       "id": "615530be4b1ae9d435cef3f6",
       "market": "韩国",
-      "title": "太阳能·电力管理技术在中小企业开放... 电力工业技术",
+      "title": "向中小企业开放太阳能和电力管理技术...公共能源公司的技术共享",
       "originalTitle": "태양광·전력관리 기술 중소기업에 개방…에너지공기업 기술나눔",
       "date": "2026-12-10",
       "publishedAt": "2026-12-10T02:00:00+00:00",
@@ -179,7 +395,7 @@
       "priority": "中",
       "source": "韩国电气新闻",
       "url": "https://www.electimes.com/news/articleView.html?idxno=375919",
-      "summary": "太阳能发电量估计、电力日程管理、燃料运输安全监测等能在能源行业现场可用的技术数量多,将有助于提高中小企业的技术竞争力和商业化基础。",
+      "summary": "它包含许多可用于能源行业的技术，如太阳能发电估算、电力调度管理、燃料运输安全监控等，将有助于增强中小企业的技术竞争力和商业化基础。",
       "originalSummary": "태양광 발전량 추정과 전력 스케줄 관리, 연료 선적 안전감시 등 에너지 산업 현장에 활용할 수 있는 기술이 다수 포함되면서 중소기업의 기술 경쟁력과 사업화 기반을 높이는 데 기여할 것으로 기대된다.",
       "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
       "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
@@ -198,19 +414,19 @@
         {
           "label": "项目/合作/产品原文线索",
           "original": "여러 태양광 발전소와 연결된 부하의 발전량 정보를 취합해 전체 발전량을 추정하는 기술로, 다수의 태양광 설비가 전력망에 공급할 수 있는 전력 규모를 파악하는 데 활용할 수 있다.",
-          "chinese": "通过收集与多个太阳能发电站连接的负载的发电量信息,估计总发电量的技术,可以用来确定多个太阳能发电设施可以向电网供应的电力规模。"
+          "chinese": "这是一种通过收集多个太阳能发电厂连接的负载的发电量信息来估算总发电量的技术，可用于确定多个太阳能发电设施可以向电网提供的电量。"
         }
       ],
       "articleRead": true,
       "translationStatus": "translated",
       "collectedAt": "2026-12-10T13:20:17.192318+00:00",
-      "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-10T13:23:44.276516+00:00"
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-11T13:58:46.379360+00:00"
     },
     {
       "id": "1b5dde4137b9baded018fb62",
       "market": "日本",
-      "title": "【12/16日举行】省能源再能源能源的实施知识在ENEX上“深化”!在冷网东京ENEX2027特别讲座、布斯出展决定!",
+      "title": "[12/16召开]通过ENEX加深您对节能、可再生能源和能源管理的了解！ Cool Net Tokyo ENEX2027将展出特别讲座和展位！",
       "originalTitle": "【12/16より開催】省エネ・再エネ・エネマネの導入ノウハウをENEXで”より”深める！クール・ネット東京 ENEX2027にて特別講演・ブース出展決定！",
       "date": "2026-12-10",
       "publishedAt": "2026-12-10T01:30:27+00:00",
@@ -218,7 +434,7 @@
       "priority": "中",
       "source": "日本 SOLAR JOURNAL",
       "url": "https://solarjournal.jp/event/68765/",
-      "summary": "【再能源】房地产消化再能源、储能设施引入促进业务 太阳能发电和储电池等,将解释为协助在该场所消耗自己发电的“房地产消化”设施引入的补贴。",
+      "summary": "[可再生能源] 促进引进本地生产和本地消费的可再生能源和储能设备的项目 我们将解释支持引进“本地生产和本地消费”设备的补贴，例如太阳能发电和蓄电池，这些设备消耗您公司现场产生的电力。",
       "originalSummary": "【再エネ】地産地消型再エネ・蓄エネ設備導入促進事業 太陽光発電や蓄電池など、自社で発電した電力をその場で消費する「地産地消型」の設備導入を支援する助成金について解説します。",
       "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
       "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
@@ -236,14 +452,14 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-10T13:20:17.192318+00:00",
-      "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-10T13:23:31.474156+00:00"
+      "collectedAt": "2026-12-11T13:56:05.161887+00:00",
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-11T13:58:22.859883+00:00"
     },
     {
       "id": "0809be67612053ba61e1ec8d",
       "market": "韩国",
-      "title": "下一篇:下年退款?下年退款",
+      "title": "【政策纵览】明年可再生能源预算削减？实际上",
       "originalTitle": "[정책 바로보기] 내년 재생에너지 예산 삭감? 사실은",
       "date": "2026-12-10",
       "publishedAt": "2026-12-09T17:25:00+00:00",
@@ -251,7 +467,7 @@
       "priority": "高",
       "source": "韩国政府政策简报（光伏检索）",
       "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977593",
-      "summary": "但是,家庭式太阳能和可再生能源金融支持业务等,根据政府议案编制后的条件变化,在国会审议过程中,将有效执行调整到明年可能的水平。",
+      "summary": "不过，据解释，考虑到政府起草计划后情况的变化，在国会审议过程中，家庭太阳能和可再生能源财政支持项目被调整到明年可以有效实施的水平。",
       "originalSummary": "다만, 가정형 태양광과 재생에너지 금융지원 사업 등은 정부안 편성 이후의 여건 변화를 감안해 국회 심사과정에서 내년에 효율적인 집행이 가능한 수준으로 조정된 것이라고 설명했습니다.",
       "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
       "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
@@ -270,20 +486,20 @@
         {
           "label": "政策方向原文线索",
           "original": "다만, 가정형 태양광과 재생에너지 금융지원 사업 등은 정부안 편성 이후의 여건 변화를 감안해 국회 심사과정에서 내년에 효율적인 집행이 가능한 수준으로 조정된 것이라고 설명했습니다.",
-          "chinese": "但是,家庭式太阳能和可再生能源金融支持业务等,根据政府议案编制后的条件变化,在国会审议过程中,将有效执行调整到明年可能的水平。"
+          "chinese": "不过，据解释，考虑到政府起草计划后情况的变化，在国会审议过程中，家庭太阳能和可再生能源财政支持项目被调整到明年可以有效实施的水平。"
         },
         {
           "label": "政策公告原文线索",
           "original": "[정책 바로보기] 내년 재생에너지 예산 삭감? 사실은",
-          "chinese": "下一篇:下年退款?下年退款"
+          "chinese": "【政策纵览】明年可再生能源预算削减？实际上"
         }
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-10T13:20:17.192318+00:00",
+      "collectedAt": "2026-12-11T13:56:05.161887+00:00",
       "datePrecision": "timestamp",
-      "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-10T13:22:32.491825+00:00"
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-11T13:57:59.411290+00:00"
     },
     {
       "id": "4e8a367b4e4ecdf6cc91a310",
@@ -320,15 +536,15 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-10T13:20:17.192318+00:00",
+      "collectedAt": "2026-12-11T13:56:05.161887+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-10T13:23:00.046128+00:00"
+      "translatedAt": "2026-12-11T13:59:45.462572+00:00"
     },
     {
       "id": "616199ca48b4faa0269d61df",
       "market": "韩国",
-      "title": "布桑西,“太阳能发电共享ESG业务”第五届准备活动",
+      "title": "釜山市举行“太阳能发电能源共享ESG项目”第五年竣工仪式",
       "originalTitle": "부산시, ‘태양광발전 에너지나눔 ESG 사업’ 5차년도 준공식 개최",
       "date": "2026-12-09",
       "publishedAt": "2026-12-09T07:23:32+00:00",
@@ -336,7 +552,7 @@
       "priority": "中",
       "source": "韩国 Industry News",
       "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=91165",
-      "summary": "布桑西在南部残疾人康复院屋顶休假空间安装了20kW规模的太阳能发电设施。",
+      "summary": "[行业新闻记者Lee Geon-oh] 釜山市在南区残疾人福利中心屋顶的闲置空间上安装了20kW的太阳能发电设施。",
       "originalSummary": "[인더스트리뉴스 이건오 기자] 부산시가 남구장애인복지관 옥상 유휴공간에 20kW 규모의 태양광 발전설비를 설치했다.",
       "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
       "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
@@ -355,19 +571,19 @@
         {
           "label": "项目/合作/产品原文线索",
           "original": "부산시, ‘태양광발전 에너지나눔 ESG 사업’ 5차년도 준공식 개최",
-          "chinese": "布桑西,“太阳能发电共享ESG业务”第五届准备活动"
+          "chinese": "釜山市举行“太阳能发电能源共享ESG项目”第五年竣工仪式"
         }
       ],
       "articleRead": true,
       "translationStatus": "translated",
       "collectedAt": "2026-12-09T09:59:46.353268+00:00",
-      "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-10T13:24:04.414765+00:00"
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-11T13:58:50.808345+00:00"
     },
     {
       "id": "843740f27cef5d24d3f9f6a8",
       "market": "韩国",
-      "title": "“在RPS系统下进行最后的太阳能竞赛招标”",
+      "title": "“最终的太阳能发电竞标将在RPS系统下进行。”",
       "originalTitle": "“RPS 제도 아래 마지막 태양광 경쟁입찰 실시된다”",
       "date": "2026-12-09",
       "publishedAt": "2026-12-09T07:14:08+00:00",
@@ -375,7 +591,7 @@
       "priority": "中",
       "source": "韩国能源日报",
       "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=205972",
-      "summary": "图片 = 汉福库塞尔 [能源日日报转国记者] 在现行可再生能源供应义务化(RPS)系统中进行的最后太阳能固定价格合同竞赛招标进行。",
+      "summary": "照片=韩华Q CELLS [《能源日报》记者 Gook-young Byun] 在现行可再生能源供应（RPS）系统下进行的最终太阳能固定价格合同竞争性招标即将举行。",
       "originalSummary": "사진 = 한화큐셀 [에너지데일리 변국영 기자 ] 현행 재생에너지 공급의무화 (RPS) 제도에서 실시하는 마지막 태양광 고정가격계약 경쟁입찰이 실시된다 .",
       "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
       "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
@@ -394,19 +610,19 @@
         {
           "label": "项目/合作/产品原文线索",
           "original": "“RPS 제도 아래 마지막 태양광 경쟁입찰 실시된다”",
-          "chinese": "“在RPS系统下进行最后的太阳能竞赛招标”"
+          "chinese": "“最终的太阳能发电竞标将在RPS系统下进行。”"
         }
       ],
       "articleRead": true,
       "translationStatus": "translated",
       "collectedAt": "2026-12-09T09:59:46.353268+00:00",
-      "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-10T13:24:23.177187+00:00"
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-11T13:58:55.285814+00:00"
     },
     {
       "id": "212d3c87c0fbc723e6e0833e",
       "market": "日本",
-      "title": "【需要者现实】快速增长的数据中心需求 重新引入能源的现状和意外的墙",
+      "title": "[客户现实] 数据中心需求快速增长：可再生能源引入现状和意外障碍",
       "originalTitle": "【需要家のリアル】急増するデータセンター需要 再エネ導入の現状と意外な壁とは",
       "date": "2026-12-09",
       "publishedAt": "2026-12-09T03:00:01+00:00",
@@ -414,7 +630,7 @@
       "priority": "中",
       "source": "日本 SOLAR JOURNAL",
       "url": "https://solarjournal.jp/news/68700/",
-      "summary": "市和北海道电力、北海道天然气、京塞拉通信系统等合作,从区域的太阳能和生物大电等,推进向如DC等区域内的需求者提供再能电的机制。",
+      "summary": "该市、北海道电力、北海道天然气、京瓷通信系统等公司正在合作创建一个系统，通过当地太阳能和生物质发电向该地区的DC和其他客户提供可再生能源。",
       "originalSummary": "市と北海道電力、北海道ガス、京セラコミュニケーションシステムなどが連携し、地域の太陽光発電やバイオマス発電などから、DCをはじめとする域内の需要家へ再エネ電力を供給する仕組みづくりを進めている。",
       "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
       "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
@@ -433,19 +649,19 @@
         {
           "label": "项目/合作/产品原文线索",
           "original": "市と北海道電力、北海道ガス、京セラコミュニケーションシステムなどが連携し、地域の太陽光発電やバイオマス発電などから、DCをはじめとする域内の需要家へ再エネ電力を供給する仕組みづくりを進めている。",
-          "chinese": "市和北海道电力、北海道天然气、京塞拉通信系统等合作,从区域的太阳能和生物大电等,推进向如DC等区域内的需求者提供再能电的机制。"
+          "chinese": "该市、北海道电力、北海道天然气、京瓷通信系统等公司正在合作创建一个系统，通过当地太阳能和生物质发电向该地区的DC和其他客户提供可再生能源。"
         }
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-10T13:20:17.192318+00:00",
-      "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-10T13:23:56.702175+00:00"
+      "collectedAt": "2026-12-11T13:56:05.161887+00:00",
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-11T13:58:28.590450+00:00"
     },
     {
       "id": "76f2ada1dc7760ca8c862ba6",
       "market": "韩国",
-      "title": "国家能源公园建造37个独立村庄,到2030年扩大太阳能供应",
+      "title": "国家公园内建立37个能源自力更生村庄……到2030年扩大太阳能供电",
       "originalTitle": "국립공원 에너지 자립마을 37곳 조성…2030년까지 태양광 보급 확대",
       "date": "2026-12-09",
       "publishedAt": "2026-12-09T03:00:00+00:00",
@@ -453,7 +669,7 @@
       "priority": "中",
       "source": "韩国电气新闻",
       "url": "https://www.electimes.com/news/articleView.html?idxno=375863",
-      "summary": "国家公园内山区和图书区居民的能源成本负担减少,并为实现二氧化碳中立做出贡献的太阳能供应业务扩大。",
+      "summary": "[照片=气候能源环境部]扩大太阳能供电项目，以减轻国家公园内山区和岛屿地区居民的能源成本负担，并为实现碳中和做出贡献。",
       "originalSummary": "[사진=기후에너지환경부] 국립공원 내 산간·도서지역 주민들의 에너지 비용 부담을 줄이고 탄소중립 실현에 기여하기 위한 태양광 보급 사업이 확대된다.",
       "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
       "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
@@ -472,13 +688,13 @@
       "articleRead": true,
       "translationStatus": "translated",
       "collectedAt": "2026-12-09T09:59:46.353268+00:00",
-      "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-10T13:24:41.545910+00:00"
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-11T13:58:57.479537+00:00"
     },
     {
       "id": "47b6d4ecdcb2731d253306c6",
       "market": "韩国",
-      "title": "RPS系统的最后太阳能招标公告......“水量损坏”",
+      "title": "RPS系统下太阳能发电最终投标公告……取消“数量上限”",
       "originalTitle": "RPS 체제 마지막 태양광 입찰 공고…‘물량 상한’ 없앴다",
       "date": "2026-12-09",
       "publishedAt": "2026-12-09T00:00:00+00:00",
@@ -486,7 +702,7 @@
       "priority": "中",
       "source": "韩国电气新闻",
       "url": "https://www.electimes.com/news/articleView.html?idxno=375839",
-      "summary": "90% 定位...年度差异 应用新设施 每 kWh 146.915 元... 碳模块 优点·分点 维护·扩展 REC 现物市场 2029 年底 终止 现物经营者转换 注意事项",
+      "summary": "90% allocated… The upper limit price for new facilities applied differentially by year is 146.915 won per kWh... Preferential treatment and distribution of carbon modules will be maintained and expanded.在 2029 年底 REC 现货市场废除之前，转向现货业务的战斗正在如火如荼地进行。",
       "originalSummary": "90% 책정…연도별 차등 적용 신규 설비 상한가는 kWh당 146.915원…탄소모듈 우대·배점은 유지·확대 REC 현물시장 2029년 말 폐지 앞두고 현물사업자 전환 눈치싸움 본격화 강원도 태백시 철도 유휴부지에 태양광 발전설비가 구축돼 있다.",
       "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
       "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
@@ -505,14 +721,14 @@
         {
           "label": "项目/合作/产品原文线索",
           "original": "RPS 체제 마지막 태양광 입찰 공고…‘물량 상한’ 없앴다",
-          "chinese": "RPS系统的最后太阳能招标公告......“水量损坏”"
+          "chinese": "RPS系统下太阳能发电最终投标公告……取消“数量上限”"
         }
       ],
       "articleRead": true,
       "translationStatus": "translated",
       "collectedAt": "2026-12-09T09:59:46.353268+00:00",
-      "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-10T13:24:58.812616+00:00"
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-11T13:59:00.667656+00:00"
     },
     {
       "id": "c1c31fe4a656d5bd04b3560b",
@@ -556,7 +772,7 @@
     {
       "id": "502329f6f8bda333cdcd058c",
       "market": "韩国",
-      "title": "布桑西·能源企业,福利设施分发太阳能100kW",
+      "title": "釜山市和能源公司与福利设施共享100kW太阳能",
       "originalTitle": "부산시·에너지기업, 복지시설에 태양광 100kW 나눔",
       "date": "2026-12-08",
       "publishedAt": "2026-12-08T06:28:27+00:00",
@@ -564,7 +780,7 @@
       "priority": "中",
       "source": "韩国电气新闻",
       "url": "https://www.electimes.com/news/articleView.html?idxno=375817",
-      "summary": "五地方发电设施无偿支持今年南部残疾人康复院...年度电费500万元节省汉福克塞·东方恩菲·格兰太阳技术团等参与布山市和能源领域机构·企业在过去5年内社区福利",
+      "summary": "今年向南区残疾人福利中心的5个地点提供免费发电设施...每年减少电费500万韩元韩华Q CELLS、东阳E&P、Grand Sun Technology Group等参与釜山市以及能源部门组织和公司在过去五年中一直为当地社会福利提供服务。",
       "originalSummary": "5곳에 발전설비 무상 지원 올해 남구장애인복지관…연간 전기료 500만원 절감 한화큐셀·동양이엔피·그랜드썬기술단 등 참여 부산시와 에너지 분야 기관·기업이 지난 5년간 지역 사회복지시설 5곳에 총 100kW 규모의 태양광 발전설비를 지원하며 에너지 나눔을 실천하고 있다.",
       "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
       "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
@@ -583,14 +799,14 @@
         {
           "label": "项目/合作/产品原文线索",
           "original": "부산시는 8일 오후 남구장애인복지관에서 ‘태양광발전 에너지나눔 ESG 사업’ 5차년도 준공식을 개최한다고 밝혔다.。",
-          "chinese": "布桑西8日下午在南古残疾人康复院举行“太阳光发电能源共享ESG业务”第5届准备仪式。"
+          "chinese": "釜山市宣布，将于8日下午在南区残疾人福利中心举行“太阳能发电能源共享ESG项目”第五周年竣工仪式。"
         }
       ],
       "articleRead": true,
       "translationStatus": "translated",
       "collectedAt": "2026-12-08T10:02:10.481182+00:00",
-      "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-10T13:25:17.380771+00:00"
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-11T13:59:06.831246+00:00"
     },
     {
       "id": "58a19b08e9531822185964b5",
@@ -624,12 +840,12 @@
       "collectedAt": "2026-12-10T13:20:17.192318+00:00",
       "datePrecision": "day",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-10T13:22:20.469731+00:00"
+      "translatedAt": "2026-12-11T13:59:25.305603+00:00"
     },
     {
       "id": "d0e067cf514a8beb0f08ba95",
       "market": "日本",
-      "title": "里莱斯能源将切断 储电系统的“日本优化模型”接近Venture Pro的力量",
+      "title": "接近Rerise Energy首创的储能系统“日本优化模型”Venture Pro的优势",
       "originalTitle": "リライズエナジーが切り拓く 蓄電システムの『日本最適化モデル』Venture Proの強みに迫る",
       "date": "2026-12-07",
       "publishedAt": "2026-12-07T03:00:17+00:00",
@@ -637,7 +853,7 @@
       "priority": "中",
       "source": "日本 SOLAR JOURNAL",
       "url": "https://solarjournal.jp/product/68414/",
-      "summary": "« 询问 里莱斯能源 公司 深圳市远信新能源有限公司(深セン远信能源有限公司)日本总代理店 地址:大阪府大阪市西区江之子岛2-1-1 TEL:06-7777-7387 采访・文/广町公则 SOLAR JOURNAL vol.59 由 sponserd by",
+      "summary": "« 联系Rerise Energy Co., Ltd. 深圳恩信新能源有限公司（深圳恩信能源有限公司）日本总代理 地址：大阪府大阪市西区江之岛2-1-1 电话：06-7777-7387 采访及文字：转载自广町公德 SOLAR JOURNAL vol.59 赞助",
       "originalSummary": "« 問い合わせ リライズエナジー株式会社 深圳市遠信新能源有限公司（深セン遠信エネルギー有限公司）日本総代理店 住所：大阪府大阪市西区江之子島2-1-1 TEL：06-7777-7387 取材・文／廣町公則 SOLAR JOURNAL vol.59より転載 sponserd by リライズエナジー株式会社",
       "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
       "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
@@ -655,14 +871,14 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-10T13:20:17.192318+00:00",
-      "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-10T13:24:14.848737+00:00"
+      "collectedAt": "2026-12-11T13:56:05.161887+00:00",
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-11T13:58:34.534104+00:00"
     },
     {
       "id": "cbfb661f92f8d035c5433bcf",
       "market": "韩国",
-      "title": "里塞特公司,获“200万美元出口之顶”奖...太阳能肺板回收技术能力证明",
+      "title": "Reset公司赢得“200万美元出口塔”...经过验证的太阳能废料电池板回收技术",
       "originalTitle": "리셋컴퍼니, ‘200만불 수출의 탑’ 수상… 태양광 폐패널 재활용 기술력 입증",
       "date": "2026-12-07",
       "publishedAt": "2026-12-07T02:12:17+00:00",
@@ -670,7 +886,7 @@
       "priority": "中",
       "source": "韩国 Industry News",
       "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=90960",
-      "summary": "太阳能肺板回收专业企业Reset公司以独特的技术能力在全球市场上扩大其地位。",
+      "summary": "[行业新闻记者 Jeong Han-kyo] Reset Company是一家专门回收废弃太阳能电池板的公司，凭借其独特的技术正在扩大其在全球市场的影响力。",
       "originalSummary": "[인더스트리뉴스 정한교 기자] 태양광 폐패널 재활용 전문기업 리셋컴퍼니가 독자적인 기술력을 바탕으로 글로벌 시장에서 입지를 넓혀가고 있다.",
       "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
       "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
@@ -689,14 +905,14 @@
         {
           "label": "项目/合作/产品原文线索",
           "original": "리셋컴퍼니는 최근 경기도 수원에 로봇 생산공장 사옥을 준공하고, 태양광 폐패널 재활용 자원순환센터를 확장하는 등 제조 역량과 자원순환 사업 기반을 강화하고 있다.。",
-          "chinese": "里塞特公司最近也在水源上准备机器人生产工厂,扩大太阳能肺板回收资源循环中心等,加强生产能力和资源循环业务基础。"
+          "chinese": "Reset公司最近在京畿道水原市完成了机器人生产工厂的建设，并扩建了太阳能废电池板回收资源循环中心，正在加强其制造能力和资源循环业务基础。"
         }
       ],
       "articleRead": true,
       "translationStatus": "translated",
       "collectedAt": "2026-12-07T06:36:40.552623+00:00",
-      "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-10T13:25:26.892369+00:00"
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-11T13:59:11.221227+00:00"
     },
     {
       "id": "18f1e0ca80a1ac56b5244316",
@@ -806,7 +1022,7 @@
     {
       "id": "ff6d1744c9e638c46f809acd",
       "market": "日本",
-      "title": "特里娜·索勒《2025年ESG报告》日本版",
+      "title": "天合光能发布日文版《2025年ESG报告》",
       "originalTitle": "トリナ・ソーラー 「2025年 ESGレポート」日本語版を公開",
       "date": "2026-12-04",
       "publishedAt": "2026-12-04T03:56:04+00:00",
@@ -814,7 +1030,7 @@
       "priority": "中",
       "source": "天合光能日本官方",
       "url": "https://www.trinasolar.com/jp/%E3%83%88%E3%83%AA%E3%83%8A%E3%82%BD%E3%83%BC%E3%83%A9%E3%83%BC-2025%E5%B9%B4-ESG%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88%E6%97%A5%E6%9C%AC%E8%AA%9E%E7%89%88%E3%82%92%E5%85%AC%E9%96%8B/",
-      "summary": "tschland / Schweiz / Österreich France / Suisse / Belgique España Italia Polska NA America LAC América Latina Brasil 关于 特里纳太阳能 模块 电源 电源 电源 电源",
+      "summary": "tschland / Schweiz/ Österreich France / Suisse / Belgique España Italia Polska NA America LAC América Latina Brasil 关于天合光能组件 储能暂停",
       "originalSummary": "tschland / Schweiz/ Österreich France / Suisse / Belgique España Italia Polska NA America LAC América Latina Brasil トリナ・ソーラーについて モジュール 蓄電 サステナビリティ パートナーリソース トリナ・ソーラーについて 企業概要 技術革新 品質 ニュース ダウンロード モジュール Vertex Nシリーズ Vertex S+シリーズ 蓄電 大型産業用蓄電池 住宅蓄電池システム サステナビリティ 環境 社会 ガバナンス 方針およびレポート パートナーリソース ダウンロード 太陽光発電用語集 お問い合わせ Select region / language Globa",
       "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
       "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
@@ -833,14 +1049,14 @@
         {
           "label": "项目/合作/产品原文线索",
           "original": "2 ．「グリーン・コンピューティング・パワー」への転換 トリナ・ソーラーは、「ソーラー＋コンピューティング」という重要な戦略的方針を打ち出し、「ソーラー・蓄電・送電網・コンピューティング」の連携パークの建設を積極的に進めています。",
-          "chinese": "该段中文节译未通过校验，请核对下方原文。"
+          "chinese": "2、向“绿色算力”转型 天合光能制定了“太阳能+计算”的重要战略方针，积极打造“光、储能、电网、计算”协同园区。"
         }
       ],
       "articleRead": true,
       "translationStatus": "translated",
       "collectedAt": "2026-12-10T13:20:17.192318+00:00",
-      "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-10T13:24:34.396882+00:00"
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-11T13:58:41.789639+00:00"
     },
     {
       "id": "befc378a7b3e0c5736ebd598",
@@ -882,7 +1098,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-10T13:20:17.192318+00:00",
+      "collectedAt": "2026-12-11T13:56:05.161887+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-04T02:02:41.142841+00:00"
@@ -925,7 +1141,7 @@
       "collectedAt": "2026-12-08T10:02:10.481182+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-10T13:22:49.940174+00:00"
+      "translatedAt": "2026-12-11T13:59:39.657010+00:00"
     },
     {
       "id": "581545910c474a3e90148a7e",
@@ -958,7 +1174,7 @@
       "translationStatus": "translated",
       "collectedAt": "2026-12-04T02:00:32.969145+00:00",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-10T13:24:48.999353+00:00"
+      "translatedAt": "2026-12-11T13:59:59.652227+00:00"
     },
     {
       "id": "09272d4d6406fce5fa91226e",
@@ -1061,7 +1277,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-10T13:20:17.192318+00:00",
+      "collectedAt": "2026-12-11T13:56:05.161887+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-03T02:03:48.268436+00:00"
     },
@@ -1240,7 +1456,7 @@
       "translationStatus": "translated",
       "collectedAt": "2026-12-02T01:44:28.483816+00:00",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-10T13:25:34.442437+00:00"
+      "translatedAt": "2026-12-11T14:00:08.507502+00:00"
     },
     {
       "id": "e5b834b30da6b6df1d9c5e53",
@@ -1532,7 +1748,7 @@
       "evidence": [],
       "articleRead": false,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-10T13:20:17.192318+00:00",
+      "collectedAt": "2026-12-11T13:56:05.161887+00:00",
       "datePrecision": "day",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-02T01:46:47.954292+00:00"
@@ -1782,7 +1998,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-10T13:20:17.192318+00:00",
+      "collectedAt": "2026-12-11T13:56:05.161887+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-28T00:59:33.597024+00:00"
     },
@@ -2155,7 +2371,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-10T13:20:17.192318+00:00",
+      "collectedAt": "2026-12-11T13:56:05.161887+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-28T00:59:43.870525+00:00"
     },
@@ -2188,7 +2404,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-07T06:36:40.552623+00:00",
+      "collectedAt": "2026-12-11T13:56:05.161887+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-30T00:58:20.615570+00:00"
     },
@@ -2404,7 +2620,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-10T13:20:17.192318+00:00",
+      "collectedAt": "2026-12-11T13:56:05.161887+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-26T01:00:22.643932+00:00"
     },
@@ -2599,7 +2815,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-10T13:20:17.192318+00:00",
+      "collectedAt": "2026-12-11T13:56:05.161887+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-21T00:56:03.033951+00:00"
@@ -2672,7 +2888,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-10T13:20:17.192318+00:00",
+      "collectedAt": "2026-12-11T13:56:05.161887+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-21T00:56:20.158189+00:00"
     },
@@ -3349,7 +3565,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-10T13:20:17.192318+00:00",
+      "collectedAt": "2026-12-11T13:56:05.161887+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-21T00:56:28.226977+00:00"
     },
@@ -4553,7 +4769,7 @@
       "collectedAt": "2026-11-09T00:47:14.595159+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-10T13:23:16.683475+00:00"
+      "translatedAt": "2026-12-11T13:59:55.111943+00:00"
     },
     {
       "id": "01996e8c12d8548b3e10a1f6",
@@ -4656,7 +4872,7 @@
       "evidence": [],
       "articleRead": false,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-10T13:20:17.192318+00:00",
+      "collectedAt": "2026-12-11T13:56:05.161887+00:00",
       "datePrecision": "day",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-04T12:42:43.281521+00:00"
@@ -4900,7 +5116,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-10T13:20:17.192318+00:00",
+      "collectedAt": "2026-12-11T13:56:05.161887+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-04T12:37:37.417477+00:00"
@@ -5006,7 +5222,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-10T13:20:17.192318+00:00",
+      "collectedAt": "2026-12-11T13:56:05.161887+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-04T12:27:09.963540+00:00"
@@ -5051,7 +5267,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-10T13:20:17.192318+00:00",
+      "collectedAt": "2026-12-11T13:56:05.161887+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-04T12:27:15.852513+00:00"
@@ -5124,7 +5340,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-10T13:20:17.192318+00:00",
+      "collectedAt": "2026-12-11T13:56:05.161887+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-04T12:27:19.599501+00:00"
@@ -5164,7 +5380,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-07T06:36:40.552623+00:00",
+      "collectedAt": "2026-12-11T13:56:05.161887+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-07T00:46:47.799702+00:00"
     },
@@ -5190,7 +5406,7 @@
       "originalSummary": "South Korea’s Ministry of Climate, Energy and Environment (MCEE) has unveiled its KRW1,000 trillion (US$747 billion) Korean Green Transformation (K-GX) industrial strategy.",
       "translationStatus": "translated",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-10T13:25:41.728631+00:00"
+      "translatedAt": "2026-12-11T14:00:12.238091+00:00"
     },
     {
       "id": "ecd33be5da742c15ff9a7d34",
@@ -5267,7 +5483,7 @@
       ],
       "articleRead": false,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-10T13:20:17.192318+00:00",
+      "collectedAt": "2026-12-11T13:56:05.161887+00:00",
       "translationProvider": "繁体转简体（保留原文）",
       "translatedAt": "2026-11-04T12:27:06.866299+00:00"
     },
@@ -5334,7 +5550,7 @@
       "evidence": [],
       "articleRead": false,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-10T13:20:17.192318+00:00",
+      "collectedAt": "2026-12-11T13:56:05.161887+00:00",
       "datePrecision": "day",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-04T12:37:36.031964+00:00"
@@ -5368,7 +5584,7 @@
       "evidence": [],
       "articleRead": false,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-10T13:20:17.192318+00:00",
+      "collectedAt": "2026-12-11T13:56:05.161887+00:00",
       "datePrecision": "day",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-04T12:37:40.881409+00:00"
@@ -5559,8 +5775,8 @@
   ],
   "translation": {
     "status": "partial",
-    "at": "2026-12-10T13:22:01.932215+00:00",
-    "translatedThisRun": 20,
+    "at": "2026-12-11T13:57:53.368055+00:00",
+    "translatedThisRun": 26,
     "remaining": 1,
     "validationFailures": 1,
     "error": null,
