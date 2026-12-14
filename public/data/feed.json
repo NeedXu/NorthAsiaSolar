@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "mode": "live",
-  "attemptedAt": "2026-12-13T11:57:53.426957+00:00",
-  "lastSuccessAt": "2026-12-13T11:57:53.426957+00:00",
+  "attemptedAt": "2026-12-14T12:47:08.021387+00:00",
+  "lastSuccessAt": "2026-12-14T12:47:08.021387+00:00",
   "status": "ok",
   "sources": [
     {
@@ -57,7 +57,7 @@
       "name": "日本 SOLAR JOURNAL",
       "url": "https://solarjournal.jp/feed/",
       "state": "ok",
-      "matched": 10,
+      "matched": 9,
       "language": "ja",
       "sourceType": "media"
     },
@@ -81,7 +81,7 @@
       "name": "韩国能源日报",
       "url": "https://www.energydaily.co.kr/rss/allArticle.xml",
       "state": "ok",
-      "matched": 1,
+      "matched": 2,
       "language": "ko",
       "sourceType": "media"
     },
@@ -121,7 +121,7 @@
       "name": "PV magazine（补充）",
       "url": "https://www.pv-magazine.com/feed/",
       "state": "ok",
-      "matched": 0,
+      "matched": 1,
       "language": "en",
       "sourceType": "media"
     },
@@ -135,6 +135,222 @@
     }
   ],
   "items": [
+    {
+      "id": "ae2331407c9055f1341b9a3a",
+      "market": "韩国",
+      "title": "韩国电网运营商测试太阳能发电厂的远程电压控制",
+      "originalTitle": "South Korean grid operator tests remote voltage control on solar plant",
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-14T10:15:00+00:00",
+      "topic": "市场趋势",
+      "priority": "中",
+      "source": "PV magazine（补充）",
+      "url": "https://www.pv-magazine.com/2026/12/14/south-korean-grid-operator-tests-remote-voltage-control-on-solar-plant/",
+      "summary": "韩国电力市场和电网运营商首次在该国远程控制公用事业规模太阳能发电厂的电压，使用国内开发的发电厂控制器来协调数十个系统",
+      "originalSummary": "South Korea’s power market and grid operator has remotely controlled voltage at a utility-scale solar plant for the first time in the country, using a domestically developed plant controller that coordinates dozens of inverters.",
+      "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
+      "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
+      "watch": "核对合作对象、MOU与正式合同的区别、项目容量、供货方和实际投运日期；产品发布另查功率、认证、质保与本地准入。",
+      "tech": "未分类",
+      "dataKind": "live",
+      "analysisKind": "evidence-cues",
+      "language": "en",
+      "sourceType": "media",
+      "jurisdiction": "地域适用性待复核",
+      "marketBasis": "正文明确提及市场",
+      "eventType": "市场/企业动态",
+      "policyDirection": "未判定",
+      "policyStage": "法规效力/执行阶段待核实",
+      "evidence": [],
+      "articleRead": true,
+      "translationStatus": "translated",
+      "collectedAt": "2026-12-14T12:47:08.021387+00:00",
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-14T12:49:04.838289+00:00"
+    },
+    {
+      "id": "08302fc6355a00730f4f5523",
+      "market": "韩国",
+      "title": "利用太阳能发电和热力的草莓温室供暖和制冷...农村发展局PVT技术示范",
+      "originalTitle": "태양광 전기와 열로 딸기 온실 냉난방… 농진청, PVT 기술 실증",
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-14T07:10:50+00:00",
+      "topic": "市场趋势",
+      "priority": "中",
+      "source": "韩国 Industry News",
+      "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=91470",
+      "summary": "[行业新闻记者Lee Geon-oh] 已经开发出一种技术，利用太阳能产生的电力来冷却草莓温室，并利用面板回收的热量在冬季供暖。",
+      "originalSummary": "[인더스트리뉴스 이건오 기자] 태양광으로 생산한 전기를 딸기 온실 냉방에 활용하고 패널에서 회수한 열을 겨울철 난방에 쓰는 기술이 개발됐다.",
+      "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
+      "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
+      "watch": "核对合作对象、MOU与正式合同的区别、项目容量、供货方和实际投运日期；产品发布另查功率、认证、质保与本地准入。",
+      "tech": "未分类",
+      "dataKind": "live",
+      "analysisKind": "evidence-cues",
+      "language": "ko",
+      "sourceType": "media",
+      "jurisdiction": "地域适用性待复核",
+      "marketBasis": "本地语言来源定位，地域适用性待复核",
+      "eventType": "市场/企业动态",
+      "policyDirection": "未判定",
+      "policyStage": "法规效力/执行阶段待核实",
+      "evidence": [],
+      "articleRead": true,
+      "translationStatus": "translated",
+      "collectedAt": "2026-12-14T12:47:08.021387+00:00",
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-14T12:49:10.988275+00:00"
+    },
+    {
+      "id": "ec1e7795b4afbc456d35eef2",
+      "market": "韩国",
+      "title": "政府制定 2027 年强制太阳能电池板回收计算标准",
+      "originalTitle": "정부, 2027년 태양광패널 재활용·회수의무량 산정기준 마련",
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-14T06:48:54+00:00",
+      "topic": "政策与补贴",
+      "priority": "中",
+      "source": "韩国能源日报",
+      "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=206125",
+      "summary": "[能源日报记者杨美爱]政府将制定详细标准，用于计算2027年太阳能电池板回收和回收义务。",
+      "originalSummary": "[에너지데일리 양미애 기자 ] 정부가 2027년도 태양광패널 재활용 및 회수의무량 산정에 적용할 세부 기준을 마련한다.",
+      "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
+      "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
+      "watch": "先核对政府原文的适用地区、对象、金额、申请期限和施行日期；不能将补助线索视为已生效支持政策。",
+      "tech": "未分类",
+      "dataKind": "live",
+      "analysisKind": "evidence-cues",
+      "language": "ko",
+      "sourceType": "media",
+      "jurisdiction": "地域适用性待复核",
+      "marketBasis": "本地语言来源定位，地域适用性待复核",
+      "eventType": "合作/供货",
+      "policyDirection": "未判定",
+      "policyStage": "法规效力/执行阶段待核实",
+      "evidence": [
+        {
+          "label": "项目/合作/产品原文线索",
+          "original": "태양광패널에는 유리와 알루미늄, 실리콘, 은 등 재활용 가능한 자원이 포함돼 있어 체계적인 회수와 재활용은 폐기물 처리 부담을 줄이는 동시에 유용자원의 재확보와 재생원료 공급망 확대에도 기여할 수 있다.。",
+          "chinese": "太阳能电池板含有玻璃、铝、硅和银等可回收资源，因此系统化的回收和循环利用可以减轻废物处理的负担，同时保留有用资源并确保回收原材料的供应链。"
+        }
+      ],
+      "articleRead": true,
+      "translationStatus": "translated",
+      "collectedAt": "2026-12-14T12:47:08.021387+00:00",
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-14T12:49:17.626018+00:00"
+    },
+    {
+      "id": "fa66938404fad689bccaa897",
+      "market": "韩国",
+      "title": "太阳能废弃物模块玻璃分离商业化...圆光科技荣获产业通商资源部长官表彰",
+      "originalTitle": "태양광 폐모듈 유리 분리 실용화...원광에스앤티, 산업통상부 장관 표창",
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-14T05:40:01+00:00",
+      "topic": "竞争动态",
+      "priority": "中",
+      "source": "韩国电气新闻",
+      "url": "https://www.electimes.com/news/articleView.html?idxno=376047",
+      "summary": "【提供=Wonkwang S&T】Wonkwang S&T首席执行官Wonkwang S&T在韩国首次开发了太阳能废弃组件回收系统的物理玻璃分离技术，并将其应用于实际流程，该技术已被政府商业化。",
+      "originalSummary": "[제공=원광에스앤티]이상헌 원광에스앤티 대표가 태양광 폐모듈 재활용 시스템의 물리적 유리 분리 기술을 국내 최초로 개발해 실제 공정에 적용한 원광에스앤티가 정부로부터 기술 실용화 성과를 인정받았다.",
+      "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
+      "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
+      "watch": "核对合作对象、MOU与正式合同的区别、项目容量、供货方和实际投运日期；产品发布另查功率、认证、质保与本地准入。",
+      "tech": "未分类",
+      "dataKind": "live",
+      "analysisKind": "evidence-cues",
+      "language": "ko",
+      "sourceType": "media",
+      "jurisdiction": "地域适用性待复核",
+      "marketBasis": "正文明确提及市场",
+      "eventType": "合作/供货",
+      "policyDirection": "未判定",
+      "policyStage": "法规效力/执行阶段待核实",
+      "evidence": [
+        {
+          "label": "项目/合作/产品原文线索",
+          "original": "산업통상부 장관 표창 수상을 통해 태양광 폐모듈 재자원화 기술을 인정받은 만큼 국내를 넘어 해외 진출에도 속도를 내겠다”며 “글로벌 시장에서 태양광 폐모듈 재자원화 사업으로 자원을 회수해 국내 자원안보와 핵심광물 공급망에 기여하고, 글로벌 경쟁력을 갖춘 미래폐자원 에너지 솔루션 기업으로 성장해 나가겠다”고 말했다.",
+          "chinese": "他表示：“由于我们的废弃太阳能电池组件回收技术已获得产业通商资源部长官的表彰，因此我们将加速向国内市场以外的海外市场扩张。”"
+        }
+      ],
+      "articleRead": true,
+      "translationStatus": "translated",
+      "collectedAt": "2026-12-14T12:47:08.021387+00:00",
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-14T12:49:25.538846+00:00"
+    },
+    {
+      "id": "27fbb3252f14d82a29dda25b",
+      "market": "韩国",
+      "title": "继公共采购服务之后，中小企业和初创企业部也撤销了“对直接建设太阳能发电结构的制裁”……收回押金是一项任务",
+      "originalTitle": "조달청 이어 중기부도 ‘태양광 구조물 직생 제재’ 철회…보증금 환수는 숙제",
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-13T23:41:14+00:00",
+      "topic": "竞争动态",
+      "priority": "中",
+      "source": "韩国电气新闻",
+      "url": "https://www.electimes.com/news/articleView.html?idxno=375986",
+      "summary": "修改、法庭败诉、民权委员会建议反映……从14日起适用未来效果，过去的弊端没有追溯追偿机制……企业维权之路被堵死。尽管依职权取消，公共采购局仍对合同押金的返还划定了界限……民事诉讼余烬",
+      "originalSummary": "개정·법원 패소·권익위 권고 반영…14일부터 장래효 적용 과거 불이익 소급 회복 장치 부재…기업들 권리 구제 길 막막 조달청 직권취소에도 계약보증금 반환 선 긋기…민사 소송 불씨 여전 2024년과 2025년 개정된 태양광발전장치 직접생산 기준 비교표.",
+      "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
+      "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
+      "watch": "核对合作对象、MOU与正式合同的区别、项目容量、供货方和实际投运日期；产品发布另查功率、认证、质保与本地准入。",
+      "tech": "未分类",
+      "dataKind": "live",
+      "analysisKind": "evidence-cues",
+      "language": "ko",
+      "sourceType": "media",
+      "jurisdiction": "地域适用性待复核",
+      "marketBasis": "正文明确提及市场",
+      "eventType": "政府招标/采购",
+      "policyDirection": "未判定",
+      "policyStage": "法规效力/执行阶段待核实",
+      "evidence": [
+        {
+          "label": "项目/合作/产品原文线索",
+          "original": "조달청 이어 중기부도 ‘태양광 구조물 직생 제재’ 철회…보증금 환수는 숙제",
+          "chinese": "继公共采购服务之后，中小企业和初创企业部也撤销了“对直接建设太阳能发电结构的制裁”……收回押金是一项任务"
+        }
+      ],
+      "articleRead": true,
+      "translationStatus": "translated",
+      "collectedAt": "2026-12-14T12:47:08.021387+00:00",
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-14T12:49:29.372549+00:00"
+    },
+    {
+      "id": "54648039f95ee9e066a0fef2",
+      "market": "韩国",
+      "title": "【聚焦】从直流配电到农业太阳能发电、电动汽车充电……用电安全标准显着提升",
+      "originalTitle": "[초점] 직류배전부터 영농형 태양광·전기차 충전까지…전기안전 기준 대폭 손질",
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-13T23:11:38+00:00",
+      "topic": "市场趋势",
+      "priority": "中",
+      "source": "韩国能源日报",
+      "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=206107",
+      "summary": "[能源日报记者宋秉勋]政府正在重组系统，大幅提高直流配电、农业太阳能发电、风力发电、电动汽车充电设施等能源转型过程中不断扩大的电力设施的安全管理标准。",
+      "originalSummary": "[에너지데일리 송병훈 기자 ]정부가 직류배전과 영농형 태양광, 풍력발전, 전기차 충전시설 등 에너지 전환 과정에서 확대되는 전기설비의 안전관리 기준을 대폭 손질하기 위한 제도 정비에 나섰다.",
+      "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
+      "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
+      "watch": "核对合作对象、MOU与正式合同的区别、项目容量、供货方和实际投运日期；产品发布另查功率、认证、质保与本地准入。",
+      "tech": "住宅屋顶组件",
+      "dataKind": "live",
+      "analysisKind": "evidence-cues",
+      "language": "ko",
+      "sourceType": "media",
+      "jurisdiction": "地域适用性待复核",
+      "marketBasis": "本地语言来源定位，地域适用性待复核",
+      "eventType": "市场/企业动态",
+      "policyDirection": "未判定",
+      "policyStage": "法规效力/执行阶段待核实",
+      "evidence": [],
+      "articleRead": true,
+      "translationStatus": "translated",
+      "collectedAt": "2026-12-14T12:47:08.021387+00:00",
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-14T12:49:33.372674+00:00"
+    },
     {
       "id": "f84767009ef520ef67126838",
       "market": "韩国",
@@ -201,7 +417,7 @@
       "evidence": [],
       "articleRead": false,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-13T11:57:53.426957+00:00",
+      "collectedAt": "2026-12-14T12:47:08.021387+00:00",
       "translationProvider": "繁体转简体（保留原文）",
       "translatedAt": "2026-12-12T13:55:50.098570+00:00"
     },
@@ -351,7 +567,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-13T11:57:53.426957+00:00",
+      "collectedAt": "2026-12-14T12:47:08.021387+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-11T13:58:15.078793+00:00"
     },
@@ -522,7 +738,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-13T11:57:53.426957+00:00",
+      "collectedAt": "2026-12-14T12:47:08.021387+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-11T13:58:22.859883+00:00"
     },
@@ -566,7 +782,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-13T11:57:53.426957+00:00",
+      "collectedAt": "2026-12-14T12:47:08.021387+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-11T13:57:59.411290+00:00"
@@ -606,10 +822,10 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-13T11:57:53.426957+00:00",
+      "collectedAt": "2026-12-14T12:47:08.021387+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-13T12:00:32.538362+00:00"
+      "translatedAt": "2026-12-14T12:49:56.767529+00:00"
     },
     {
       "id": "616199ca48b4faa0269d61df",
@@ -724,7 +940,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-13T11:57:53.426957+00:00",
+      "collectedAt": "2026-12-14T12:47:08.021387+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-11T13:58:28.590450+00:00"
     },
@@ -910,7 +1126,7 @@
       "collectedAt": "2026-12-10T13:20:17.192318+00:00",
       "datePrecision": "day",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-13T12:00:22.458338+00:00"
+      "translatedAt": "2026-12-14T12:49:51.481725+00:00"
     },
     {
       "id": "d0e067cf514a8beb0f08ba95",
@@ -941,7 +1157,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-13T11:57:53.426957+00:00",
+      "collectedAt": "2026-12-14T12:47:08.021387+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-11T13:58:34.534104+00:00"
     },
@@ -1168,7 +1384,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-13T11:57:53.426957+00:00",
+      "collectedAt": "2026-12-14T12:47:08.021387+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-04T02:02:41.142841+00:00"
@@ -1211,7 +1427,7 @@
       "collectedAt": "2026-12-08T10:02:10.481182+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-13T12:00:50.573496+00:00"
+      "translatedAt": "2026-12-14T12:50:05.477079+00:00"
     },
     {
       "id": "581545910c474a3e90148a7e",
@@ -1244,7 +1460,7 @@
       "translationStatus": "translated",
       "collectedAt": "2026-12-04T02:00:32.969145+00:00",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-13T12:01:28.755929+00:00"
+      "translatedAt": "2026-12-14T12:50:18.221514+00:00"
     },
     {
       "id": "09272d4d6406fce5fa91226e",
@@ -1347,7 +1563,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-13T11:57:53.426957+00:00",
+      "collectedAt": "2026-12-14T12:47:08.021387+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-03T02:03:48.268436+00:00"
     },
@@ -1526,7 +1742,7 @@
       "translationStatus": "translated",
       "collectedAt": "2026-12-02T01:44:28.483816+00:00",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-13T12:01:21.146832+00:00"
+      "translatedAt": "2026-12-14T12:50:29.212714+00:00"
     },
     {
       "id": "e5b834b30da6b6df1d9c5e53",
@@ -1818,7 +2034,7 @@
       "evidence": [],
       "articleRead": false,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-13T11:57:53.426957+00:00",
+      "collectedAt": "2026-12-14T12:47:08.021387+00:00",
       "datePrecision": "day",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-02T01:46:47.954292+00:00"
@@ -2068,7 +2284,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-13T11:57:53.426957+00:00",
+      "collectedAt": "2026-12-14T12:47:08.021387+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-28T00:59:33.597024+00:00"
     },
@@ -2441,7 +2657,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-13T11:57:53.426957+00:00",
+      "collectedAt": "2026-12-14T12:47:08.021387+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-28T00:59:43.870525+00:00"
     },
@@ -2474,7 +2690,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-13T11:57:53.426957+00:00",
+      "collectedAt": "2026-12-14T12:47:08.021387+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-30T00:58:20.615570+00:00"
     },
@@ -2690,7 +2906,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-13T11:57:53.426957+00:00",
+      "collectedAt": "2026-12-14T12:47:08.021387+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-26T01:00:22.643932+00:00"
     },
@@ -2885,7 +3101,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-13T11:57:53.426957+00:00",
+      "collectedAt": "2026-12-14T12:47:08.021387+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-21T00:56:03.033951+00:00"
@@ -2958,7 +3174,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-13T11:57:53.426957+00:00",
+      "collectedAt": "2026-12-14T12:47:08.021387+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-21T00:56:20.158189+00:00"
     },
@@ -4839,7 +5055,7 @@
       "collectedAt": "2026-11-09T00:47:14.595159+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-13T12:01:13.416092+00:00"
+      "translatedAt": "2026-12-14T12:50:14.243825+00:00"
     },
     {
       "id": "01996e8c12d8548b3e10a1f6",
@@ -4942,7 +5158,7 @@
       "evidence": [],
       "articleRead": false,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-13T11:57:53.426957+00:00",
+      "collectedAt": "2026-12-14T12:47:08.021387+00:00",
       "datePrecision": "day",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-04T12:42:43.281521+00:00"
@@ -5186,7 +5402,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-13T11:57:53.426957+00:00",
+      "collectedAt": "2026-12-14T12:47:08.021387+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-04T12:37:37.417477+00:00"
@@ -5292,7 +5508,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-13T11:57:53.426957+00:00",
+      "collectedAt": "2026-12-14T12:47:08.021387+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-04T12:27:09.963540+00:00"
@@ -5337,7 +5553,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-13T11:57:53.426957+00:00",
+      "collectedAt": "2026-12-14T12:47:08.021387+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-04T12:27:15.852513+00:00"
@@ -5410,7 +5626,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-13T11:57:53.426957+00:00",
+      "collectedAt": "2026-12-14T12:47:08.021387+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-04T12:27:19.599501+00:00"
@@ -5450,7 +5666,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-13T11:57:53.426957+00:00",
+      "collectedAt": "2026-12-14T12:47:08.021387+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-07T00:46:47.799702+00:00"
     },
@@ -5476,7 +5692,7 @@
       "originalSummary": "South Korea’s Ministry of Climate, Energy and Environment (MCEE) has unveiled its KRW1,000 trillion (US$747 billion) Korean Green Transformation (K-GX) industrial strategy.",
       "translationStatus": "translated",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-13T12:01:36.395925+00:00"
+      "translatedAt": "2026-12-14T12:50:32.554198+00:00"
     },
     {
       "id": "ecd33be5da742c15ff9a7d34",
@@ -5553,7 +5769,7 @@
       ],
       "articleRead": false,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-13T11:57:53.426957+00:00",
+      "collectedAt": "2026-12-14T12:47:08.021387+00:00",
       "translationProvider": "繁体转简体（保留原文）",
       "translatedAt": "2026-11-04T12:27:06.866299+00:00"
     },
@@ -5620,7 +5836,7 @@
       "evidence": [],
       "articleRead": false,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-13T11:57:53.426957+00:00",
+      "collectedAt": "2026-12-14T12:47:08.021387+00:00",
       "datePrecision": "day",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-04T12:37:36.031964+00:00"
@@ -5654,7 +5870,7 @@
       "evidence": [],
       "articleRead": false,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-13T11:57:53.426957+00:00",
+      "collectedAt": "2026-12-14T12:47:08.021387+00:00",
       "datePrecision": "day",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-04T12:37:40.881409+00:00"
@@ -5845,8 +6061,8 @@
   ],
   "translation": {
     "status": "partial",
-    "at": "2026-12-13T11:59:38.958329+00:00",
-    "translatedThisRun": 8,
+    "at": "2026-12-14T12:48:55.243539+00:00",
+    "translatedThisRun": 13,
     "remaining": 2,
     "validationFailures": 2,
     "error": null,
