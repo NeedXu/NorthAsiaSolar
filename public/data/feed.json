@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "mode": "live",
-  "attemptedAt": "2026-12-17T04:52:53.904763+00:00",
-  "lastSuccessAt": "2026-12-17T04:52:53.904763+00:00",
+  "attemptedAt": "2026-12-18T04:13:10.840857+00:00",
+  "lastSuccessAt": "2026-12-18T04:13:10.840857+00:00",
   "status": "ok",
   "sources": [
     {
@@ -65,7 +65,7 @@
       "name": "韩国 Industry News",
       "url": "https://www.industrynews.co.kr/rss/allArticle.xml",
       "state": "ok",
-      "matched": 1,
+      "matched": 2,
       "language": "ko",
       "sourceType": "media"
     },
@@ -73,7 +73,7 @@
       "name": "韩国电气新闻",
       "url": "https://www.electimes.com/rss/allArticle.xml",
       "state": "ok",
-      "matched": 4,
+      "matched": 1,
       "language": "ko",
       "sourceType": "media"
     },
@@ -121,7 +121,7 @@
       "name": "PV magazine（补充）",
       "url": "https://www.pv-magazine.com/feed/",
       "state": "ok",
-      "matched": 1,
+      "matched": 0,
       "language": "en",
       "sourceType": "media"
     },
@@ -136,9 +136,192 @@
   ],
   "items": [
     {
+      "id": "85c917c172544421c4d173ac",
+      "market": "日本",
+      "title": "[12/18发布] 挑战不断变化的市场！电池杂志第 02 卷",
+      "originalTitle": "【12/18発行】変遷する市場に挑め！BATTERY JOURNAL vol.02",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T03:00:35+00:00",
+      "topic": "市场趋势",
+      "priority": "中",
+      "source": "日本 SOLAR JOURNAL",
+      "url": "https://solarjournal.jp/news/69044/",
+      "summary": "Kiminori Hiromachi的采访和文字 特色企业 ● Tensor Energy 利用电力AI优化蓄电池的市场运营 启动低压太阳能发电厂的再生业务 ● Bluefield Energy 通过AI聚合实现利润最大化 什么是跨多个市场的“高级运营” ● 新日铁工程“运营时间”",
+      "originalSummary": "取材・文／廣町公則 注目企業 ● Tensor Energy 電力AIで蓄電池の市場運用を最適化 低圧太陽光発電所の再生事業にも着手 ● Bluefield Energy AIアグリゲーションで収益を最大化 複数市場を横断する「高度運用」とは ● 日鉄エンジニアリング 「運用の時代」に選ばれるアグリゲーター 日鉄エンジニアリングの「FIP転＋蓄電池」支援 ● AI.net AI.netが提供する蓄電所ソリューション 「ラブバッテリー」で電力価値と収益を最大化 ● エコ革 系統用蓄電所の開発を一貫して担う 「エコ革」の総合力と地域連携 »無料電",
+      "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
+      "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
+      "watch": "核对合作对象、MOU与正式合同的区别、项目容量、供货方和实际投运日期；产品发布另查功率、认证、质保与本地准入。",
+      "tech": "未分类",
+      "dataKind": "live",
+      "analysisKind": "evidence-cues",
+      "language": "ja",
+      "sourceType": "media",
+      "jurisdiction": "地域适用性待复核",
+      "marketBasis": "本地语言来源定位，地域适用性待复核",
+      "eventType": "市场/企业动态",
+      "policyDirection": "未判定",
+      "policyStage": "法规效力/执行阶段待核实",
+      "evidence": [],
+      "articleRead": true,
+      "translationStatus": "translated",
+      "collectedAt": "2026-12-18T04:13:10.840857+00:00",
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-18T04:15:44.078631+00:00"
+    },
+    {
+      "id": "3a2a4e80a9fcc99e8624f12f",
+      "market": "韩国",
+      "title": "Mohat、阳光绿色合作社11月宣布...商业运营太阳能发电量超过180MW",
+      "originalTitle": "모햇, 햇살그린협동조합 11월 공시… 상업운전 태양광 180MW 돌파",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T01:25:56+00:00",
+      "topic": "竞争动态",
+      "priority": "中",
+      "source": "韩国 Industry News",
+      "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=91792",
+      "summary": "[行业新闻记者 Jeong Han-kyo] H Energy运营的可再生能源投资平台Mohat的代表合作社阳光绿色合作社记录了1,487个商业运营的太阳能发电厂。",
+      "originalSummary": "[인더스트리뉴스 정한교 기자] 에이치에너지가 운영하는 재생에너지 투자 플랫폼 모햇의 대표 협동조합인 햇살그린협동조합이 상업운전 태양광발전소 1,487개소를 기록했다.",
+      "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
+      "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
+      "watch": "核对合作对象、MOU与正式合同的区别、项目容量、供货方和实际投运日期；产品发布另查功率、认证、质保与本地准入。",
+      "tech": "住宅屋顶组件",
+      "dataKind": "live",
+      "analysisKind": "evidence-cues",
+      "language": "ko",
+      "sourceType": "media",
+      "jurisdiction": "地域适用性待复核",
+      "marketBasis": "本地语言来源定位，地域适用性待复核",
+      "eventType": "项目竣工/投运",
+      "policyDirection": "未判定",
+      "policyStage": "法规效力/执行阶段待核实",
+      "evidence": [
+        {
+          "label": "项目/合作/产品原文线索",
+          "original": "모햇, 햇살그린협동조합 11월 공시… 상업운전 태양광 180MW 돌파",
+          "chinese": "Mohat、阳光绿色合作社11月宣布...商业运营太阳能发电量超过180MW"
+        }
+      ],
+      "articleRead": true,
+      "translationStatus": "translated",
+      "collectedAt": "2026-12-18T04:13:10.840857+00:00",
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-18T04:15:09.798059+00:00"
+    },
+    {
+      "id": "55362d56d6b68cdac6e8e5e1",
+      "market": "韩国",
+      "title": "金成焕部长参观淳昌阳光收入村...探讨太阳能并网",
+      "originalTitle": "김성환 장관, 순창 햇빛소득마을 방문… 태양광 계통연계 논의",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T08:51:30+00:00",
+      "topic": "市场趋势",
+      "priority": "中",
+      "source": "韩国 Industry News",
+      "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=91769",
+      "summary": "[行业新闻记者Lee Gen-o] 全罗北道淳昌郡的柳村和芝山村正在各自开展近1兆瓦的居民参与式太阳能发电项目，气候能源环境部正在考虑将这两个村庄并入电网的计划。",
+      "originalSummary": "[인더스트리뉴스 이건오 기자] 전북 순창군 유촌마을과 지산마을이 각각 1MW에 가까운 주민참여형 태양광 발전사업을 추진하는 가운데, 기후에너지환경부가 두 마을의 전력망 연결 방안을 논의한다.",
+      "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
+      "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
+      "watch": "核对合作对象、MOU与正式合同的区别、项目容量、供货方和实际投运日期；产品发布另查功率、认证、质保与本地准入。",
+      "tech": "未分类",
+      "dataKind": "live",
+      "analysisKind": "evidence-cues",
+      "language": "ko",
+      "sourceType": "media",
+      "jurisdiction": "地域适用性待复核",
+      "marketBasis": "本地语言来源定位，地域适用性待复核",
+      "eventType": "市场/企业动态",
+      "policyDirection": "未判定",
+      "policyStage": "法规效力/执行阶段待核实",
+      "evidence": [],
+      "articleRead": true,
+      "translationStatus": "translated",
+      "collectedAt": "2026-12-18T04:13:10.840857+00:00",
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-18T04:15:15.054698+00:00"
+    },
+    {
+      "id": "be66d598ff3aa30abc65f2e3",
+      "market": "韩国",
+      "title": "农业太阳能法实施...建立扩大农业生产与可再生能源双赢模式",
+      "originalTitle": "영농형 태양광 법 시행…농업 생산·재생에너지 확대 상생모델 구축",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T08:32:46+00:00",
+      "topic": "竞争动态",
+      "priority": "中",
+      "source": "韩国能源日报",
+      "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=206307",
+      "summary": "17日(星期四)在韩国新闻中心举行的“农业太阳能技术开发及系统流通推广业务协议仪式”上，韩国能源机构委员长崔在官(照片右三)和乡村振兴厅长官李升敦出席。",
+      "originalSummary": "17일(목) 한국프레스센터에서 개최된 ‘영농형 태양광 기술개발 및 제도·보급 활성화를 위한 업무협약식’에서 한국에너지공단 최재관 이사장(사진 우측 세번째)과 농촌진흥청 이승돈 청장(사진 우측 네번째)이 관계자들과 기념 촬영을 하고 있다.[사진=한국에너지공단 제공] [에너지데일리 변국영 기자] 농업 생산과 재생에너지 발전을 병행하는 영농형 태양광의 제도적 기반이 마련되면서 농업인의 소득 증대와 농촌지역 에너지 자립을 연계한 사업모델 구축이 추진",
+      "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
+      "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
+      "watch": "核对合作对象、MOU与正式合同的区别、项目容量、供货方和实际投运日期；产品发布另查功率、认证、质保与本地准入。",
+      "tech": "未分类",
+      "dataKind": "live",
+      "analysisKind": "evidence-cues",
+      "language": "ko",
+      "sourceType": "media",
+      "jurisdiction": "地域适用性待复核",
+      "marketBasis": "本地语言来源定位，地域适用性待复核",
+      "eventType": "合作意向/MOU",
+      "policyDirection": "未判定",
+      "policyStage": "法规效力/执行阶段待核实",
+      "evidence": [
+        {
+          "label": "项目/合作/产品原文线索",
+          "original": "영농형 태양광 법 시행…농업 생산·재생에너지 확대 상생모델 구축 17일(목) 한국프레스센터에서 개최된 ‘영농형 태양광 기술개발 및 제도·보급 활성화를 위한 업무협약식’에서 한국에너지공단 최재관 이사장(사진 우측 세번째)과 농촌진흥청 이승돈 청장(사진 우측 네번째)이 관계자들과 기념 촬영을 하고 있다.[사진=한국에너지공단 제공] [에너지데일리 변국영 기자] 농업 생산과 재생에너지 발전을 병행하는 영농형 태양광의 제도적 기반이 마련되면서 농업인의 소득 증대와 농촌지역 에너지 자립을 연계한 사업모델 구축이 추진된다.。",
+          "chinese": "农业太阳能法实施...建立扩大农业生产和可再生能源的双赢模式 韩国能源公司17日（周四）在韩国新闻中心举行了“农业太阳能技术开发和系统及流通活性化商业协议仪式”。"
+        }
+      ],
+      "articleRead": true,
+      "translationStatus": "translated",
+      "collectedAt": "2026-12-18T04:13:10.840857+00:00",
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-18T04:15:24.212100+00:00"
+    },
+    {
+      "id": "e8f26d3e657ae8b1d37433ca",
+      "market": "韩国",
+      "title": "【直流时代，用电安全有差距】停车场、屋顶太阳能兴起……直流带电防触电、电弧防火安全网是‘差距’",
+      "originalTitle": "[직류 시대, 전기안전의 빈틈(中)] 주차장·옥상 태양광 느는데...DC 활선 감전·아크 화재 안전망은 ‘빈틈’",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T06:36:49+00:00",
+      "topic": "竞争动态",
+      "priority": "中",
+      "source": "韩国电气新闻",
+      "url": "https://www.electimes.com/news/articleView.html?idxno=376214",
+      "summary": "公共停车场强制安装太阳能以及《分布式能源法》的实施正在普及城市设施。 600-1500V直流线路事故风险增加...过去5年发生535起火灾国内快速断电、中小型法规缺口... SMAR",
+      "originalSummary": "공영주차장 태양광 의무화·분산에너지법 시행으로 도심설비 확산 600~1500V DC선로 사고 위험 증가세...최근 5년 간 535건 화재 국내 급속차단·중소규모 규정 공백...스마트파워, 국산 이중화 RSD 눈길 [제작=AI 생성] 분산에너지 활성화 특별법 시행과 공영주차장 태양광 설치 의무화로 도심 생활권에 태양광 설비가 빠르게 늘고 있지만 화재·감전 예방을 위한 안전 기준은 보급 속도를 따라가지 못하고",
+      "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
+      "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
+      "watch": "核对合作对象、MOU与正式合同的区别、项目容量、供货方和实际投运日期；产品发布另查功率、认证、质保与本地准入。",
+      "tech": "住宅屋顶组件",
+      "dataKind": "live",
+      "analysisKind": "evidence-cues",
+      "language": "ko",
+      "sourceType": "media",
+      "jurisdiction": "地域适用性待复核",
+      "marketBasis": "本地语言来源定位，地域适用性待复核",
+      "eventType": "合作/供货",
+      "policyDirection": "未判定",
+      "policyStage": "法规效力/执行阶段待核实",
+      "evidence": [
+        {
+          "label": "项目/合作/产品原文线索",
+          "original": "일반적인 건축물은 화재 발생 시 주전원을 차단해 전기 공급을 끊을 수 있지만 태양광은 낮 시간 햇빛이 비치는 한 모듈에서 끊임없이 전기를 생산한다.。",
+          "chinese": "典型的建筑物在发生火灾时会切断主电源，但只要白天有阳光照射，太阳能就会不断地从模块中产生电力。"
+        }
+      ],
+      "articleRead": true,
+      "translationStatus": "translated",
+      "collectedAt": "2026-12-18T04:13:10.840857+00:00",
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-18T04:15:33.061954+00:00"
+    },
+    {
       "id": "c31e102b00567e100bc94924",
       "market": "日本",
-      "title": "特里娜太阳,世界上只有一个公司,基瓦PVEL的“PV模块可靠分数卡”8个项目中被选为“顶级制作人”",
+      "title": "天合光能是全球唯一一家在 Kiwa PVEL“光伏组件可靠性记分卡”全部八个类别中均被评为“最佳表现者”的公司",
       "originalTitle": "トリナ・ソーラー、世界でただ1社、Kiwa PVELの「PVモジュール信頼性スコアカード」 ８項目全てで「トップパフォーマー」に選出",
       "date": "2026-12-17",
       "publishedAt": "2026-12-17T02:27:46+00:00",
@@ -146,7 +329,7 @@
       "priority": "中",
       "source": "天合光能日本官方",
       "url": "https://www.trinasolar.com/jp/%E3%83%88%E3%83%AA%E3%83%8A%E3%82%BD%E3%83%BC%E3%83%A9%E3%83%BC%E4%B8%96%E7%95%8C%E3%81%A7%E3%81%9F%E3%81%A01%E7%A4%BEKiwa-PVEL%E3%81%AEPV%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB%E4%BF%A1%E9%A0%BC%E6%80%A7%E3%82%B9%E3%82%B3%E3%82%A2%E3%82%AB%E3%83%BC%E3%83%89-%EF%BC%98%E9%A0%85%E7%9B%AE%E5%85%A8%E3%81%A6%E3%81%A7%E3%83%88%E3%83%83%E3%83%97%E3%83%91%E3%83%95%E3%82%A9%E3%83%BC%E3%83%9E%E3%83%BC%E3%81%AB%E9%81%B8%E5%87%BA/",
-      "summary": "tschland / Schweiz / Österreich France / Suisse / Belgique España Italia Polska NA America LAC América Latina Brasil 关于 特里纳太阳能 模块 电源 电源 电源 电源",
+      "summary": "tschland / Schweiz/ Österreich France / Suisse / Belgique España Italia Polska NA America LAC América Latina Brasil 关于天合光能组件 储能暂停",
       "originalSummary": "tschland / Schweiz/ Österreich France / Suisse / Belgique España Italia Polska NA America LAC América Latina Brasil トリナ・ソーラーについて モジュール 蓄電 サステナビリティ パートナーリソース トリナ・ソーラーについて 企業概要 技術革新 品質 ニュース ダウンロード モジュール Vertex Nシリーズ Vertex S+シリーズ 蓄電 大型産業用蓄電池 住宅蓄電池システム サステナビリティ 環境 社会 ガバナンス 方針およびレポート パートナーリソース ダウンロード 太陽光発電用語集 お問い合わせ Select region / language Globa",
       "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
       "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
@@ -165,21 +348,21 @@
       "articleRead": true,
       "translationStatus": "translated",
       "collectedAt": "2026-12-17T04:52:53.904763+00:00",
-      "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-17T04:57:32.560558+00:00"
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-18T04:15:51.977609+00:00"
     },
     {
       "id": "1b5dde4137b9baded018fb62",
       "market": "日本",
-      "title": "【明天举行!】省能源再能源能源的引入诺哈在ENEX上“深化”!在冷网东京ENEX2027特别讲座、布斯出展决定!",
-      "originalTitle": "【明日開催！】省エネ・再エネ・エネマネの導入ノウハウをENEXで”より”深める！クール・ネット東京 ENEX2027にて特別講演・ブース出展決定！",
+      "title": "【今日举行！ ] 通过 ENEX 加深您在节能、可再生能源和能源管理方面的专业知识！ Cool Net Tokyo ENEX2027将展出特别讲座和展位！",
+      "originalTitle": "【本日開催！】省エネ・再エネ・エネマネの導入ノウハウをENEXで”より”深める！クール・ネット東京 ENEX2027にて特別講演・ブース出展決定！",
       "date": "2026-12-17",
       "publishedAt": "2026-12-17T01:00:27+00:00",
       "topic": "市场趋势",
       "priority": "中",
       "source": "日本 SOLAR JOURNAL",
       "url": "https://solarjournal.jp/event/68765/",
-      "summary": "【再能源】房地产消化再能源、储能设施引入促进业务 太阳能发电和储电池等,将解释为协助在该场所消耗自己发电的“房地产消化”设施引入的补贴。",
+      "summary": "[可再生能源] 促进引进本地生产和本地消费的可再生能源和储能设备的项目 我们将解释支持引进“本地生产和本地消费”设备的补贴，例如太阳能发电和蓄电池，这些设备消耗您公司现场产生的电力。",
       "originalSummary": "【再エネ】地産地消型再エネ・蓄エネ設備導入促進事業 太陽光発電や蓄電池など、自社で発電した電力をその場で消費する「地産地消型」の設備導入を支援する助成金について解説します。",
       "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
       "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
@@ -197,14 +380,14 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-17T04:52:53.904763+00:00",
-      "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-17T04:57:53.216618+00:00"
+      "collectedAt": "2026-12-18T04:13:10.840857+00:00",
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-18T04:16:00.228506+00:00"
     },
     {
       "id": "6b6af32bebec9d4cbb43b291",
       "market": "韩国",
-      "title": "从三田到电生产... 管道,三个个定制的阳光发电",
+      "title": "利用人参田发电...庆北省为人参开发定制农业太阳能发电",
       "originalTitle": "인삼밭에서 전기까지 생산… 경북도, 인삼 맞춤형 영농형 태양광 개발",
       "date": "2026-12-17",
       "publishedAt": "2026-12-17T00:34:24+00:00",
@@ -212,7 +395,7 @@
       "priority": "中",
       "source": "韩国 Industry News",
       "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=91685",
-      "summary": "随着农型太阳光相关的制度基础的建立,考虑到种植性生育特性的个性化技术发展也在积极发展。",
+      "summary": "[行业新闻记者 Jeong Han-kyo] 随着农业太阳能的制度基础的建立，考虑到每种作物生长特征的定制技术的开发也变得活跃。",
       "originalSummary": "[인더스트리뉴스 정한교 기자] 영농형 태양광 관련 제도적 기반이 마련되면서 작물별 생육 특성을 고려한 맞춤형 기술 개발도 활발해지고 있다.",
       "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
       "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
@@ -231,8 +414,8 @@
       "articleRead": true,
       "translationStatus": "translated",
       "collectedAt": "2026-12-17T04:52:53.904763+00:00",
-      "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-17T04:56:01.380129+00:00"
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-18T04:15:40.654055+00:00"
     },
     {
       "id": "0730e5f165db52bac2669642",
@@ -269,7 +452,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-17T04:52:53.904763+00:00",
+      "collectedAt": "2026-12-18T04:13:10.840857+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-16T11:13:47.389227+00:00"
@@ -309,15 +492,55 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-16T11:11:47.117518+00:00",
+      "collectedAt": "2026-12-18T04:13:10.840857+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-16T11:13:55.165107+00:00"
     },
     {
+      "id": "2a71bae87bdebbeb6757cba1",
+      "market": "日本",
+      "title": "关于中央环境审议会循环型社会专门委员会太阳能发电设备回收系统专门委员会、产业结构委员会创新环境专门委员会资源循环经济专门委员会联席会议（第十二次）",
+      "originalTitle": "中央環境審議会循環型社会部会太陽光発電設備リサイクル制度小委員会・産業構造審議会イノベーション・環境分科会資源循環経済小委員会太陽光発電設備リサイクルワーキング グループ 合同会議（第12回）の開催について",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-16T15:00:00+00:00",
+      "topic": "政策与补贴",
+      "priority": "高",
+      "source": "日本环境省",
+      "url": "https://www.env.go.jp/press/press_05943.html",
+      "summary": "新闻发布 首页 新闻/公关 新闻发布一览 中央环境委员会、循环型社会分委会、太阳能发电设备回收系统分委会、产业结构委员会、创新与环境分委会、资源循环经济分委会、太阳能发电设备回收工作组联席会议（第十二次） 打印本文 2026",
+      "originalSummary": "報道発表資料 ホーム 報道・広報 報道発表一覧 中央環境審議会循環型社会部会太陽光発電設備リサイクル制度小委員会・産業構造審議会イノベーション・環境分科会資源循環経済小委員会太陽光発電設備リサイクルワーキング グループ 合同会議（第12回）の開催について この記事を印刷 2026年12月17日 再生循環 中央環境審議会循環型社会部会太陽光発電設備リサイクル制度小委員会・産業構造審議会イノベーション・環境分科会資源循環経済小委員会太陽光発電設備リサイクルワーキング グループ 合同会議（第12回）の開催について To E",
+      "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
+      "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
+      "watch": "先核对政府原文的适用地区、对象、金额、申请期限和施行日期；不能将补助线索视为已生效支持政策。",
+      "tech": "未分类",
+      "dataKind": "live",
+      "analysisKind": "evidence-cues",
+      "language": "ja",
+      "sourceType": "government",
+      "jurisdiction": "日本（公告适用范围待核实）",
+      "marketBasis": "官方发布机构辖区，公告适用范围待核实",
+      "eventType": "政策公告",
+      "policyDirection": "未判定",
+      "policyStage": "法规效力/执行阶段待核实",
+      "evidence": [
+        {
+          "label": "政策公告原文线索",
+          "original": "中央環境審議会循環型社会部会太陽光発電設備リサイクル制度小委員会・産業構造審議会イノベーション・環境分科会資源循環経済小委員会太陽光発電設備リサイクルワーキング グループ 合同会議（第12回）の開催について",
+          "chinese": "关于中央环境审议会循环型社会专门委员会太阳能发电设备回收系统专门委员会、产业结构委员会创新环境专门委员会资源循环经济专门委员会联席会议（第十二次）"
+        }
+      ],
+      "articleRead": true,
+      "translationStatus": "translated",
+      "collectedAt": "2026-12-18T04:13:10.840857+00:00",
+      "datePrecision": "timestamp",
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-18T04:15:03.303622+00:00"
+    },
+    {
       "id": "e89713ec88f3d758994b5ce2",
       "market": "日本",
-      "title": "日本公司测试太阳能集成材料",
+      "title": "日本公司测试用于斜坡防护的太阳能集成材料",
       "originalTitle": "Japanese company testing solar-integrated materials for slope protection",
       "date": "2026-12-16",
       "publishedAt": "2026-12-16T13:47:19+00:00",
@@ -325,7 +548,7 @@
       "priority": "中",
       "source": "PV magazine（补充）",
       "url": "https://www.pv-magazine.com/2026/12/16/japanese-company-testing-solar-integrated-materials-for-slope-protection/",
-      "summary": "咨询公司太平洋顾问已经启动了一项示范项目,以评估将光伏模块集成到防滑材料的技术可行性。",
+      "summary": "咨询公司 Pacific Consultants 启动了一个示范项目，以评估将光伏组件集成到护坡材料中的技术可行性。",
       "originalSummary": "consultancy Pacific Consultants has launched a demonstration project to assess the technical feasibility of integrating photovoltaic modules into slope protection materials.",
       "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
       "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
@@ -344,19 +567,19 @@
         {
           "label": "项目/合作/产品原文线索",
           "original": "ompany testing solar-integrated materials for slope protection Japanese engineering consultancy Pacific Consultants has launched a demonstration project to assess the technical feasibility of integrating photovoltaic modules into slope protection materials.。",
-          "chinese": "太阳能集成材料测试 防滑防滑 日本工程顾问 太平洋顾问已经启动了一项示威项目,以评估集成光伏模式的技术可行性"
+          "chinese": "公司测试用于斜坡防护的太阳能集成材料 日本工程咨询公司 Pacific Consultants 启动了一个示范项目，以评估集成光伏模块的技术可行性"
         }
       ],
       "articleRead": true,
       "translationStatus": "translated",
       "collectedAt": "2026-12-17T04:52:53.904763+00:00",
-      "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-17T04:58:10.710817+00:00"
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-18T04:16:08.245788+00:00"
     },
     {
       "id": "e32b3376604ee48b2b6b7f2f",
       "market": "韩国",
-      "title": "北方也将以太阳能发育为主。",
+      "title": "庆尚北道开始开发人参定制农业太阳能",
       "originalTitle": "경북도, 인삼 맞춤형 영농형 태양광 개발 나선다",
       "date": "2026-12-16",
       "publishedAt": "2026-12-16T12:05:28+00:00",
@@ -364,7 +587,7 @@
       "priority": "中",
       "source": "韩国电气新闻",
       "url": "https://www.electimes.com/news/articleView.html?idxno=376182",
-      "summary": "印三田建造农业,电力也生产, - 风气人三研究所,床种植利用“印三定制的灵农型太阳光”技术开发启动 - 工作场地解决·量减少最小化,电力收入增加农民",
+      "summary": "- 人参田耕作和发电 - 丰基人参研究所开始开发利用床耕栽培的“人参定制农业太阳能”技术 - 解决连续歉收的问题，最大限度地减少产量减少，增加农民的电力收入",
       "originalSummary": "- 인삼밭에서 농사도 짓고 전기도 생산, - 풍기인삼연구소, 베드재배 활용 ‘인삼 맞춤형 영농형 태양광’ 기술 개발 착수 - 연작장해 해결·수량 감소 최소화, 전력 소득 더해 농가 소득 다변화 인삼 재배에 필수적인 해가림 시설을 태양광 발전설비로 활용하는 기술이 개발된다.",
       "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
       "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
@@ -383,13 +606,13 @@
       "articleRead": true,
       "translationStatus": "translated",
       "collectedAt": "2026-12-17T04:52:53.904763+00:00",
-      "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-17T04:56:23.230113+00:00"
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-18T04:15:47.657316+00:00"
     },
     {
       "id": "7ba9a69f5a9f6c4b79cf6749",
       "market": "韩国",
-      "title": "白天剩下的太阳能电在夜间加热......提供零能源家居实验",
+      "title": "夜间利用白天剩余的太阳能供暖……济州岛零能耗住宅示范",
       "originalTitle": "낮에 남은 태양광 전기로 밤에 난방…제주서 제로에너지주택 실증",
       "date": "2026-12-16",
       "publishedAt": "2026-12-16T10:06:19+00:00",
@@ -397,7 +620,7 @@
       "priority": "中",
       "source": "韩国电气新闻",
       "url": "https://www.electimes.com/news/articleView.html?idxno=376180",
-      "summary": "- 吉泽TP,电动汽车使用后电池使用的20kWh级家庭用ESS建设 - 太阳光·热泵连接,夜间加热辅助... 停电时紧急电源利用吉泽西阿瓦尔城家居安装的电动汽车",
+      "summary": "- Jeju TP，使用电动汽车后，使用电池构建 20kWh 家用 ESS - 通过连接太阳能和热泵，辅助夜间供暖... 在济州市涯月邑的一户家庭中安装电动汽车，以便在停电时利用应急电源",
       "originalSummary": "- 제주TP, 전기차 사용후 배터리 활용한 20kWh급 가정용 ESS 구축 - 태양광·히트펌프 연계해 야간 난방 보조…정전 시 비상전원 활용 제주시 애월읍 가정주택에 설치된 전기차 사용후 배터리 기반 20kWh급 에너지저장장치(ESS).",
       "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
       "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
@@ -416,14 +639,14 @@
         {
           "label": "项目/合作/产品原文线索",
           "original": "제주TP는 여기에 태양광 전력 공급과 배터리 충·방전을 통합 제어하는 10kW급 하이브리드 인버터와 전기차 사용후 배터리로 제작한 20kWh급 ESS를 연계했다.。",
-          "chinese": "ZhejiTP在这里结合了由太阳能供应和电池充电和防电控制的10kW级混合输入器和电动汽车使用后电池制成的20kWh级ESS。"
+          "chinese": "Jeju TP将集太阳能供电和电池充放电控制于一体的10kW混合逆变器与由废旧电动汽车电池制成的20kWh ESS连接起来。"
         }
       ],
       "articleRead": true,
       "translationStatus": "translated",
       "collectedAt": "2026-12-17T04:52:53.904763+00:00",
-      "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-17T04:56:57.293408+00:00"
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-18T04:15:56.731830+00:00"
     },
     {
       "id": "21432eeb4d5f06dac27571e8",
@@ -454,7 +677,7 @@
       "evidence": [],
       "articleRead": false,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-17T04:52:53.904763+00:00",
+      "collectedAt": "2026-12-18T04:13:10.840857+00:00",
       "translationProvider": "繁体转简体（保留原文）",
       "translatedAt": "2026-12-16T11:13:42.848983+00:00"
     },
@@ -859,7 +1082,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-17T04:52:53.904763+00:00",
+      "collectedAt": "2026-12-18T04:13:10.840857+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-16T11:14:19.142865+00:00"
     },
@@ -1003,7 +1226,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-17T04:52:53.904763+00:00",
+      "collectedAt": "2026-12-18T04:13:10.840857+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-15T18:41:03.777253+00:00"
     },
@@ -1050,7 +1273,7 @@
       "collectedAt": "2026-12-17T04:52:53.904763+00:00",
       "datePrecision": "day",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-17T04:55:24.511965+00:00"
+      "translatedAt": "2026-12-18T04:16:59.888060+00:00"
     },
     {
       "id": "9ee69cdd5a217609a62c2f85",
@@ -1092,10 +1315,10 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-17T04:52:53.904763+00:00",
+      "collectedAt": "2026-12-18T04:13:10.840857+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-17T04:55:55.838067+00:00"
+      "translatedAt": "2026-12-18T04:17:17.986444+00:00"
     },
     {
       "id": "ae2331407c9055f1341b9a3a",
@@ -1379,7 +1602,7 @@
       "evidence": [],
       "articleRead": false,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-17T04:52:53.904763+00:00",
+      "collectedAt": "2026-12-18T04:13:10.840857+00:00",
       "translationProvider": "繁体转简体（保留原文）",
       "translatedAt": "2026-12-12T13:55:50.098570+00:00"
     },
@@ -1529,7 +1752,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-17T04:52:53.904763+00:00",
+      "collectedAt": "2026-12-18T04:13:10.840857+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-11T13:58:15.078793+00:00"
     },
@@ -1751,10 +1974,10 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-17T04:52:53.904763+00:00",
+      "collectedAt": "2026-12-18T04:13:10.840857+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-17T04:55:35.022947+00:00"
+      "translatedAt": "2026-12-18T04:16:33.496311+00:00"
     },
     {
       "id": "616199ca48b4faa0269d61df",
@@ -1837,8 +2060,8 @@
     {
       "id": "212d3c87c0fbc723e6e0833e",
       "market": "日本",
-      "title": "[客户现实] 数据中心需求快速增长：可再生能源引入现状和意外障碍",
-      "originalTitle": "【需要家のリアル】急増するデータセンター需要 再エネ導入の現状と意外な壁とは",
+      "title": "日本数据中心协会谈数据中心引入可再生能源的现状和障碍",
+      "originalTitle": "日本データセンター協会が語る データセンターにおける再エネ導入の現状と障壁とは",
       "date": "2026-12-09",
       "publishedAt": "2026-12-09T03:00:01+00:00",
       "topic": "竞争动态",
@@ -1869,9 +2092,9 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-17T04:52:53.904763+00:00",
+      "collectedAt": "2026-12-18T04:13:10.840857+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
-      "translatedAt": "2026-12-11T13:58:28.590450+00:00"
+      "translatedAt": "2026-12-18T04:16:12.700140+00:00"
     },
     {
       "id": "76f2ada1dc7760ca8c862ba6",
@@ -2055,7 +2278,7 @@
       "collectedAt": "2026-12-10T13:20:17.192318+00:00",
       "datePrecision": "day",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-17T04:56:14.780302+00:00"
+      "translatedAt": "2026-12-18T04:17:30.396324+00:00"
     },
     {
       "id": "d0e067cf514a8beb0f08ba95",
@@ -2086,7 +2309,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-17T04:52:53.904763+00:00",
+      "collectedAt": "2026-12-18T04:13:10.840857+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-11T13:58:34.534104+00:00"
     },
@@ -2313,7 +2536,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-17T04:52:53.904763+00:00",
+      "collectedAt": "2026-12-18T04:13:10.840857+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-04T02:02:41.142841+00:00"
@@ -2356,7 +2579,7 @@
       "collectedAt": "2026-12-08T10:02:10.481182+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-17T04:56:41.629421+00:00"
+      "translatedAt": "2026-12-18T04:17:46.785855+00:00"
     },
     {
       "id": "581545910c474a3e90148a7e",
@@ -2389,7 +2612,7 @@
       "translationStatus": "translated",
       "collectedAt": "2026-12-04T02:00:32.969145+00:00",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-17T04:58:19.279055+00:00"
+      "translatedAt": "2026-12-18T04:18:29.587022+00:00"
     },
     {
       "id": "09272d4d6406fce5fa91226e",
@@ -2492,7 +2715,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-17T04:52:53.904763+00:00",
+      "collectedAt": "2026-12-18T04:13:10.840857+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-03T02:03:48.268436+00:00"
     },
@@ -2671,7 +2894,7 @@
       "translationStatus": "translated",
       "collectedAt": "2026-12-02T01:44:28.483816+00:00",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-17T04:57:41.058963+00:00"
+      "translatedAt": "2026-12-18T04:18:16.081624+00:00"
     },
     {
       "id": "e5b834b30da6b6df1d9c5e53",
@@ -2963,7 +3186,7 @@
       "evidence": [],
       "articleRead": false,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-17T04:52:53.904763+00:00",
+      "collectedAt": "2026-12-18T04:13:10.840857+00:00",
       "datePrecision": "day",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-02T01:46:47.954292+00:00"
@@ -3213,7 +3436,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-17T04:52:53.904763+00:00",
+      "collectedAt": "2026-12-18T04:13:10.840857+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-28T00:59:33.597024+00:00"
     },
@@ -3619,7 +3842,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-16T11:11:47.117518+00:00",
+      "collectedAt": "2026-12-18T04:13:10.840857+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-30T00:58:20.615570+00:00"
     },
@@ -4030,7 +4253,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-17T04:52:53.904763+00:00",
+      "collectedAt": "2026-12-18T04:13:10.840857+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-21T00:56:03.033951+00:00"
@@ -5951,7 +6174,7 @@
       "collectedAt": "2026-11-09T00:47:14.595159+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-17T04:57:15.781071+00:00"
+      "translatedAt": "2026-12-18T04:18:02.912140+00:00"
     },
     {
       "id": "01996e8c12d8548b3e10a1f6",
@@ -6054,7 +6277,7 @@
       "evidence": [],
       "articleRead": false,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-17T04:52:53.904763+00:00",
+      "collectedAt": "2026-12-18T04:13:10.840857+00:00",
       "datePrecision": "day",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-04T12:42:43.281521+00:00"
@@ -6298,7 +6521,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-17T04:52:53.904763+00:00",
+      "collectedAt": "2026-12-18T04:13:10.840857+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-04T12:37:37.417477+00:00"
@@ -6562,7 +6785,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-16T11:11:47.117518+00:00",
+      "collectedAt": "2026-12-18T04:13:10.840857+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-07T00:46:47.799702+00:00"
     },
@@ -6588,7 +6811,7 @@
       "originalSummary": "South Korea’s Ministry of Climate, Energy and Environment (MCEE) has unveiled its KRW1,000 trillion (US$747 billion) Korean Green Transformation (K-GX) industrial strategy.",
       "translationStatus": "translated",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-17T04:58:00.185162+00:00"
+      "translatedAt": "2026-12-18T04:18:22.378673+00:00"
     },
     {
       "id": "ecd33be5da742c15ff9a7d34",
@@ -6665,7 +6888,7 @@
       ],
       "articleRead": false,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-17T04:52:53.904763+00:00",
+      "collectedAt": "2026-12-18T04:13:10.840857+00:00",
       "translationProvider": "繁体转简体（保留原文）",
       "translatedAt": "2026-11-04T12:27:06.866299+00:00"
     },
@@ -6732,7 +6955,7 @@
       "evidence": [],
       "articleRead": false,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-17T04:52:53.904763+00:00",
+      "collectedAt": "2026-12-18T04:13:10.840857+00:00",
       "datePrecision": "day",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-04T12:37:36.031964+00:00"
@@ -6766,7 +6989,7 @@
       "evidence": [],
       "articleRead": false,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-17T04:52:53.904763+00:00",
+      "collectedAt": "2026-12-18T04:13:10.840857+00:00",
       "datePrecision": "day",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-04T12:37:40.881409+00:00"
@@ -6957,8 +7180,8 @@
   ],
   "translation": {
     "status": "partial",
-    "at": "2026-12-17T04:54:49.204685+00:00",
-    "translatedThisRun": 15,
+    "at": "2026-12-18T04:15:00.224917+00:00",
+    "translatedThisRun": 22,
     "remaining": 2,
     "validationFailures": 2,
     "error": null,
