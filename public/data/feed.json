@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "mode": "live",
-  "attemptedAt": "2026-12-19T04:07:52.407615+00:00",
-  "lastSuccessAt": "2026-12-19T04:07:52.407615+00:00",
+  "attemptedAt": "2026-12-20T03:53:30.816609+00:00",
+  "lastSuccessAt": "2026-12-20T03:53:30.816609+00:00",
   "status": "ok",
   "sources": [
     {
@@ -33,7 +33,7 @@
       "name": "台湾经济部",
       "url": "https://www.moea.gov.tw/Mns/populace/news/NewsRSSdetail.aspx?Kind=1",
       "state": "ok",
-      "matched": 1,
+      "matched": 0,
       "language": "zh-Hant",
       "sourceType": "government"
     },
@@ -41,7 +41,7 @@
       "name": "台湾经济部能源署",
       "url": "https://www.moeaea.gov.tw/ECW/populace/news/NewsRSSdetail.aspx?Kind=1",
       "state": "ok",
-      "matched": 1,
+      "matched": 0,
       "language": "zh-Hant",
       "sourceType": "government"
     },
@@ -121,7 +121,7 @@
       "name": "PV magazine（补充）",
       "url": "https://www.pv-magazine.com/feed/",
       "state": "ok",
-      "matched": 1,
+      "matched": 0,
       "language": "en",
       "sourceType": "media"
     },
@@ -172,7 +172,7 @@
       "translationStatus": "translated",
       "collectedAt": "2026-12-19T04:07:52.407615+00:00",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-19T04:11:56.283082+00:00"
+      "translatedAt": "2026-12-20T03:57:04.358502+00:00"
     },
     {
       "id": "ebe0e2439cae704b67688a5b",
@@ -203,9 +203,9 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-19T04:07:52.407615+00:00",
+      "collectedAt": "2026-12-20T03:53:30.816609+00:00",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-19T04:10:41.395509+00:00"
+      "translatedAt": "2026-12-20T03:56:15.024543+00:00"
     },
     {
       "id": "18521a6f1135b1dd89edd1a3",
@@ -242,9 +242,9 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-19T04:07:52.407615+00:00",
+      "collectedAt": "2026-12-20T03:53:30.816609+00:00",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-19T04:11:01.467484+00:00"
+      "translatedAt": "2026-12-20T03:56:28.408198+00:00"
     },
     {
       "id": "a4fb5a3058c9faf2c215129a",
@@ -281,9 +281,9 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-19T04:07:52.407615+00:00",
+      "collectedAt": "2026-12-20T03:53:30.816609+00:00",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-19T04:11:24.440712+00:00"
+      "translatedAt": "2026-12-20T03:56:43.410175+00:00"
     },
     {
       "id": "15c0a22e9e17e5ae5af30273",
@@ -320,9 +320,9 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-19T04:07:52.407615+00:00",
+      "collectedAt": "2026-12-20T03:53:30.816609+00:00",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-19T04:11:49.982933+00:00"
+      "translatedAt": "2026-12-20T03:57:00.027524+00:00"
     },
     {
       "id": "85c917c172544421c4d173ac",
@@ -353,7 +353,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-19T04:07:52.407615+00:00",
+      "collectedAt": "2026-12-20T03:53:30.816609+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-18T04:15:44.078631+00:00"
     },
@@ -464,7 +464,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-19T04:07:52.407615+00:00",
+      "collectedAt": "2026-12-20T03:53:30.816609+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-18T04:15:24.212100+00:00"
     },
@@ -569,7 +569,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "pending",
-      "collectedAt": "2026-12-19T04:07:52.407615+00:00",
+      "collectedAt": "2026-12-20T03:53:30.816609+00:00",
       "translationError": "ValueError"
     },
     {
@@ -680,7 +680,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-18T04:13:10.840857+00:00",
+      "collectedAt": "2026-12-20T03:53:30.816609+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-16T11:13:55.165107+00:00"
@@ -720,7 +720,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-19T04:07:52.407615+00:00",
+      "collectedAt": "2026-12-20T03:53:30.816609+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-18T04:15:03.303622+00:00"
@@ -865,7 +865,7 @@
       "evidence": [],
       "articleRead": false,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-19T04:07:52.407615+00:00",
+      "collectedAt": "2026-12-20T03:53:30.816609+00:00",
       "translationProvider": "繁体转简体（保留原文）",
       "translatedAt": "2026-12-16T11:13:42.848983+00:00"
     },
@@ -1270,7 +1270,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-19T04:07:52.407615+00:00",
+      "collectedAt": "2026-12-20T03:53:30.816609+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-16T11:14:19.142865+00:00"
     },
@@ -1414,7 +1414,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-19T04:07:52.407615+00:00",
+      "collectedAt": "2026-12-20T03:53:30.816609+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-15T18:41:03.777253+00:00"
     },
@@ -1461,7 +1461,7 @@
       "collectedAt": "2026-12-17T04:52:53.904763+00:00",
       "datePrecision": "day",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-19T04:10:09.322744+00:00"
+      "translatedAt": "2026-12-20T03:55:53.302273+00:00"
     },
     {
       "id": "9ee69cdd5a217609a62c2f85",
@@ -1506,7 +1506,7 @@
       "collectedAt": "2026-12-18T04:13:10.840857+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-19T04:10:36.355341+00:00"
+      "translatedAt": "2026-12-20T03:56:11.495977+00:00"
     },
     {
       "id": "ae2331407c9055f1341b9a3a",
@@ -1940,7 +1940,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-19T04:07:52.407615+00:00",
+      "collectedAt": "2026-12-20T03:53:30.816609+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-11T13:58:15.078793+00:00"
     },
@@ -2122,7 +2122,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-19T04:07:52.407615+00:00",
+      "collectedAt": "2026-12-20T03:53:30.816609+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-11T13:57:59.411290+00:00"
@@ -2162,10 +2162,10 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-19T04:07:52.407615+00:00",
+      "collectedAt": "2026-12-20T03:53:30.816609+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-19T04:10:18.815363+00:00"
+      "translatedAt": "2026-12-20T03:55:59.448361+00:00"
     },
     {
       "id": "616199ca48b4faa0269d61df",
@@ -2280,7 +2280,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-19T04:07:52.407615+00:00",
+      "collectedAt": "2026-12-20T03:53:30.816609+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-18T04:16:12.700140+00:00"
     },
@@ -2466,7 +2466,7 @@
       "collectedAt": "2026-12-10T13:20:17.192318+00:00",
       "datePrecision": "day",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-19T04:10:53.071624+00:00"
+      "translatedAt": "2026-12-20T03:56:22.844634+00:00"
     },
     {
       "id": "d0e067cf514a8beb0f08ba95",
@@ -2497,7 +2497,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-19T04:07:52.407615+00:00",
+      "collectedAt": "2026-12-20T03:53:30.816609+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-11T13:58:34.534104+00:00"
     },
@@ -2724,7 +2724,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-19T04:07:52.407615+00:00",
+      "collectedAt": "2026-12-20T03:53:30.816609+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-04T02:02:41.142841+00:00"
@@ -2767,7 +2767,7 @@
       "collectedAt": "2026-12-08T10:02:10.481182+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-19T04:11:17.050661+00:00"
+      "translatedAt": "2026-12-20T03:56:38.541808+00:00"
     },
     {
       "id": "581545910c474a3e90148a7e",
@@ -2800,7 +2800,7 @@
       "translationStatus": "translated",
       "collectedAt": "2026-12-04T02:00:32.969145+00:00",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-19T04:12:24.819131+00:00"
+      "translatedAt": "2026-12-20T03:57:23.020614+00:00"
     },
     {
       "id": "09272d4d6406fce5fa91226e",
@@ -2903,7 +2903,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-19T04:07:52.407615+00:00",
+      "collectedAt": "2026-12-20T03:53:30.816609+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-03T02:03:48.268436+00:00"
     },
@@ -3082,7 +3082,7 @@
       "translationStatus": "translated",
       "collectedAt": "2026-12-02T01:44:28.483816+00:00",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-19T04:12:17.812665+00:00"
+      "translatedAt": "2026-12-20T03:57:18.500908+00:00"
     },
     {
       "id": "e5b834b30da6b6df1d9c5e53",
@@ -3374,7 +3374,7 @@
       "evidence": [],
       "articleRead": false,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-19T04:07:52.407615+00:00",
+      "collectedAt": "2026-12-20T03:53:30.816609+00:00",
       "datePrecision": "day",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-02T01:46:47.954292+00:00"
@@ -3624,7 +3624,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-19T04:07:52.407615+00:00",
+      "collectedAt": "2026-12-20T03:53:30.816609+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-28T00:59:33.597024+00:00"
     },
@@ -4030,7 +4030,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-18T04:13:10.840857+00:00",
+      "collectedAt": "2026-12-20T03:53:30.816609+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-30T00:58:20.615570+00:00"
     },
@@ -4441,7 +4441,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-19T04:07:52.407615+00:00",
+      "collectedAt": "2026-12-20T03:53:30.816609+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-21T00:56:03.033951+00:00"
@@ -6362,7 +6362,7 @@
       "collectedAt": "2026-11-09T00:47:14.595159+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-19T04:11:40.144544+00:00"
+      "translatedAt": "2026-12-20T03:56:53.558915+00:00"
     },
     {
       "id": "01996e8c12d8548b3e10a1f6",
@@ -6465,7 +6465,7 @@
       "evidence": [],
       "articleRead": false,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-19T04:07:52.407615+00:00",
+      "collectedAt": "2026-12-20T03:53:30.816609+00:00",
       "datePrecision": "day",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-04T12:42:43.281521+00:00"
@@ -6709,7 +6709,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-19T04:07:52.407615+00:00",
+      "collectedAt": "2026-12-20T03:53:30.816609+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-04T12:37:37.417477+00:00"
@@ -6973,7 +6973,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-18T04:13:10.840857+00:00",
+      "collectedAt": "2026-12-20T03:53:30.816609+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-07T00:46:47.799702+00:00"
     },
@@ -6999,7 +6999,7 @@
       "originalSummary": "South Korea’s Ministry of Climate, Energy and Environment (MCEE) has unveiled its KRW1,000 trillion (US$747 billion) Korean Green Transformation (K-GX) industrial strategy.",
       "translationStatus": "translated",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-19T04:12:30.940769+00:00"
+      "translatedAt": "2026-12-20T03:57:26.943478+00:00"
     },
     {
       "id": "ecd33be5da742c15ff9a7d34",
@@ -7076,7 +7076,7 @@
       ],
       "articleRead": false,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-19T04:07:52.407615+00:00",
+      "collectedAt": "2026-12-20T03:53:30.816609+00:00",
       "translationProvider": "繁体转简体（保留原文）",
       "translatedAt": "2026-11-04T12:27:06.866299+00:00"
     },
@@ -7143,7 +7143,7 @@
       "evidence": [],
       "articleRead": false,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-19T04:07:52.407615+00:00",
+      "collectedAt": "2026-12-20T03:53:30.816609+00:00",
       "datePrecision": "day",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-04T12:37:36.031964+00:00"
@@ -7177,7 +7177,7 @@
       "evidence": [],
       "articleRead": false,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-19T04:07:52.407615+00:00",
+      "collectedAt": "2026-12-20T03:53:30.816609+00:00",
       "datePrecision": "day",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-04T12:37:40.881409+00:00"
@@ -7368,7 +7368,7 @@
   ],
   "translation": {
     "status": "partial",
-    "at": "2026-12-19T04:09:38.232453+00:00",
+    "at": "2026-12-20T03:55:30.847908+00:00",
     "translatedThisRun": 14,
     "remaining": 3,
     "validationFailures": 3,
