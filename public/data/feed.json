@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "mode": "live",
-  "attemptedAt": "2026-12-22T05:46:23.343512+00:00",
-  "lastSuccessAt": "2026-12-22T05:46:23.343512+00:00",
+  "attemptedAt": "2026-12-23T04:59:40.168417+00:00",
+  "lastSuccessAt": "2026-12-23T04:59:40.168417+00:00",
   "status": "ok",
   "sources": [
     {
@@ -57,7 +57,7 @@
       "name": "日本 SOLAR JOURNAL",
       "url": "https://solarjournal.jp/feed/",
       "state": "ok",
-      "matched": 9,
+      "matched": 8,
       "language": "ja",
       "sourceType": "media"
     },
@@ -65,7 +65,7 @@
       "name": "韩国 Industry News",
       "url": "https://www.industrynews.co.kr/rss/allArticle.xml",
       "state": "ok",
-      "matched": 2,
+      "matched": 3,
       "language": "ko",
       "sourceType": "media"
     },
@@ -73,7 +73,7 @@
       "name": "韩国电气新闻",
       "url": "https://www.electimes.com/rss/allArticle.xml",
       "state": "ok",
-      "matched": 2,
+      "matched": 1,
       "language": "ko",
       "sourceType": "media"
     },
@@ -81,7 +81,7 @@
       "name": "韩国能源日报",
       "url": "https://www.energydaily.co.kr/rss/allArticle.xml",
       "state": "ok",
-      "matched": 1,
+      "matched": 0,
       "language": "ko",
       "sourceType": "media"
     },
@@ -89,7 +89,7 @@
       "name": "台湾科技新报",
       "url": "https://technews.tw/feed/",
       "state": "ok",
-      "matched": 1,
+      "matched": 0,
       "language": "zh-Hant",
       "sourceType": "media"
     },
@@ -136,6 +136,150 @@
   ],
   "items": [
     {
+      "id": "e7dabbc530783375a7098934",
+      "market": "韩国",
+      "title": "莫哈特,与合伙人一起完成“2026年下半年太阳能发电站之旅”",
+      "originalTitle": "모햇, 조합원과 함께 ‘2026 하반기 태양광발전소 투어’ 성료",
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T01:01:04+00:00",
+      "topic": "市场趋势",
+      "priority": "中",
+      "source": "韩国 Industry News",
+      "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=92084",
+      "summary": "艾奇能源(代表汉日)23日表示,其可再生能源投资平台莫哈特与合伙人一起进行了下半年太阳能发电站巡回演出。",
+      "originalSummary": "[인더스트리뉴스 정한교 기자] 에이치에너지(대표 함일한)는 자사의 재생에너지 투자 플랫폼 모햇이 조합원과 함께 하반기 태양광발전소 투어를 진행했다고 23일 밝혔다.",
+      "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
+      "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
+      "watch": "核对合作对象、MOU与正式合同的区别、项目容量、供货方和实际投运日期；产品发布另查功率、认证、质保与本地准入。",
+      "tech": "住宅屋顶组件",
+      "dataKind": "live",
+      "analysisKind": "evidence-cues",
+      "language": "ko",
+      "sourceType": "media",
+      "jurisdiction": "地域适用性待复核",
+      "marketBasis": "本地语言来源定位，地域适用性待复核",
+      "eventType": "市场/企业动态",
+      "policyDirection": "未判定",
+      "policyStage": "法规效力/执行阶段待核实",
+      "evidence": [],
+      "articleRead": true,
+      "translationStatus": "translated",
+      "collectedAt": "2026-12-23T04:59:40.168417+00:00",
+      "translationProvider": "M2M100-418M 本地开源机译",
+      "translatedAt": "2026-12-23T05:02:51.222417+00:00"
+    },
+    {
+      "id": "16f7b1586e4a61563d377cda",
+      "market": "韩国",
+      "title": "东方发展,乌山公共停车场的太阳能...公共设施的直接电源",
+      "originalTitle": "동서발전, 울산 공영주차장에 태양광…공공시설에 전력 직공급",
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T00:53:59+00:00",
+      "topic": "竞争动态",
+      "priority": "中",
+      "source": "韩国电气新闻",
+      "url": "https://www.electimes.com/news/articleView.html?idxno=376478",
+      "summary": "东东发展将安装太阳能在乌山公共停车场,直接供应附近的公共设施。",
+      "originalSummary": "[사진=동서발전] 동서발전이 울산 공영주차장에 태양광을 설치해 인근 공공시설에 전력을 직접 공급한다.",
+      "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
+      "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
+      "watch": "核对合作对象、MOU与正式合同的区别、项目容量、供货方和实际投运日期；产品发布另查功率、认证、质保与本地准入。",
+      "tech": "住宅屋顶组件",
+      "dataKind": "live",
+      "analysisKind": "evidence-cues",
+      "language": "ko",
+      "sourceType": "media",
+      "jurisdiction": "地域适用性待复核",
+      "marketBasis": "正文明确提及市场",
+      "eventType": "合作/供货",
+      "policyDirection": "未判定",
+      "policyStage": "法规效力/执行阶段待核实",
+      "evidence": [
+        {
+          "label": "项目/合作/产品原文线索",
+          "original": "동서발전, 울산 공영주차장에 태양광…공공시설에 전력 직공급",
+          "chinese": "东方发展,乌山公共停车场的太阳能...公共设施的直接电源"
+        }
+      ],
+      "articleRead": true,
+      "translationStatus": "translated",
+      "collectedAt": "2026-12-23T04:59:40.168417+00:00",
+      "translationProvider": "M2M100-418M 本地开源机译",
+      "translatedAt": "2026-12-23T05:03:11.806825+00:00"
+    },
+    {
+      "id": "be0c58ef9dba88af082d2cb0",
+      "market": "韩国",
+      "title": "太阳光音乐学校全国扩展...到2030年国家公立学校4459个地方安装太阳光",
+      "originalTitle": "햇빛이음학교 전국 확대… 2030년까지 국공립학교 4,459곳에 태양광 설치",
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-22T08:05:06+00:00",
+      "topic": "市场趋势",
+      "priority": "中",
+      "source": "韩国 Industry News",
+      "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=92055",
+      "summary": "太阳光音乐学校业务扩展推进计划政府将到2030年除小型·幼儿学校等,在所有国家小学建造太阳能发电设施,学校电力使用量20%",
+      "originalSummary": "햇빛이음학교 사업 확대 추진계획 [자료=교육부] 정부는 2030년까지 소규모·노후학교 등을 제외한 모든 국공립 초중등학교에 태양광 발전설비를 구축하고, 학교 전력 사용량의 20% 이상을 태양광으로 충당한다는 계획이다.",
+      "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
+      "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
+      "watch": "核对合作对象、MOU与正式合同的区别、项目容量、供货方和实际投运日期；产品发布另查功率、认证、质保与本地准入。",
+      "tech": "未分类",
+      "dataKind": "live",
+      "analysisKind": "evidence-cues",
+      "language": "ko",
+      "sourceType": "media",
+      "jurisdiction": "地域适用性待复核",
+      "marketBasis": "本地语言来源定位，地域适用性待复核",
+      "eventType": "市场/企业动态",
+      "policyDirection": "未判定",
+      "policyStage": "法规效力/执行阶段待核实",
+      "evidence": [],
+      "articleRead": true,
+      "translationStatus": "translated",
+      "collectedAt": "2026-12-23T04:59:40.168417+00:00",
+      "translationProvider": "M2M100-418M 本地开源机译",
+      "translatedAt": "2026-12-23T05:03:36.804345+00:00"
+    },
+    {
+      "id": "32005a91177538509c418155",
+      "market": "韩国",
+      "title": "上一篇:KDN-数据图能源,研究小型企业成立...太阳能微型转换器推进国化",
+      "originalTitle": "한전KDN-데이터투에너지, 연구소기업 설립… 태양광용 마이크로인버터 국산화 추진",
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-22T07:33:04+00:00",
+      "topic": "竞争动态",
+      "priority": "中",
+      "source": "韩国 Industry News",
+      "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=92051",
+      "summary": "此前,KDN和DataTuEnergy为太阳能微型转换器的国化和商业化共同创立了研究小型企业“SolarlinkInverter”。",
+      "originalSummary": "한전KDN과 데이터투에너지가 태양광 발전용 마이크로인버터의 국산화 및 상용화를 위해 공동출자해 연구소기업인 ‘솔라링크인버터’를 설립했다.",
+      "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
+      "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
+      "watch": "核对合作对象、MOU与正式合同的区别、项目容量、供货方和实际投运日期；产品发布另查功率、认证、质保与本地准入。",
+      "tech": "未分类",
+      "dataKind": "live",
+      "analysisKind": "evidence-cues",
+      "language": "ko",
+      "sourceType": "media",
+      "jurisdiction": "地域适用性待复核",
+      "marketBasis": "本地语言来源定位，地域适用性待复核",
+      "eventType": "政府招标/采购",
+      "policyDirection": "未判定",
+      "policyStage": "法规效力/执行阶段待核实",
+      "evidence": [
+        {
+          "label": "项目/合作/产品原文线索",
+          "original": "이를 바탕으로 국내 태양광 발전사업자와 대규모 에너지 인프라 구축을 담당하는 EPC(설계·조달·시공) 기업 등을 대상으로 판로를 확대하고 글로벌 태양광 시장 진출도 모색한다.",
+          "chinese": "基于此,国内太阳能发电企业和负责大规模能源基础设施建设的EPC(设计、供应、工厂)企业等,将扩大面板,并寻求全球太阳能市场进展。"
+        }
+      ],
+      "articleRead": true,
+      "translationStatus": "translated",
+      "collectedAt": "2026-12-23T04:59:40.168417+00:00",
+      "translationProvider": "M2M100-418M 本地开源机译",
+      "translatedAt": "2026-12-23T05:04:07.770268+00:00"
+    },
+    {
       "id": "26a0cee37c98bfced3e57273",
       "market": "韩国",
       "title": "原光安提,梅因维斯太阳光1权站供应公司选...主权·强强强中小企业匹配",
@@ -172,7 +316,7 @@
       "translationStatus": "translated",
       "collectedAt": "2026-12-22T05:46:23.343512+00:00",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-22T05:49:30.755378+00:00"
+      "translatedAt": "2026-12-23T05:04:29.746435+00:00"
     },
     {
       "id": "e30cb106fe4cbb489559b738",
@@ -203,9 +347,9 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-22T05:46:23.343512+00:00",
+      "collectedAt": "2026-12-23T04:59:40.168417+00:00",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-22T05:50:51.988614+00:00"
+      "translatedAt": "2026-12-23T05:04:17.481169+00:00"
     },
     {
       "id": "02cc626a495ce2f5eeaa1ae4",
@@ -238,7 +382,7 @@
       "translationStatus": "translated",
       "collectedAt": "2026-12-22T05:46:23.343512+00:00",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-22T05:49:51.028716+00:00"
+      "translatedAt": "2026-12-23T05:04:50.036395+00:00"
     },
     {
       "id": "5480b6e31f2620e0686741ae",
@@ -277,7 +421,7 @@
       "translationStatus": "translated",
       "collectedAt": "2026-12-22T05:46:23.343512+00:00",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-22T05:50:16.959597+00:00"
+      "translatedAt": "2026-12-23T05:05:05.895784+00:00"
     },
     {
       "id": "3991806b2c26d74b7b76e7d6",
@@ -349,7 +493,7 @@
       "translationStatus": "translated",
       "collectedAt": "2026-12-22T05:46:23.343512+00:00",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-22T05:50:42.830769+00:00"
+      "translatedAt": "2026-12-23T05:05:25.477494+00:00"
     },
     {
       "id": "187a5fa7373dab58fb2c48c1",
@@ -380,9 +524,9 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-22T05:46:23.343512+00:00",
+      "collectedAt": "2026-12-23T04:59:40.168417+00:00",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-22T05:51:11.552281+00:00"
+      "translatedAt": "2026-12-23T05:04:40.185923+00:00"
     },
     {
       "id": "b6801544195c21a8ab14c75f",
@@ -415,7 +559,7 @@
       "translationStatus": "translated",
       "collectedAt": "2026-12-21T04:18:51.342161+00:00",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-22T05:51:01.558412+00:00"
+      "translatedAt": "2026-12-23T05:05:41.661668+00:00"
     },
     {
       "id": "5b70130c87ca8435776c49f6",
@@ -454,7 +598,7 @@
       "translationStatus": "translated",
       "collectedAt": "2026-12-21T04:18:51.342161+00:00",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-22T05:51:22.989140+00:00"
+      "translatedAt": "2026-12-23T05:06:02.476857+00:00"
     },
     {
       "id": "b29074962c0b3ea9f65ccf47",
@@ -487,7 +631,7 @@
       "translationStatus": "translated",
       "collectedAt": "2026-12-21T04:18:51.342161+00:00",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-22T05:51:35.706127+00:00"
+      "translatedAt": "2026-12-23T05:06:09.035727+00:00"
     },
     {
       "id": "bba9ba4eaffb1f7063dacb37",
@@ -526,7 +670,7 @@
       "translationStatus": "translated",
       "collectedAt": "2026-12-21T04:18:51.342161+00:00",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-22T05:51:53.769221+00:00"
+      "translatedAt": "2026-12-23T05:06:18.496348+00:00"
     },
     {
       "id": "18d408e4affde83197d38284",
@@ -559,7 +703,7 @@
       "translationStatus": "translated",
       "collectedAt": "2026-12-21T04:18:51.342161+00:00",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-22T05:52:07.831799+00:00"
+      "translatedAt": "2026-12-23T05:06:24.213963+00:00"
     },
     {
       "id": "b4bea0f9a9474d70b1d76f6a",
@@ -598,7 +742,7 @@
       "translationStatus": "translated",
       "collectedAt": "2026-12-22T05:46:23.343512+00:00",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-22T05:52:28.416908+00:00"
+      "translatedAt": "2026-12-23T05:06:38.309795+00:00"
     },
     {
       "id": "3d190bdb780bb7223e8b4c69",
@@ -637,7 +781,7 @@
       "translationStatus": "translated",
       "collectedAt": "2026-12-21T04:18:51.342161+00:00",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-22T05:52:40.093637+00:00"
+      "translatedAt": "2026-12-23T05:06:52.010240+00:00"
     },
     {
       "id": "ca43eff7830a11c3aad5b5e5",
@@ -676,7 +820,7 @@
       "translationStatus": "translated",
       "collectedAt": "2026-12-19T04:07:52.407615+00:00",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-22T05:51:29.364039+00:00"
+      "translatedAt": "2026-12-23T05:04:57.100238+00:00"
     },
     {
       "id": "ebe0e2439cae704b67688a5b",
@@ -709,7 +853,7 @@
       "translationStatus": "translated",
       "collectedAt": "2026-12-20T03:53:30.816609+00:00",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-22T05:52:45.417650+00:00"
+      "translatedAt": "2026-12-23T05:06:57.709738+00:00"
     },
     {
       "id": "18521a6f1135b1dd89edd1a3",
@@ -748,7 +892,7 @@
       "translationStatus": "translated",
       "collectedAt": "2026-12-20T03:53:30.816609+00:00",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-22T05:52:54.273593+00:00"
+      "translatedAt": "2026-12-23T05:07:07.407397+00:00"
     },
     {
       "id": "a4fb5a3058c9faf2c215129a",
@@ -787,7 +931,7 @@
       "translationStatus": "translated",
       "collectedAt": "2026-12-21T04:18:51.342161+00:00",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-22T05:53:03.344804+00:00"
+      "translatedAt": "2026-12-23T05:07:15.713274+00:00"
     },
     {
       "id": "15c0a22e9e17e5ae5af30273",
@@ -857,7 +1001,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-22T05:46:23.343512+00:00",
+      "collectedAt": "2026-12-23T04:59:40.168417+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-18T04:15:44.078631+00:00"
     },
@@ -1040,7 +1184,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-19T04:07:52.407615+00:00",
+      "collectedAt": "2026-12-23T04:59:40.168417+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-18T04:15:51.977609+00:00"
     },
@@ -1073,7 +1217,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "pending",
-      "collectedAt": "2026-12-22T05:46:23.343512+00:00",
+      "collectedAt": "2026-12-23T04:59:40.168417+00:00",
       "translationError": "ValueError"
     },
     {
@@ -1144,7 +1288,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-19T04:07:52.407615+00:00",
+      "collectedAt": "2026-12-23T04:59:40.168417+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-16T11:13:47.389227+00:00"
@@ -1184,7 +1328,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-22T05:46:23.343512+00:00",
+      "collectedAt": "2026-12-23T04:59:40.168417+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-16T11:13:55.165107+00:00"
@@ -1369,7 +1513,7 @@
       "evidence": [],
       "articleRead": false,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-22T05:46:23.343512+00:00",
+      "collectedAt": "2026-12-23T04:59:40.168417+00:00",
       "translationProvider": "繁体转简体（保留原文）",
       "translatedAt": "2026-12-16T11:13:42.848983+00:00"
     },
@@ -1774,7 +1918,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-22T05:46:23.343512+00:00",
+      "collectedAt": "2026-12-23T04:59:40.168417+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-16T11:14:19.142865+00:00"
     },
@@ -1918,7 +2062,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-22T05:46:23.343512+00:00",
+      "collectedAt": "2026-12-23T04:59:40.168417+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-15T18:41:03.777253+00:00"
     },
@@ -1965,7 +2109,7 @@
       "collectedAt": "2026-12-17T04:52:53.904763+00:00",
       "datePrecision": "day",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-22T05:48:49.750248+00:00"
+      "translatedAt": "2026-12-23T05:02:12.756595+00:00"
     },
     {
       "id": "9ee69cdd5a217609a62c2f85",
@@ -2010,7 +2154,7 @@
       "collectedAt": "2026-12-18T04:13:10.840857+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-22T05:49:19.459050+00:00"
+      "translatedAt": "2026-12-23T05:02:43.338325+00:00"
     },
     {
       "id": "ae2331407c9055f1341b9a3a",
@@ -2444,7 +2588,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-22T05:46:23.343512+00:00",
+      "collectedAt": "2026-12-23T04:59:40.168417+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-11T13:58:15.078793+00:00"
     },
@@ -2626,7 +2770,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-22T05:46:23.343512+00:00",
+      "collectedAt": "2026-12-23T04:59:40.168417+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-11T13:57:59.411290+00:00"
@@ -2666,10 +2810,10 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-22T05:46:23.343512+00:00",
+      "collectedAt": "2026-12-23T04:59:40.168417+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-22T05:49:01.014601+00:00"
+      "translatedAt": "2026-12-23T05:02:23.235019+00:00"
     },
     {
       "id": "616199ca48b4faa0269d61df",
@@ -2784,7 +2928,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-22T05:46:23.343512+00:00",
+      "collectedAt": "2026-12-23T04:59:40.168417+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-18T04:16:12.700140+00:00"
     },
@@ -2970,7 +3114,7 @@
       "collectedAt": "2026-12-10T13:20:17.192318+00:00",
       "datePrecision": "day",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-22T05:49:43.179363+00:00"
+      "translatedAt": "2026-12-23T05:03:04.295900+00:00"
     },
     {
       "id": "d0e067cf514a8beb0f08ba95",
@@ -3184,7 +3328,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-19T04:07:52.407615+00:00",
+      "collectedAt": "2026-12-23T04:59:40.168417+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-11T13:58:41.789639+00:00"
     },
@@ -3228,7 +3372,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-22T05:46:23.343512+00:00",
+      "collectedAt": "2026-12-23T04:59:40.168417+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-04T02:02:41.142841+00:00"
@@ -3271,7 +3415,7 @@
       "collectedAt": "2026-12-08T10:02:10.481182+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-22T05:50:08.700034+00:00"
+      "translatedAt": "2026-12-23T05:03:29.398829+00:00"
     },
     {
       "id": "581545910c474a3e90148a7e",
@@ -3304,7 +3448,7 @@
       "translationStatus": "translated",
       "collectedAt": "2026-12-04T02:00:32.969145+00:00",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-22T05:52:02.431550+00:00"
+      "translatedAt": "2026-12-23T05:05:33.249768+00:00"
     },
     {
       "id": "09272d4d6406fce5fa91226e",
@@ -3878,7 +4022,7 @@
       "evidence": [],
       "articleRead": false,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-22T05:46:23.343512+00:00",
+      "collectedAt": "2026-12-23T04:59:40.168417+00:00",
       "datePrecision": "day",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-02T01:46:47.954292+00:00"
@@ -4945,7 +5089,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-22T05:46:23.343512+00:00",
+      "collectedAt": "2026-12-23T04:59:40.168417+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-21T00:56:03.033951+00:00"
@@ -6866,7 +7010,7 @@
       "collectedAt": "2026-11-09T00:47:14.595159+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-22T05:50:33.398122+00:00"
+      "translatedAt": "2026-12-23T05:03:55.722386+00:00"
     },
     {
       "id": "01996e8c12d8548b3e10a1f6",
@@ -6969,7 +7113,7 @@
       "evidence": [],
       "articleRead": false,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-22T05:46:23.343512+00:00",
+      "collectedAt": "2026-12-23T04:59:40.168417+00:00",
       "datePrecision": "day",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-04T12:42:43.281521+00:00"
@@ -7580,7 +7724,7 @@
       ],
       "articleRead": false,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-22T05:46:23.343512+00:00",
+      "collectedAt": "2026-12-23T04:59:40.168417+00:00",
       "translationProvider": "繁体转简体（保留原文）",
       "translatedAt": "2026-11-04T12:27:06.866299+00:00"
     },
@@ -7647,7 +7791,7 @@
       "evidence": [],
       "articleRead": false,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-22T05:46:23.343512+00:00",
+      "collectedAt": "2026-12-23T04:59:40.168417+00:00",
       "datePrecision": "day",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-04T12:37:36.031964+00:00"
@@ -7681,7 +7825,7 @@
       "evidence": [],
       "articleRead": false,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-22T05:46:23.343512+00:00",
+      "collectedAt": "2026-12-23T04:59:40.168417+00:00",
       "datePrecision": "day",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-04T12:37:40.881409+00:00"
@@ -7872,10 +8016,10 @@
   ],
   "translation": {
     "status": "partial",
-    "at": "2026-12-22T05:48:16.840483+00:00",
+    "at": "2026-12-23T05:01:36.059931+00:00",
     "translatedThisRun": 28,
     "remaining": 3,
-    "validationFailures": 3,
+    "validationFailures": 2,
     "error": null,
     "phase": "local-fallback",
     "modelLicense": "mit",
