@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "mode": "live",
-  "attemptedAt": "2026-12-23T04:59:40.168417+00:00",
+  "attemptedAt": "2026-12-24T05:07:04.184231+00:00",
   "lastSuccessAt": "2026-12-23T04:59:40.168417+00:00",
-  "status": "ok",
+  "status": "partial",
   "sources": [
     {
       "name": "东京都政府",
@@ -24,8 +24,8 @@
     {
       "name": "韩国政府政策简报（光伏检索）",
       "url": "https://www.korea.kr/news/policyNewsList.do?srchWord=%ED%83%9C%EC%96%91%EA%B4%91",
-      "state": "ok",
-      "matched": 6,
+      "state": "error",
+      "error": "URLError",
       "language": "ko",
       "sourceType": "government"
     },
@@ -65,7 +65,7 @@
       "name": "韩国 Industry News",
       "url": "https://www.industrynews.co.kr/rss/allArticle.xml",
       "state": "ok",
-      "matched": 3,
+      "matched": 0,
       "language": "ko",
       "sourceType": "media"
     },
@@ -73,7 +73,7 @@
       "name": "韩国电气新闻",
       "url": "https://www.electimes.com/rss/allArticle.xml",
       "state": "ok",
-      "matched": 1,
+      "matched": 4,
       "language": "ko",
       "sourceType": "media"
     },
@@ -81,7 +81,7 @@
       "name": "韩国能源日报",
       "url": "https://www.energydaily.co.kr/rss/allArticle.xml",
       "state": "ok",
-      "matched": 0,
+      "matched": 3,
       "language": "ko",
       "sourceType": "media"
     },
@@ -136,9 +136,276 @@
   ],
   "items": [
     {
+      "id": "82f03d503044f825d13b7183",
+      "market": "韩国",
+      "title": "EnergyX 将总部职能迁至卡塔尔多哈...钙钛矿工业化始于美国和中东",
+      "originalTitle": "에너지엑스, 본사 기능 카타르 도하로 이전...미국·중동서 페로브스카이트 산업화 나선다",
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T04:22:32+00:00",
+      "topic": "竞争动态",
+      "priority": "中",
+      "source": "韩国电气新闻",
+      "url": "https://www.electimes.com/news/articleView.html?idxno=376594",
+      "summary": "基于国内验证的技术，计划于2027年开始将Samsø钙钛矿太阳能电池技术发展到产业规模，以多哈和美国为中心。",
+      "originalSummary": "국내에서 검증한 기술력을 바탕으로 2027년부터 도하와 미국을 축으로 삼소 페로브스카이트 태양전지 기술을 산업 규모로 키운다는 구상이다.",
+      "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
+      "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
+      "watch": "核对合作对象、MOU与正式合同的区别、项目容量、供货方和实际投运日期；产品发布另查功率、认证、质保与本地准入。",
+      "tech": "钙钛矿叠层",
+      "dataKind": "live",
+      "analysisKind": "evidence-cues",
+      "language": "ko",
+      "sourceType": "media",
+      "jurisdiction": "地域适用性待复核",
+      "marketBasis": "正文明确提及市场",
+      "eventType": "合作/供货",
+      "policyDirection": "未判定",
+      "policyStage": "法规效力/执行阶段待核实",
+      "evidence": [
+        {
+          "label": "项目/合作/产品原文线索",
+          "original": "회사가 카타르와 미국으로 사업 무게중심을 옮긴 배경에는 글로벌 태양광 공급망 재편과 무역 규제 강화가 자리하고 있다.。",
+          "chinese": "全球太阳能供应链的重组和贸易监管的加强是该公司将业务重心转向卡塔尔和美国的背后。"
+        }
+      ],
+      "articleRead": true,
+      "translationStatus": "translated",
+      "collectedAt": "2026-12-24T05:07:04.184231+00:00",
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-24T05:08:27.090324+00:00"
+    },
+    {
+      "id": "c80a4ad3ac73304c48201fed",
+      "market": "韩国",
+      "title": "韩国南方电力公司，在闲置高速公路土地上建设 11 兆瓦太阳能发电厂……19 个地点已竣工",
+      "originalTitle": "남부발전, 고속도로 유휴부지에 11MW 태양광…19곳 준공",
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T01:20:10+00:00",
+      "topic": "竞争动态",
+      "priority": "中",
+      "source": "韩国电气新闻",
+      "url": "https://www.electimes.com/news/articleView.html?idxno=376608",
+      "summary": "24日开始商业运营。国产组件和逆变器应用的利润与居民共享。韩国南方电力公司在江原道春川高速公路闲置工地上建造的 711kW Saam-ri 太阳能发电厂全景。",
+      "originalSummary": "24일 상업운전 돌입 국산 모듈·인버터 적용 수익은 주민과 공유 남부발전이 강원 춘천 고속도로 유휴부지에 조성한 711kW 규모의 사암리 태양광발전소 전경.",
+      "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
+      "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
+      "watch": "核对合作对象、MOU与正式合同的区别、项目容量、供货方和实际投运日期；产品发布另查功率、认证、质保与本地准入。",
+      "tech": "未分类",
+      "dataKind": "live",
+      "analysisKind": "evidence-cues",
+      "language": "ko",
+      "sourceType": "media",
+      "jurisdiction": "地域适用性待复核",
+      "marketBasis": "正文明确提及市场",
+      "eventType": "项目竣工/投运",
+      "policyDirection": "未判定",
+      "policyStage": "法规效力/执行阶段待核实",
+      "evidence": [
+        {
+          "label": "项目/合作/产品原文线索",
+          "original": "남부발전, 고속도로 유휴부지에 11MW 태양광…19곳 준공",
+          "chinese": "韩国南方电力公司，在闲置高速公路土地上建设 11 兆瓦太阳能发电厂……19 个地点已竣工"
+        }
+      ],
+      "articleRead": true,
+      "translationStatus": "translated",
+      "collectedAt": "2026-12-24T05:07:04.184231+00:00",
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-24T05:08:33.148026+00:00"
+    },
+    {
+      "id": "28b851b55f3cd005ba960321",
+      "market": "韩国",
+      "title": "韩国南方电力公司在19个未使用的高速公路站点完成了太阳能发电厂的建设",
+      "originalTitle": "남부발전, 고속도로 유휴부지 19곳 태양광발전소 준공했다",
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T00:29:02+00:00",
+      "topic": "竞争动态",
+      "priority": "中",
+      "source": "韩国能源日报",
+      "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=206500",
+      "summary": "照片为春川市三岩里太阳能发电厂（711kW） [照片=韩国南方电力提供] [能源日报记者宋秉勋] 韩国南方电力利用高速公路附近的闲置土地成功开展了太阳能发电项目。",
+      "originalSummary": "사진은 춘천 소재 사암리 태양광발전소(711kW) 모습 [사진=한국남부발전 제공] [에너지데일리 송병훈 기자] 한국남부발전이 고속도로 주변 유휴부지를 활용한 태양광 발전사업을 성공적으로 마무리하고 본격적인 전력 생산에 들어갔다.",
+      "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
+      "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
+      "watch": "核对合作对象、MOU与正式合同的区别、项目容量、供货方和实际投运日期；产品发布另查功率、认证、质保与本地准入。",
+      "tech": "未分类",
+      "dataKind": "live",
+      "analysisKind": "evidence-cues",
+      "language": "ko",
+      "sourceType": "media",
+      "jurisdiction": "地域适用性待复核",
+      "marketBasis": "正文明确提及市场",
+      "eventType": "项目竣工/投运",
+      "policyDirection": "未判定",
+      "policyStage": "法规效力/执行阶段待核实",
+      "evidence": [
+        {
+          "label": "项目/合作/产品原文线索",
+          "original": "남부발전, 고속도로 유휴부지 19곳 태양광발전소 준공했다",
+          "chinese": "韩国南方电力公司在19个未使用的高速公路站点完成了太阳能发电厂的建设"
+        }
+      ],
+      "articleRead": true,
+      "translationStatus": "translated",
+      "collectedAt": "2026-12-24T05:07:04.184231+00:00",
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-24T05:08:39.208075+00:00"
+    },
+    {
+      "id": "5c8edc33d0d5b8ac261c680a",
+      "market": "韩国",
+      "title": "G2Power被选为KORAIL 300亿韩元太阳能发电项目的首选谈判伙伴",
+      "originalTitle": "지투파워, 코레일 300억원 태양광 사업 우선협상대상자 선정",
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T12:51:57+00:00",
+      "topic": "市场趋势",
+      "priority": "中",
+      "source": "韩国电气新闻",
+      "url": "https://www.electimes.com/news/articleView.html?idxno=376587",
+      "summary": "[照片=电子报纸DB] G2 Power利用其在铁路车辆段积累的太阳能发电建设经验，距离赢得韩国铁路公司（KORAIL）总投资约300亿韩元的太阳能发电项目又近了一步。",
+      "originalSummary": "[사진=전기신문 DB] 지투파워가 철도차량기지에서 쌓아온 태양광 시공 경험을 앞세워 총투자비 약 300억원 규모의 한국철도공사(코레일) 태양광 발전사업 수주에 한발 다가섰다.",
+      "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
+      "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
+      "watch": "核对合作对象、MOU与正式合同的区别、项目容量、供货方和实际投运日期；产品发布另查功率、认证、质保与本地准入。",
+      "tech": "未分类",
+      "dataKind": "live",
+      "analysisKind": "evidence-cues",
+      "language": "ko",
+      "sourceType": "media",
+      "jurisdiction": "地域适用性待复核",
+      "marketBasis": "正文明确提及市场",
+      "eventType": "市场/企业动态",
+      "policyDirection": "未判定",
+      "policyStage": "法规效力/执行阶段待核实",
+      "evidence": [],
+      "articleRead": true,
+      "translationStatus": "translated",
+      "collectedAt": "2026-12-24T05:07:04.184231+00:00",
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-24T05:08:44.401872+00:00"
+    },
+    {
+      "id": "7674d38dd3c0ca74344e06aa",
+      "market": "韩国",
+      "title": "韩国水力核电开始建设星州居民太阳能发电厂……分享发电利润30年",
+      "originalTitle": "한수원, 성주 주민태양광 착공…발전 수익 30년간 공유",
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T08:11:12+00:00",
+      "topic": "竞争动态",
+      "priority": "中",
+      "source": "韩国电气新闻",
+      "url": "https://www.electimes.com/news/articleView.html?idxno=376575",
+      "summary": "通过合作建设3.5MW太阳能发电厂，将利润返还给村庄 旨在明年下半年完成建设并开始发电 KHNP于23日在星州小城里举行了居民太阳能发电项目的奠基仪式 [照片=KHNP]",
+      "originalSummary": "3.5MW 규모 태양광발전소 건설 협동조합 통해 마을에 수익 환원 내년 하반기 준공·발전 개시 목표 한수원이 23일 성주 소성리 주민태양광 사업 착공식을 개최했다 [사진=한수원] 한수원이 경북 성주에 3.5MW 규모의 태양광발전소를 짓고 30년간 발전 수익을 주민과 공유한다.",
+      "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
+      "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
+      "watch": "核对合作对象、MOU与正式合同的区别、项目容量、供货方和实际投运日期；产品发布另查功率、认证、质保与本地准入。",
+      "tech": "未分类",
+      "dataKind": "live",
+      "analysisKind": "evidence-cues",
+      "language": "ko",
+      "sourceType": "media",
+      "jurisdiction": "地域适用性待复核",
+      "marketBasis": "正文明确提及市场",
+      "eventType": "项目签约/建设",
+      "policyDirection": "未判定",
+      "policyStage": "法规效力/执行阶段待核实",
+      "evidence": [
+        {
+          "label": "项目/合作/产品原文线索",
+          "original": "한수원, 성주 주민태양광 착공…발전 수익 30년간 공유",
+          "chinese": "韩国水力核电开始建设星州居民太阳能发电厂……分享发电利润30年"
+        }
+      ],
+      "articleRead": true,
+      "translationStatus": "translated",
+      "collectedAt": "2026-12-24T05:07:04.184231+00:00",
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-24T05:08:48.939135+00:00"
+    },
+    {
+      "id": "4ce05d705cff4f02347fe5e0",
+      "market": "韩国",
+      "title": "[分析] 地热发电、太阳能·风能扩展密钥... 维持发电成本,供电两倍",
+      "originalTitle": "[분석] 지열발전, 태양광·풍력 확대 열쇠…발전비용 유지하며 전력 공급 2배로",
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T07:10:34+00:00",
+      "topic": "竞争动态",
+      "priority": "中",
+      "source": "韩国能源日报",
+      "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=206482",
+      "summary": "随着太阳能等分散式电源的增加,电力流向两方向,因此需要更灵活、更智能的电网。",
+      "originalSummary": "태양광 등 분산형 전원이 증가하면서 전력은 양방향으로 흐르게 됐고, 이에 따라 보다 유연하고 지능적인 전력망이 필요해졌다.",
+      "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
+      "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
+      "watch": "核对合作对象、MOU与正式合同的区别、项目容量、供货方和实际投运日期；产品发布另查功率、认证、质保与本地准入。",
+      "tech": "未分类",
+      "dataKind": "live",
+      "analysisKind": "evidence-cues",
+      "language": "ko",
+      "sourceType": "media",
+      "jurisdiction": "地域适用性待复核",
+      "marketBasis": "本地语言来源定位，地域适用性待复核",
+      "eventType": "合作/供货",
+      "policyDirection": "未判定",
+      "policyStage": "法规效力/执行阶段待核实",
+      "evidence": [
+        {
+          "label": "项目/合作/产品原文线索",
+          "original": "[분석] 지열발전, 태양광·풍력 확대 열쇠…발전비용 유지하며 전력 공급 2배로",
+          "chinese": "[分析] 地热发电、太阳能·风能扩展密钥... 维持发电成本,供电两倍"
+        }
+      ],
+      "articleRead": true,
+      "translationStatus": "translated",
+      "collectedAt": "2026-12-24T05:07:04.184231+00:00",
+      "translationProvider": "M2M100-418M 本地开源机译",
+      "translatedAt": "2026-12-24T05:10:52.660122+00:00"
+    },
+    {
+      "id": "4cce6b5a443fa2dd9e0c2210",
+      "market": "韩国",
+      "title": "韩国水力与核电公司将在星州郡小城里建设居民参与式太阳能发电厂",
+      "originalTitle": "한수원, 성주 소성리에 주민참여형 태양광발전소 건설한다",
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T06:18:40+00:00",
+      "topic": "竞争动态",
+      "priority": "中",
+      "source": "韩国能源日报",
+      "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=206473",
+      "summary": "韩国水力核电公司决定在庆尚北道星州郡小城里地区建设一座约3.5兆瓦的居民参与式太阳能发电厂，并在竣工后30年内与该村分享发电利润。",
+      "originalSummary": "한국수력원자력이 경북 성주군 소성리 일원에 약 3.5MW 규모의 주민참여형 태양광발전소를 건설하고, 준공 이후 30년간 발전 수익을 마을과 공유하기로 했다.",
+      "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
+      "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
+      "watch": "核对合作对象、MOU与正式合同的区别、项目容量、供货方和实际投运日期；产品发布另查功率、认证、质保与本地准入。",
+      "tech": "未分类",
+      "dataKind": "live",
+      "analysisKind": "evidence-cues",
+      "language": "ko",
+      "sourceType": "media",
+      "jurisdiction": "地域适用性待复核",
+      "marketBasis": "正文明确提及市场",
+      "eventType": "合作意向/MOU",
+      "policyDirection": "未判定",
+      "policyStage": "法规效力/执行阶段待核实",
+      "evidence": [
+        {
+          "label": "项目/合作/产品原文线索",
+          "original": "한국수력원자력(사장 김회천)은 23일 성주군청에서 성주군, 한국산업단지공단, 소성리 협동조합 등과 함께 '소성리 주민태양광 발전사업 착공식 및 안전·상생 협약식'을 개최하고 안전·상생 업무협약을 체결했다고 밝혔다.。",
+          "chinese": "韩国水力核能电力公司（代表金会天）23日与星州郡、韩国工业园区公社、小城里合作社在星州郡政府举行了“小城里居民太阳能发电项目奠基仪式及安全/共存协议仪式”。"
+        }
+      ],
+      "articleRead": true,
+      "translationStatus": "translated",
+      "collectedAt": "2026-12-24T05:07:04.184231+00:00",
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-24T05:08:59.746144+00:00"
+    },
+    {
       "id": "e7dabbc530783375a7098934",
       "market": "韩国",
-      "title": "莫哈特,与合伙人一起完成“2026年下半年太阳能发电站之旅”",
+      "title": "Mohat与工会成员圆满完成“2026下半年太阳能电站巡演”",
       "originalTitle": "모햇, 조합원과 함께 ‘2026 하반기 태양광발전소 투어’ 성료",
       "date": "2026-12-23",
       "publishedAt": "2026-12-23T01:01:04+00:00",
@@ -146,7 +413,7 @@
       "priority": "中",
       "source": "韩国 Industry News",
       "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=92084",
-      "summary": "艾奇能源(代表汉日)23日表示,其可再生能源投资平台莫哈特与合伙人一起进行了下半年太阳能发电站巡回演出。",
+      "summary": "[行业新闻记者 Jeong Han-kyo] H Energy（首席执行官 Ham Il-han）23日宣布，其可再生能源投资平台Mohat将于下半年与会员一起举办太阳能发电厂参观活动。",
       "originalSummary": "[인더스트리뉴스 정한교 기자] 에이치에너지(대표 함일한)는 자사의 재생에너지 투자 플랫폼 모햇이 조합원과 함께 하반기 태양광발전소 투어를 진행했다고 23일 밝혔다.",
       "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
       "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
@@ -165,13 +432,13 @@
       "articleRead": true,
       "translationStatus": "translated",
       "collectedAt": "2026-12-23T04:59:40.168417+00:00",
-      "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-23T05:02:51.222417+00:00"
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-24T05:09:04.966581+00:00"
     },
     {
       "id": "16f7b1586e4a61563d377cda",
       "market": "韩国",
-      "title": "东方发展,乌山公共停车场的太阳能...公共设施的直接电源",
+      "title": "东西方电力、蔚山公共停车场太阳能发电厂……公共设施直接供电",
       "originalTitle": "동서발전, 울산 공영주차장에 태양광…공공시설에 전력 직공급",
       "date": "2026-12-23",
       "publishedAt": "2026-12-23T00:53:59+00:00",
@@ -179,7 +446,7 @@
       "priority": "中",
       "source": "韩国电气新闻",
       "url": "https://www.electimes.com/news/articleView.html?idxno=376478",
-      "summary": "东东发展将安装太阳能在乌山公共停车场,直接供应附近的公共设施。",
+      "summary": "[照片=东西发电厂] 东西发电厂在蔚山的一个公共停车场安装太阳能发电，直接向附近的公共设施供电。",
       "originalSummary": "[사진=동서발전] 동서발전이 울산 공영주차장에 태양광을 설치해 인근 공공시설에 전력을 직접 공급한다.",
       "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
       "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
@@ -198,19 +465,19 @@
         {
           "label": "项目/合作/产品原文线索",
           "original": "동서발전, 울산 공영주차장에 태양광…공공시설에 전력 직공급",
-          "chinese": "东方发展,乌山公共停车场的太阳能...公共设施的直接电源"
+          "chinese": "东西方电力、蔚山公共停车场太阳能发电厂……公共设施直接供电"
         }
       ],
       "articleRead": true,
       "translationStatus": "translated",
       "collectedAt": "2026-12-23T04:59:40.168417+00:00",
-      "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-23T05:03:11.806825+00:00"
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-24T05:09:10.896007+00:00"
     },
     {
       "id": "be0c58ef9dba88af082d2cb0",
       "market": "韩国",
-      "title": "太阳光音乐学校全国扩展...到2030年国家公立学校4459个地方安装太阳光",
+      "title": "阳光连接学校在全国范围内扩展...到 2030 年，4,459 所国立和公立学校安装太阳能",
       "originalTitle": "햇빛이음학교 전국 확대… 2030년까지 국공립학교 4,459곳에 태양광 설치",
       "date": "2026-12-22",
       "publishedAt": "2026-12-22T08:05:06+00:00",
@@ -218,7 +485,7 @@
       "priority": "中",
       "source": "韩国 Industry News",
       "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=92055",
-      "summary": "太阳光音乐学校业务扩展推进计划政府将到2030年除小型·幼儿学校等,在所有国家小学建造太阳能发电设施,学校电力使用量20%",
+      "summary": "阳光连接学校项目扩建计划【数据=教育部】到2030年，政府将在所有公立中小学（不包括小型和老式学校）建设太阳能发电设施，并减少学校用电量20%。",
       "originalSummary": "햇빛이음학교 사업 확대 추진계획 [자료=교육부] 정부는 2030년까지 소규모·노후학교 등을 제외한 모든 국공립 초중등학교에 태양광 발전설비를 구축하고, 학교 전력 사용량의 20% 이상을 태양광으로 충당한다는 계획이다.",
       "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
       "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
@@ -237,13 +504,13 @@
       "articleRead": true,
       "translationStatus": "translated",
       "collectedAt": "2026-12-23T04:59:40.168417+00:00",
-      "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-23T05:03:36.804345+00:00"
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-24T05:09:15.405398+00:00"
     },
     {
       "id": "32005a91177538509c418155",
       "market": "韩国",
-      "title": "上一篇:KDN-数据图能源,研究小型企业成立...太阳能微型转换器推进国化",
+      "title": "KEPCO KDN-Data2Energy成立研究所……促进太阳能微型逆变器的本地化生产",
       "originalTitle": "한전KDN-데이터투에너지, 연구소기업 설립… 태양광용 마이크로인버터 국산화 추진",
       "date": "2026-12-22",
       "publishedAt": "2026-12-22T07:33:04+00:00",
@@ -251,7 +518,7 @@
       "priority": "中",
       "source": "韩国 Industry News",
       "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=92051",
-      "summary": "此前,KDN和DataTuEnergy为太阳能微型转换器的国化和商业化共同创立了研究小型企业“SolarlinkInverter”。",
+      "summary": "KEPCO KDN 和 Data to Energy 共同投资成立了一家研究所公司“Solar Link Inverter”，以实现太阳能发电微型逆变器的本地化和商业化。",
       "originalSummary": "한전KDN과 데이터투에너지가 태양광 발전용 마이크로인버터의 국산화 및 상용화를 위해 공동출자해 연구소기업인 ‘솔라링크인버터’를 설립했다.",
       "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
       "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
@@ -270,19 +537,19 @@
         {
           "label": "项目/合作/产品原文线索",
           "original": "이를 바탕으로 국내 태양광 발전사업자와 대규모 에너지 인프라 구축을 담당하는 EPC(설계·조달·시공) 기업 등을 대상으로 판로를 확대하고 글로벌 태양광 시장 진출도 모색한다.",
-          "chinese": "基于此,国内太阳能发电企业和负责大规模能源基础设施建设的EPC(设计、供应、工厂)企业等,将扩大面板,并寻求全球太阳能市场进展。"
+          "chinese": "以此为基础，我们将把销售渠道拓展到国内太阳能发电公司和负责建设大型能源基础设施的EPC（工程、采购、施工）公司，同时也寻求进军全球太阳能发电市场。"
         }
       ],
       "articleRead": true,
       "translationStatus": "translated",
       "collectedAt": "2026-12-23T04:59:40.168417+00:00",
-      "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-23T05:04:07.770268+00:00"
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-24T05:09:19.534021+00:00"
     },
     {
       "id": "26a0cee37c98bfced3e57273",
       "market": "韩国",
-      "title": "原光安提,梅因维斯太阳光1权站供应公司选...主权·强强强中小企业匹配",
+      "title": "圆光S&T被选为主要事业太阳能领域1供应商...匹配首都圈和江原道的中小企业",
       "originalTitle": "원광에스앤티, 메인비즈 태양광 1권역 공급기업 선정...수도권·강원 중소기업 매칭",
       "date": "2026-12-22",
       "publishedAt": "2026-12-22T05:04:42+00:00",
@@ -290,7 +557,7 @@
       "priority": "中",
       "source": "韩国电气新闻",
       "url": "https://www.electimes.com/news/articleView.html?idxno=376388",
-      "summary": "[供应=源光安提] 未来废源能源解决方案企业 原光安提将向首尔·比赛·印천·强원区中小企业连接太阳能设施的“大比兹太阳能能源优质供应企业合作业务",
+      "summary": "[提供=Wonkwang S&T] 未来废弃物能源解决方案企业Wonkwang S&T正在实施“Main Biz太阳能优秀供应商合作项目”，将太阳能发电设施与首尔、京畿道、仁川、江原道的中小企业连接起来。",
       "originalSummary": "[제공=원광에스앤티] 미래폐자원 에너지 솔루션 기업 원광에스앤티가 서울·경기·인천·강원 지역 중소기업을 대상으로 태양광 설비를 연계하는 ‘메인비즈 태양광에너지 우수공급기업 협력사업’ 1권역 공급기업에 이름을 올렸다.",
       "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
       "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
@@ -309,19 +576,19 @@
         {
           "label": "项目/合作/产品原文线索",
           "original": "원광에스앤티, 메인비즈 태양광 1권역 공급기업 선정...수도권·강원 중소기업 매칭",
-          "chinese": "原光安提,梅因维斯太阳光1权站供应公司选...主权·强强强中小企业匹配"
+          "chinese": "圆光S&T被选为主要事业太阳能领域1供应商...匹配首都圈和江原道的中小企业"
         }
       ],
       "articleRead": true,
       "translationStatus": "translated",
       "collectedAt": "2026-12-22T05:46:23.343512+00:00",
-      "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-23T05:04:29.746435+00:00"
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-24T05:09:21.916565+00:00"
     },
     {
       "id": "e30cb106fe4cbb489559b738",
       "market": "日本",
-      "title": "在大阪大反响!在“低压系统用储电池”中公布最新投资对效应和业务发展的现实。",
+      "title": "大阪反响热烈！ “低压系统用蓄电池”最新投资回报及业务发展状况公告。 [DMM.com 赞助研讨会报告（大阪）]",
       "originalTitle": "大阪で大反響！『低圧系統用蓄電池』における最新の投資対効果とビジネス展開の実態を公表。【DMM.com主催セミナーレポート（大阪）】",
       "date": "2026-12-22",
       "publishedAt": "2026-12-22T04:49:23+00:00",
@@ -329,7 +596,7 @@
       "priority": "中",
       "source": "日本 SOLAR JOURNAL",
       "url": "https://solarjournal.jp/event/68973/",
-      "summary": "Tensor Energy 公司 古贺康吉 演讲: 旅休地、太阳光余余地将变成“下一个收入来源” 低压系统用电池研讨会 AI 利用电力运营的 Tensor Energy 的古贺康吉 先生出席。",
+      "summary": "Tensor Energy Co., Ltd. Koga Yasukichi 演讲：将闲置土地/太阳能剩余土地变成“下一个收入来源” 低压系统蓄电池研讨会 使用 AI 进行电源管理的 Tensor Energy 公司的 Yasukichi Koga 上台。",
       "originalSummary": "Tensor Energy株式会社 古賀 康吉 氏 講演：遊休地・太陽光余剰地が“次の収益源”に変わる 低圧系統用蓄電池セミナー AIを活用した電力運用を手掛けるTensor Energyの古賀康吉氏が登壇した。",
       "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
       "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
@@ -347,14 +614,14 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-23T04:59:40.168417+00:00",
-      "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-23T05:04:17.481169+00:00"
+      "collectedAt": "2026-12-24T05:07:04.184231+00:00",
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-24T05:08:46.915159+00:00"
     },
     {
       "id": "02cc626a495ce2f5eeaa1ae4",
       "market": "韩国",
-      "title": "20kW小型太阳能的MW等级“必然无需的数百万终端机强制”",
+      "title": "20kW小型太阳能发电的MW标准……“强制不必要的数百万韩元终端”",
       "originalTitle": "20kW 소형 태양광에 MW급 잣대…“굳이 필요 없는 수백만원 단말기 강제”",
       "date": "2026-12-22",
       "publishedAt": "2026-12-22T03:00:00+00:00",
@@ -362,7 +629,7 @@
       "priority": "中",
       "source": "韩国电气新闻",
       "url": "https://www.electimes.com/news/articleView.html?idxno=376331",
-      "summary": "额外负担”直接PPA也现有前测量机,500万元单独安装·预算投入设备RTU·VPP平台合作时检查延迟也解除......“相关政策必须改变” [图片=AI生]",
+      "summary": "“额外负担”Direct PPA还单独安装，并为现有KEPCO电表预算约500万韩元，解决连接现有RTU/VPP平台时的检查延迟……“惯性政策需要改变”[照片=AI Live",
       "originalSummary": "추가 부담” 직접 PPA도 기존 한전 계량기 두고 500만원대 별도 설치·예산 투입 기설치 RTU·VPP 플랫폼 연동 시 검사 지연도 해소…“관성적 정책 바뀌어야” [사진=AI 생성] 내년부터 20kW 이상 소규모 태양광에도 원격 출력제어 단말기 설치가 의무화되면서 시장 위축 우려가 커지고 있다.",
       "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
       "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
@@ -381,13 +648,13 @@
       "articleRead": true,
       "translationStatus": "translated",
       "collectedAt": "2026-12-22T05:46:23.343512+00:00",
-      "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-23T05:04:50.036395+00:00"
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-24T05:09:25.754415+00:00"
     },
     {
       "id": "5480b6e31f2620e0686741ae",
       "market": "韩国",
-      "title": "卢莫拉,天花板太阳能连接工厂能源管理服务“卢莫拉维”启动",
+      "title": "Lumora 推出“Lumora View”，这是一项与屋顶太阳能相关的工厂能源管理服务",
       "originalTitle": "루모라, 지붕 태양광 연계 공장 에너지관리 서비스 ‘루모라뷰’ 출시",
       "date": "2026-12-22",
       "publishedAt": "2026-12-22T02:30:14+00:00",
@@ -395,7 +662,7 @@
       "priority": "中",
       "source": "韩国 Industry News",
       "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=92028",
-      "summary": "能源数据公司卢莫拉(代表金正恩)将工厂屋顶太阳能和工厂能源管理系统(FE)",
+      "summary": "[行业新闻记者Jeong Han-kyo]能源数据公司Lumora（首席执行官金亨俊）开发了工厂屋顶太阳能和工厂能源管理系统（Factory Energy Management System，FE）。",
       "originalSummary": "[인더스트리뉴스 정한교 기자] 에너지 데이터 기업 루모라(대표 김형준)가 공장 지붕 태양광과 공장 에너지관리시스템(Factory Energy Management System, FEMS)을 결합한 에너지 운영 서비스 ‘루모라뷰(LumoraView)’를 출시했다고 22일 밝혔다.",
       "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
       "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
@@ -414,14 +681,14 @@
         {
           "label": "项目/合作/产品原文线索",
           "original": "루모라, 지붕 태양광 연계 공장 에너지관리 서비스 ‘루모라뷰’ 출시",
-          "chinese": "卢莫拉,天花板太阳能连接工厂能源管理服务“卢莫拉维”启动"
+          "chinese": "Lumora 推出“Lumora View”，这是一项与屋顶太阳能相关的工厂能源管理服务"
         }
       ],
       "articleRead": true,
       "translationStatus": "translated",
       "collectedAt": "2026-12-22T05:46:23.343512+00:00",
-      "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-23T05:05:05.895784+00:00"
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-24T05:09:28.031713+00:00"
     },
     {
       "id": "3991806b2c26d74b7b76e7d6",
@@ -459,7 +726,7 @@
     {
       "id": "7139f1aba1942c78d4139b90",
       "market": "韩国",
-      "title": "农产品部,安宁桑死村 灵型太阳光准备...农村收入多变“第一步”",
+      "title": "农业农村部在安城松竹村完成农业太阳能发电厂建设...农村收入多元化的“第一步”",
       "originalTitle": "농식품부, 안성 송죽마을 영농형 태양광 준공… 농촌 소득 다변화 ‘첫발’",
       "date": "2026-12-22",
       "publishedAt": "2026-12-22T01:19:48+00:00",
@@ -467,7 +734,7 @@
       "priority": "中",
       "source": "韩国 Industry News",
       "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=92001",
-      "summary": "农林福食品部也在安宁时桑死村创建了城市权英农型太阳光试验业务领先模型,并进入了全面运营。",
+      "summary": "[行业新闻记者郑汉教] 农业农村部在京畿道安城市松竹村建立了领先模型的都市农业太阳能试点项目，并开始全面运营。",
       "originalSummary": "[인더스트리뉴스 정한교 기자] 농림축산식품부가 경기도 안성시 송죽마을에 수도권 영농형 태양광 시범사업 선도모델을 조성하고 본격적인 운영에 들어갔다.",
       "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
       "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
@@ -486,19 +753,19 @@
         {
           "label": "项目/合作/产品原文线索",
           "original": "농식품부, 안성 송죽마을 영농형 태양광 준공… 농촌 소득 다변화 ‘첫발’",
-          "chinese": "农产品部,安宁桑死村 灵型太阳光准备...农村收入多变“第一步”"
+          "chinese": "农业农村部在安城松竹村完成农业太阳能发电厂建设...农村收入多元化的“第一步”"
         }
       ],
       "articleRead": true,
       "translationStatus": "translated",
       "collectedAt": "2026-12-22T05:46:23.343512+00:00",
-      "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-23T05:05:25.477494+00:00"
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-24T05:09:30.584873+00:00"
     },
     {
       "id": "187a5fa7373dab58fb2c48c1",
       "market": "日本",
-      "title": "Bluefield Energy 的 AI 集成策略 利用多个电力市场的高级运营",
+      "title": "Bluefield Energy的AI聚合策略 什么是利用多个电力市场的先进运营？",
       "originalTitle": "Bluefield EnergyのAIアグリゲーション戦略 複数の電力市場を活用する高度運用とは",
       "date": "2026-12-21",
       "publishedAt": "2026-12-21T03:00:35+00:00",
@@ -506,7 +773,7 @@
       "priority": "中",
       "source": "日本 SOLAR JOURNAL",
       "url": "https://solarjournal.jp/product/68833/",
-      "summary": "“已经消失了”的声音被传来,关于加热器交换的咨询也越来越多” 多种市场的高级运营“内加波奇运营”也响应 蓝田能源,电力零售和PPA的业务支持的“数字解决方案业务”以及太阳光、风力和系统用电池等多种电源。",
+      "summary": "Bluefield Energy拥有“数字解决方案业务”，为电力零售商和购电协议以及太阳能、风能和电网蓄电池等多种能源提供业务支持。",
       "originalSummary": "なくなった』といった声が寄せられており、アグリゲーターの切り替えに関する相談も増えています」 複数市場をまたぐ高度運用 「ネガポジ運用」にも対応 ブルーフィールドエナジーは、電力小売やPPAの業務支援を行う「デジタルソリューション事業」と、太陽光・風力や系統用蓄電池など多様な電源を束ねて運用する「アグリゲーション事業」の2本柱で事業を展開する。",
       "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
       "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
@@ -524,14 +791,14 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-23T04:59:40.168417+00:00",
-      "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-23T05:04:40.185923+00:00"
+      "collectedAt": "2026-12-24T05:07:04.184231+00:00",
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-24T05:08:51.824415+00:00"
     },
     {
       "id": "b6801544195c21a8ab14c75f",
       "market": "韩国",
-      "title": "布菲拉普,电源网 ESS 240MWh 建造... 太阳能 68.4MW 早期连接支持",
+      "title": "VPP实验室建设240MWh配电网ESS…支持早期获得太阳能发电68.4MW",
       "originalTitle": "브이피피랩, 배전망 ESS 240MWh 구축… 태양광 68.4MW 조기 접속 지원",
       "date": "2026-12-21",
       "publishedAt": "2026-12-21T01:35:06+00:00",
@@ -539,7 +806,7 @@
       "priority": "中",
       "source": "韩国 Industry News",
       "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=91911",
-      "summary": "计划在太阳能发电集中时间区节省电力,减少发电网络过量,并支持等待系统连接的至少68.4MW的太阳能发电设施提前连接。",
+      "summary": "计划在太阳能发电集中时段通过蓄电减少配电网过载，支持至少68.4兆瓦等待并网的太阳能发电设施尽早并网。",
       "originalSummary": "태양광발전이 집중되는 시간대에 전력을 저장해 배전망 과부하를 줄이고, 계통 접속을 기다리는 최소 68.4MW 규모의 태양광발전 설비가 조기에 연결될 수 있도록 지원할 계획이다.",
       "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
       "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
@@ -558,13 +825,13 @@
       "articleRead": true,
       "translationStatus": "translated",
       "collectedAt": "2026-12-21T04:18:51.342161+00:00",
-      "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-23T05:05:41.661668+00:00"
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-24T05:09:33.600916+00:00"
     },
     {
       "id": "5b70130c87ca8435776c49f6",
       "market": "韩国",
-      "title": "巨型军,太阳能结构生产站建设... 中 清洁神能,15亿元投资",
+      "title": "居昌郡建立太阳能结构生产基地...中国嘉裕新能源投资15亿韩元",
       "originalTitle": "거창군, 태양광 구조물 생산거점 구축… 中 짜위 신에너지, 15억원 투자",
       "date": "2026-12-21",
       "publishedAt": "2026-12-21T01:25:19+00:00",
@@ -572,7 +839,7 @@
       "priority": "中",
       "source": "韩国 Industry News",
       "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=91909",
-      "summary": "南多巨창군(军士伊洪吉)上周18日在中国仓库性宁博市设有的神能有限公司(下),管内企业黄金产机和太阳能电池板结构",
+      "summary": "[行业新闻 记者 郑汉教]18日，庆尚南道居昌郡（知事李洪基）与位于中国浙江省宁波市的Jjawi新能源有限公司（以下简称Jjawi）和当地企业锦山工业机械公司共同宣布了太阳能电池板结构。",
       "originalSummary": "[인더스트리뉴스 정한교 기자] 경상남도 거창군(군수 이홍기)은 지난 18일 중국 저장성 닝보시에 소재한 짜위 신에너지 유한회사(이하 짜위), 관내 기업 금산산기와 태양광 패널 구조물 제조사업 추진을 위한 3자간 투자협약을 체결했다고 밝혔다.",
       "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
       "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
@@ -591,19 +858,19 @@
         {
           "label": "项目/合作/产品原文线索",
           "original": "이번 협약은 짜위의 기술력과 글로벌 수출 네트워크, 금산산기의 안정적인 제조 역량을 결합해 거창에 새로운 생산거점을 구축하고 태양광 산업 분야의 사업 협력을 확대하기 위해 마련됐다.。",
-          "chinese": "该协议旨在将其技术能力与全球出口网络、黄金发电机的可靠生产能力结合起来,在巨头建立新生产站,扩大太阳能行业的业务合作。"
+          "chinese": "该协议旨在结合Jjawi的技术、全球出口网络和锦山工业机械的稳定制造能力，在居昌建设新的生产基地，扩大太阳能行业的业务合作。"
         }
       ],
       "articleRead": true,
       "translationStatus": "translated",
       "collectedAt": "2026-12-21T04:18:51.342161+00:00",
-      "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-23T05:06:02.476857+00:00"
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-24T05:09:40.488597+00:00"
     },
     {
       "id": "b29074962c0b3ea9f65ccf47",
       "market": "韩国",
-      "title": "南东发展,6846亿海南太阳能“本轨道”...国内最大可再生能源中心形成",
+      "title": "韩国东南电力 (Korea South East Power)，6846 亿韩元的海南 (Haenam) 太阳能发电“步入正轨”……打造韩国最大的可再生能源基地",
       "originalTitle": "남동발전, 6846억 해남 태양광 ‘본궤도’…국내 최대 재생에너지 거점 조성",
       "date": "2026-12-21",
       "publishedAt": "2026-12-21T01:19:19+00:00",
@@ -611,7 +878,7 @@
       "priority": "中",
       "source": "韩国 Industry News",
       "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=91908",
-      "summary": "18日,在塞浦路斯我们银行总部举行的“海南太阳能发电业务财务约定仪式”中,参与者正在采取姿势。",
+      "summary": "18日，参加者在首尔友利银行总部举行的“海南太阳能发电项目财务协议仪式”上合影留念。",
       "originalSummary": "18일 서울 우리은행 본점에서 열린 ‘해남 태양광 발전사업 금융약정식’에서 참가자들이 포즈를 취하고 있다.",
       "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
       "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
@@ -630,8 +897,8 @@
       "articleRead": true,
       "translationStatus": "translated",
       "collectedAt": "2026-12-21T04:18:51.342161+00:00",
-      "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-23T05:06:09.035727+00:00"
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-24T05:09:44.557576+00:00"
     },
     {
       "id": "bba9ba4eaffb1f7063dacb37",
@@ -786,7 +1053,7 @@
     {
       "id": "ca43eff7830a11c3aad5b5e5",
       "market": "日本",
-      "title": "日本资助Perovskite控制和电池检查初创研究",
+      "title": "日本资助钙钛矿控制和电池检查启动研究",
       "originalTitle": "Japan funds perovskite control and battery inspection startup studies",
       "date": "2026-12-18",
       "publishedAt": "2026-12-18T10:01:00+00:00",
@@ -794,7 +1061,7 @@
       "priority": "中",
       "source": "PV magazine（补充）",
       "url": "https://www.pv-magazine.com/2026/12/18/japan-funds-perovskite-control-and-battery-inspection-startup-studies/",
-      "summary": "每个覆盖不同的领域:太阳,小水,生物质,水素和电池储存。",
+      "summary": "每个领域都涵盖不同的领域：太阳能、小水电、生物质、氢和电池存储。",
       "originalSummary": "Each covers a different field: solar, small hydro, biomass, hydrogen and battery storage.",
       "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
       "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
@@ -813,14 +1080,14 @@
         {
           "label": "项目/合作/产品原文线索",
           "original": "NEDO also published design and construction guidelines for flexible solar installations in March.。",
-          "chinese": "NEDO还于3月发布了灵活太阳能设施的设计和建设指南。"
+          "chinese": "NEDO还在3月份发布了灵活太阳能装置的设计和施工指南。"
         }
       ],
       "articleRead": true,
       "translationStatus": "translated",
       "collectedAt": "2026-12-19T04:07:52.407615+00:00",
-      "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-23T05:04:57.100238+00:00"
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-24T05:08:55.891920+00:00"
     },
     {
       "id": "ebe0e2439cae704b67688a5b",
@@ -1001,7 +1268,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-23T04:59:40.168417+00:00",
+      "collectedAt": "2026-12-24T05:07:04.184231+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-18T04:15:44.078631+00:00"
     },
@@ -1184,14 +1451,14 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-23T04:59:40.168417+00:00",
+      "collectedAt": "2026-12-24T05:07:04.184231+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-18T04:15:51.977609+00:00"
     },
     {
       "id": "1b5dde4137b9baded018fb62",
       "market": "日本",
-      "title": "【終了】省エネ・再エネ・エネマネの導入ノウハウをENEXで”より”深める！クール・ネット東京 ENEX2027にて特別講演・ブース出展決定！",
+      "title": "[已完] 通过 ENEX 加深您在节能、可再生能源和能源管理方面的专业知识！ Cool Net Tokyo ENEX2027将展出特别讲座和展位！",
       "originalTitle": "【終了】省エネ・再エネ・エネマネの導入ノウハウをENEXで”より”深める！クール・ネット東京 ENEX2027にて特別講演・ブース出展決定！",
       "date": "2026-12-17",
       "publishedAt": "2026-12-17T01:00:27+00:00",
@@ -1199,7 +1466,7 @@
       "priority": "中",
       "source": "日本 SOLAR JOURNAL",
       "url": "https://solarjournal.jp/event/68765/",
-      "summary": "中文整理待生成；请核对原文。",
+      "summary": "[可再生能源] 促进引进本地生产和本地消费的可再生能源和储能设备的项目 我们将解释支持引进“本地生产和本地消费”设备的补贴，例如太阳能发电和蓄电池，这些设备消耗您公司现场产生的电力。",
       "originalSummary": "【再エネ】地産地消型再エネ・蓄エネ設備導入促進事業 太陽光発電や蓄電池など、自社で発電した電力をその場で消費する「地産地消型」の設備導入を支援する助成金について解説します。",
       "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
       "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
@@ -1216,9 +1483,10 @@
       "policyStage": "法规效力/执行阶段待核实",
       "evidence": [],
       "articleRead": true,
-      "translationStatus": "pending",
-      "collectedAt": "2026-12-23T04:59:40.168417+00:00",
-      "translationError": "ValueError"
+      "translationStatus": "translated",
+      "collectedAt": "2026-12-24T05:07:04.184231+00:00",
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-24T05:09:02.677756+00:00"
     },
     {
       "id": "6b6af32bebec9d4cbb43b291",
@@ -1513,7 +1781,7 @@
       "evidence": [],
       "articleRead": false,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-23T04:59:40.168417+00:00",
+      "collectedAt": "2026-12-24T05:07:04.184231+00:00",
       "translationProvider": "繁体转简体（保留原文）",
       "translatedAt": "2026-12-16T11:13:42.848983+00:00"
     },
@@ -1918,7 +2186,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-23T04:59:40.168417+00:00",
+      "collectedAt": "2026-12-24T05:07:04.184231+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-16T11:14:19.142865+00:00"
     },
@@ -2062,7 +2330,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-23T04:59:40.168417+00:00",
+      "collectedAt": "2026-12-24T05:07:04.184231+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-15T18:41:03.777253+00:00"
     },
@@ -2109,7 +2377,7 @@
       "collectedAt": "2026-12-17T04:52:53.904763+00:00",
       "datePrecision": "day",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-23T05:02:12.756595+00:00"
+      "translatedAt": "2026-12-24T05:10:04.133033+00:00"
     },
     {
       "id": "9ee69cdd5a217609a62c2f85",
@@ -2154,7 +2422,7 @@
       "collectedAt": "2026-12-18T04:13:10.840857+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-23T05:02:43.338325+00:00"
+      "translatedAt": "2026-12-24T05:10:20.725289+00:00"
     },
     {
       "id": "ae2331407c9055f1341b9a3a",
@@ -2588,7 +2856,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-23T04:59:40.168417+00:00",
+      "collectedAt": "2026-12-24T05:07:04.184231+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-11T13:58:15.078793+00:00"
     },
@@ -2813,7 +3081,7 @@
       "collectedAt": "2026-12-23T04:59:40.168417+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-23T05:02:23.235019+00:00"
+      "translatedAt": "2026-12-24T05:10:09.930353+00:00"
     },
     {
       "id": "616199ca48b4faa0269d61df",
@@ -2928,7 +3196,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-23T04:59:40.168417+00:00",
+      "collectedAt": "2026-12-24T05:07:04.184231+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-18T04:16:12.700140+00:00"
     },
@@ -3114,7 +3382,7 @@
       "collectedAt": "2026-12-10T13:20:17.192318+00:00",
       "datePrecision": "day",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-23T05:03:04.295900+00:00"
+      "translatedAt": "2026-12-24T05:10:27.950617+00:00"
     },
     {
       "id": "d0e067cf514a8beb0f08ba95",
@@ -3328,7 +3596,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-23T04:59:40.168417+00:00",
+      "collectedAt": "2026-12-24T05:07:04.184231+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-11T13:58:41.789639+00:00"
     },
@@ -3415,7 +3683,7 @@
       "collectedAt": "2026-12-08T10:02:10.481182+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-23T05:03:29.398829+00:00"
+      "translatedAt": "2026-12-24T05:10:37.533563+00:00"
     },
     {
       "id": "581545910c474a3e90148a7e",
@@ -3448,7 +3716,7 @@
       "translationStatus": "translated",
       "collectedAt": "2026-12-04T02:00:32.969145+00:00",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-23T05:05:33.249768+00:00"
+      "translatedAt": "2026-12-24T05:10:56.974631+00:00"
     },
     {
       "id": "09272d4d6406fce5fa91226e",
@@ -4022,7 +4290,7 @@
       "evidence": [],
       "articleRead": false,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-23T04:59:40.168417+00:00",
+      "collectedAt": "2026-12-24T05:07:04.184231+00:00",
       "datePrecision": "day",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-02T01:46:47.954292+00:00"
@@ -7010,7 +7278,7 @@
       "collectedAt": "2026-11-09T00:47:14.595159+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-23T05:03:55.722386+00:00"
+      "translatedAt": "2026-12-24T05:10:47.117209+00:00"
     },
     {
       "id": "01996e8c12d8548b3e10a1f6",
@@ -7113,7 +7381,7 @@
       "evidence": [],
       "articleRead": false,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-23T04:59:40.168417+00:00",
+      "collectedAt": "2026-12-24T05:07:04.184231+00:00",
       "datePrecision": "day",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-04T12:42:43.281521+00:00"
@@ -7724,7 +7992,7 @@
       ],
       "articleRead": false,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-23T04:59:40.168417+00:00",
+      "collectedAt": "2026-12-24T05:07:04.184231+00:00",
       "translationProvider": "繁体转简体（保留原文）",
       "translatedAt": "2026-11-04T12:27:06.866299+00:00"
     },
@@ -7791,7 +8059,7 @@
       "evidence": [],
       "articleRead": false,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-23T04:59:40.168417+00:00",
+      "collectedAt": "2026-12-24T05:07:04.184231+00:00",
       "datePrecision": "day",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-04T12:37:36.031964+00:00"
@@ -7825,7 +8093,7 @@
       "evidence": [],
       "articleRead": false,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-23T04:59:40.168417+00:00",
+      "collectedAt": "2026-12-24T05:07:04.184231+00:00",
       "datePrecision": "day",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-04T12:37:40.881409+00:00"
@@ -8016,10 +8284,10 @@
   ],
   "translation": {
     "status": "partial",
-    "at": "2026-12-23T05:01:36.059931+00:00",
-    "translatedThisRun": 28,
-    "remaining": 3,
-    "validationFailures": 2,
+    "at": "2026-12-24T05:08:19.658144+00:00",
+    "translatedThisRun": 29,
+    "remaining": 2,
+    "validationFailures": 1,
     "error": null,
     "phase": "local-fallback",
     "modelLicense": "mit",
