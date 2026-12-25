@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "mode": "live",
-  "attemptedAt": "2026-12-24T05:07:04.184231+00:00",
-  "lastSuccessAt": "2026-12-23T04:59:40.168417+00:00",
-  "status": "partial",
+  "attemptedAt": "2026-12-25T04:53:26.551634+00:00",
+  "lastSuccessAt": "2026-12-25T04:53:26.551634+00:00",
+  "status": "ok",
   "sources": [
     {
       "name": "东京都政府",
       "url": "https://www.metro.tokyo.lg.jp/rss/index.rdf",
       "state": "ok",
-      "matched": 0,
+      "matched": 1,
       "language": "ja",
       "sourceType": "government"
     },
@@ -24,8 +24,8 @@
     {
       "name": "韩国政府政策简报（光伏检索）",
       "url": "https://www.korea.kr/news/policyNewsList.do?srchWord=%ED%83%9C%EC%96%91%EA%B4%91",
-      "state": "error",
-      "error": "URLError",
+      "state": "ok",
+      "matched": 5,
       "language": "ko",
       "sourceType": "government"
     },
@@ -65,7 +65,7 @@
       "name": "韩国 Industry News",
       "url": "https://www.industrynews.co.kr/rss/allArticle.xml",
       "state": "ok",
-      "matched": 0,
+      "matched": 1,
       "language": "ko",
       "sourceType": "media"
     },
@@ -81,7 +81,7 @@
       "name": "韩国能源日报",
       "url": "https://www.energydaily.co.kr/rss/allArticle.xml",
       "state": "ok",
-      "matched": 3,
+      "matched": 2,
       "language": "ko",
       "sourceType": "media"
     },
@@ -136,6 +136,78 @@
   ],
   "items": [
     {
+      "id": "0ae00a1640e813099b096986",
+      "market": "日本",
+      "title": "以协议形成和环境考虑构建的信任 宫城県的区域共生税和经营者的举措",
+      "originalTitle": "合意形成と環境配慮で築く信頼 宮城県の地域共生税と事業者の取り組みから考える",
+      "date": "2026-12-25",
+      "publishedAt": "2026-12-25T03:00:15+00:00",
+      "topic": "市场趋势",
+      "priority": "中",
+      "source": "日本 SOLAR JOURNAL",
+      "url": "https://solarjournal.jp/policy/68529/",
+      "summary": "主图:2025年8月可再生能源区共生促进税法规规定的非税认可的气仙沼市本吉町寺要害・深区太阳能发电业务完成图(照片提供EDPR JAPAN株式公司) <目> 1.",
+      "originalSummary": "メイン画像：2025年8月に再生可能エネルギー地域共生促進税条例に定める非課税認定を受けた気仙沼市本吉町寺要害・深萩地区太陽光発電事業の完成イメージ図（写真提供 EDPR JAPAN株式会社） ＜目次＞ 1.",
+      "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
+      "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
+      "watch": "核对合作对象、MOU与正式合同的区别、项目容量、供货方和实际投运日期；产品发布另查功率、认证、质保与本地准入。",
+      "tech": "未分类",
+      "dataKind": "live",
+      "analysisKind": "evidence-cues",
+      "language": "ja",
+      "sourceType": "media",
+      "jurisdiction": "地域适用性待复核",
+      "marketBasis": "本地语言来源定位，地域适用性待复核",
+      "eventType": "市场/企业动态",
+      "policyDirection": "未判定",
+      "policyStage": "法规效力/执行阶段待核实",
+      "evidence": [],
+      "articleRead": true,
+      "translationStatus": "translated",
+      "collectedAt": "2026-12-25T04:53:26.551634+00:00",
+      "translationProvider": "M2M100-418M 本地开源机译",
+      "translatedAt": "2026-12-25T04:58:16.669252+00:00"
+    },
+    {
+      "id": "2ac6bb724d669683f69573ec",
+      "market": "韩国",
+      "title": "南方,公民和公共休假,太阳能发电利润",
+      "originalTitle": "전남광주시, 시민과 공공 유휴부지 태양광 발전수익 나눈다",
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T07:50:34+00:00",
+      "topic": "竞争动态",
+      "priority": "中",
+      "source": "韩国 Industry News",
+      "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=92248",
+      "summary": "此前南光通合特别时期23日前KDN、前南发展工厂、前南技术公园和工作合同,利用公共休假区的太阳能发电利润与公民分享",
+      "originalSummary": "[인더스트리뉴스 정한교 기자] 전남광주통합특별시는 지난 23일 한전KDN, 전남개발공사, 전남테크노파크와 업무협약을 하고 공공 유휴부지를 활용한 태양광 발전수익을 시민과 나누는 사업에 나선다고 밝혔다.",
+      "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
+      "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
+      "watch": "核对合作对象、MOU与正式合同的区别、项目容量、供货方和实际投运日期；产品发布另查功率、认证、质保与本地准入。",
+      "tech": "未分类",
+      "dataKind": "live",
+      "analysisKind": "evidence-cues",
+      "language": "ko",
+      "sourceType": "media",
+      "jurisdiction": "地域适用性待复核",
+      "marketBasis": "本地语言来源定位，地域适用性待复核",
+      "eventType": "合作意向/MOU",
+      "policyDirection": "未判定",
+      "policyStage": "法规效力/执行阶段待核实",
+      "evidence": [
+        {
+          "label": "项目/合作/产品原文线索",
+          "original": "전남광주시, 시민과 공공 유휴부지 태양광 발전수익 나눈다 [인더스트리뉴스 정한교 기자] 전남광주통합특별시는 지난 23일 한전KDN, 전남개발공사, 전남테크노파크와 업무협약을 하고 공공 유휴부지를 활용한 태양광 발전수익을 시민과 나누는 사업에 나선다고 밝혔다.。",
+          "chinese": "前南光주시,公民和公共休假区太阳能发电利润分开 [印德斯特里新闻正汉教记者] 前南光주联合特别时期上周23日前KDN,前南发展工厂,前南技术公园和工作协议"
+        }
+      ],
+      "articleRead": true,
+      "translationStatus": "translated",
+      "collectedAt": "2026-12-25T04:53:26.551634+00:00",
+      "translationProvider": "M2M100-418M 本地开源机译",
+      "translatedAt": "2026-12-25T04:56:27.882696+00:00"
+    },
+    {
       "id": "82f03d503044f825d13b7183",
       "market": "韩国",
       "title": "EnergyX 将总部职能迁至卡塔尔多哈...钙钛矿工业化始于美国和中东",
@@ -170,7 +242,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-24T05:07:04.184231+00:00",
+      "collectedAt": "2026-12-25T04:53:26.551634+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-24T05:08:27.090324+00:00"
     },
@@ -209,7 +281,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-24T05:07:04.184231+00:00",
+      "collectedAt": "2026-12-25T04:53:26.551634+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-24T05:08:33.148026+00:00"
     },
@@ -248,9 +320,42 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-24T05:07:04.184231+00:00",
+      "collectedAt": "2026-12-25T04:53:26.551634+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-24T05:08:39.208075+00:00"
+    },
+    {
+      "id": "f0b968afdb4374306dfe85a4",
+      "market": "日本",
+      "title": "高断热和太阳能电池板的我们的“哈洛基蒂和发现!‘燃料好家’更快乐和生态的每一天!”",
+      "originalTitle": "高断熱＆太陽光パネルのあるおウチ 「ハローキティと発見！『燃費のいい家』でもっとハッピー＆エコな毎日に！」",
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-23T15:00:00+00:00",
+      "topic": "政策与补贴",
+      "priority": "高",
+      "source": "东京都政府",
+      "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026122409",
+      "summary": "每次,我们与公司桑里奥的角色“哈洛基蒂”合作,制作了一段视频,让您有乐趣了解高热分解性能的住宅和太阳能电池板的住宅的好处。",
+      "originalSummary": "このたび、株式会社サンリオのキャラクター「ハローキティ」とコラボレーションし、断熱性能の高い住宅や太陽光発電パネルのある住宅のメリットについて楽しく知ることができる動画を制作しました。",
+      "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
+      "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
+      "watch": "先核对政府原文的适用地区、对象、金额、申请期限和施行日期；不能将补助线索视为已生效支持政策。",
+      "tech": "未分类",
+      "dataKind": "live",
+      "analysisKind": "evidence-cues",
+      "language": "ja",
+      "sourceType": "government",
+      "jurisdiction": "东京都",
+      "marketBasis": "官方发布机构辖区，公告适用范围待核实",
+      "eventType": "政策公告",
+      "policyDirection": "未判定",
+      "policyStage": "法规效力/执行阶段待核实",
+      "evidence": [],
+      "articleRead": true,
+      "translationStatus": "translated",
+      "collectedAt": "2026-12-25T04:53:26.551634+00:00",
+      "translationProvider": "M2M100-418M 本地开源机译",
+      "translatedAt": "2026-12-25T04:55:37.040236+00:00"
     },
     {
       "id": "5c8edc33d0d5b8ac261c680a",
@@ -281,7 +386,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-24T05:07:04.184231+00:00",
+      "collectedAt": "2026-12-25T04:53:26.551634+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-24T05:08:44.401872+00:00"
     },
@@ -320,7 +425,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-24T05:07:04.184231+00:00",
+      "collectedAt": "2026-12-25T04:53:26.551634+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-24T05:08:48.939135+00:00"
     },
@@ -359,9 +464,9 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-24T05:07:04.184231+00:00",
+      "collectedAt": "2026-12-25T04:53:26.551634+00:00",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-24T05:10:52.660122+00:00"
+      "translatedAt": "2026-12-25T04:56:55.009064+00:00"
     },
     {
       "id": "4cce6b5a443fa2dd9e0c2210",
@@ -614,7 +719,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-24T05:07:04.184231+00:00",
+      "collectedAt": "2026-12-25T04:53:26.551634+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-24T05:08:46.915159+00:00"
     },
@@ -791,7 +896,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-24T05:07:04.184231+00:00",
+      "collectedAt": "2026-12-25T04:53:26.551634+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-24T05:08:51.824415+00:00"
     },
@@ -937,7 +1042,7 @@
       "translationStatus": "translated",
       "collectedAt": "2026-12-21T04:18:51.342161+00:00",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-23T05:06:18.496348+00:00"
+      "translatedAt": "2026-12-25T04:57:16.829256+00:00"
     },
     {
       "id": "18d408e4affde83197d38284",
@@ -970,7 +1075,7 @@
       "translationStatus": "translated",
       "collectedAt": "2026-12-21T04:18:51.342161+00:00",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-23T05:06:24.213963+00:00"
+      "translatedAt": "2026-12-25T04:57:37.875165+00:00"
     },
     {
       "id": "b4bea0f9a9474d70b1d76f6a",
@@ -1009,7 +1114,7 @@
       "translationStatus": "translated",
       "collectedAt": "2026-12-22T05:46:23.343512+00:00",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-23T05:06:38.309795+00:00"
+      "translatedAt": "2026-12-25T04:58:08.212906+00:00"
     },
     {
       "id": "3d190bdb780bb7223e8b4c69",
@@ -1048,7 +1153,7 @@
       "translationStatus": "translated",
       "collectedAt": "2026-12-21T04:18:51.342161+00:00",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-23T05:06:52.010240+00:00"
+      "translatedAt": "2026-12-25T04:58:27.753427+00:00"
     },
     {
       "id": "ca43eff7830a11c3aad5b5e5",
@@ -1120,7 +1225,7 @@
       "translationStatus": "translated",
       "collectedAt": "2026-12-20T03:53:30.816609+00:00",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-23T05:06:57.709738+00:00"
+      "translatedAt": "2026-12-25T04:58:39.960530+00:00"
     },
     {
       "id": "18521a6f1135b1dd89edd1a3",
@@ -1159,7 +1264,7 @@
       "translationStatus": "translated",
       "collectedAt": "2026-12-20T03:53:30.816609+00:00",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-23T05:07:07.407397+00:00"
+      "translatedAt": "2026-12-25T04:58:55.674884+00:00"
     },
     {
       "id": "a4fb5a3058c9faf2c215129a",
@@ -1198,7 +1303,7 @@
       "translationStatus": "translated",
       "collectedAt": "2026-12-21T04:18:51.342161+00:00",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-23T05:07:15.713274+00:00"
+      "translatedAt": "2026-12-25T04:59:03.256509+00:00"
     },
     {
       "id": "15c0a22e9e17e5ae5af30273",
@@ -1237,7 +1342,7 @@
       "translationStatus": "translated",
       "collectedAt": "2026-12-21T04:18:51.342161+00:00",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-22T05:53:13.794905+00:00"
+      "translatedAt": "2026-12-25T04:59:14.491303+00:00"
     },
     {
       "id": "85c917c172544421c4d173ac",
@@ -1268,7 +1373,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-24T05:07:04.184231+00:00",
+      "collectedAt": "2026-12-25T04:53:26.551634+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-18T04:15:44.078631+00:00"
     },
@@ -1451,7 +1556,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-24T05:07:04.184231+00:00",
+      "collectedAt": "2026-12-25T04:53:26.551634+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-18T04:15:51.977609+00:00"
     },
@@ -1484,7 +1589,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-24T05:07:04.184231+00:00",
+      "collectedAt": "2026-12-25T04:53:26.551634+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-24T05:09:02.677756+00:00"
     },
@@ -1556,7 +1661,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-23T04:59:40.168417+00:00",
+      "collectedAt": "2026-12-25T04:53:26.551634+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-16T11:13:47.389227+00:00"
@@ -1596,7 +1701,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-23T04:59:40.168417+00:00",
+      "collectedAt": "2026-12-25T04:53:26.551634+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-16T11:13:55.165107+00:00"
@@ -1781,7 +1886,7 @@
       "evidence": [],
       "articleRead": false,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-24T05:07:04.184231+00:00",
+      "collectedAt": "2026-12-25T04:53:26.551634+00:00",
       "translationProvider": "繁体转简体（保留原文）",
       "translatedAt": "2026-12-16T11:13:42.848983+00:00"
     },
@@ -2186,7 +2291,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-24T05:07:04.184231+00:00",
+      "collectedAt": "2026-12-25T04:53:26.551634+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-16T11:14:19.142865+00:00"
     },
@@ -2330,7 +2435,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-24T05:07:04.184231+00:00",
+      "collectedAt": "2026-12-25T04:53:26.551634+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-15T18:41:03.777253+00:00"
     },
@@ -2377,7 +2482,7 @@
       "collectedAt": "2026-12-17T04:52:53.904763+00:00",
       "datePrecision": "day",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-24T05:10:04.133033+00:00"
+      "translatedAt": "2026-12-25T04:56:15.718161+00:00"
     },
     {
       "id": "9ee69cdd5a217609a62c2f85",
@@ -2422,7 +2527,7 @@
       "collectedAt": "2026-12-18T04:13:10.840857+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-24T05:10:20.725289+00:00"
+      "translatedAt": "2026-12-25T04:56:46.049710+00:00"
     },
     {
       "id": "ae2331407c9055f1341b9a3a",
@@ -2856,7 +2961,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-24T05:07:04.184231+00:00",
+      "collectedAt": "2026-12-25T04:53:26.551634+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-11T13:58:15.078793+00:00"
     },
@@ -3078,10 +3183,10 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-23T04:59:40.168417+00:00",
+      "collectedAt": "2026-12-25T04:53:26.551634+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-24T05:10:09.930353+00:00"
+      "translatedAt": "2026-12-25T04:55:47.017288+00:00"
     },
     {
       "id": "616199ca48b4faa0269d61df",
@@ -3382,7 +3487,7 @@
       "collectedAt": "2026-12-10T13:20:17.192318+00:00",
       "datePrecision": "day",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-24T05:10:27.950617+00:00"
+      "translatedAt": "2026-12-25T04:57:08.128585+00:00"
     },
     {
       "id": "d0e067cf514a8beb0f08ba95",
@@ -3596,7 +3701,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-24T05:07:04.184231+00:00",
+      "collectedAt": "2026-12-25T04:53:26.551634+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-11T13:58:41.789639+00:00"
     },
@@ -3640,7 +3745,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-23T04:59:40.168417+00:00",
+      "collectedAt": "2026-12-25T04:53:26.551634+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-04T02:02:41.142841+00:00"
@@ -3683,7 +3788,7 @@
       "collectedAt": "2026-12-08T10:02:10.481182+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-24T05:10:37.533563+00:00"
+      "translatedAt": "2026-12-25T04:57:32.710793+00:00"
     },
     {
       "id": "581545910c474a3e90148a7e",
@@ -3716,7 +3821,7 @@
       "translationStatus": "translated",
       "collectedAt": "2026-12-04T02:00:32.969145+00:00",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-24T05:10:56.974631+00:00"
+      "translatedAt": "2026-12-25T04:58:34.833405+00:00"
     },
     {
       "id": "09272d4d6406fce5fa91226e",
@@ -3998,7 +4103,7 @@
       "translationStatus": "translated",
       "collectedAt": "2026-12-02T01:44:28.483816+00:00",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-22T05:53:27.101780+00:00"
+      "translatedAt": "2026-12-25T04:59:27.233685+00:00"
     },
     {
       "id": "e5b834b30da6b6df1d9c5e53",
@@ -4290,7 +4395,7 @@
       "evidence": [],
       "articleRead": false,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-24T05:07:04.184231+00:00",
+      "collectedAt": "2026-12-25T04:53:26.551634+00:00",
       "datePrecision": "day",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-02T01:46:47.954292+00:00"
@@ -5357,7 +5462,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-23T04:59:40.168417+00:00",
+      "collectedAt": "2026-12-25T04:53:26.551634+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-21T00:56:03.033951+00:00"
@@ -7278,7 +7383,7 @@
       "collectedAt": "2026-11-09T00:47:14.595159+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-24T05:10:47.117209+00:00"
+      "translatedAt": "2026-12-25T04:57:54.014576+00:00"
     },
     {
       "id": "01996e8c12d8548b3e10a1f6",
@@ -7381,7 +7486,7 @@
       "evidence": [],
       "articleRead": false,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-24T05:07:04.184231+00:00",
+      "collectedAt": "2026-12-25T04:53:26.551634+00:00",
       "datePrecision": "day",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-04T12:42:43.281521+00:00"
@@ -7915,7 +8020,7 @@
       "originalSummary": "South Korea’s Ministry of Climate, Energy and Environment (MCEE) has unveiled its KRW1,000 trillion (US$747 billion) Korean Green Transformation (K-GX) industrial strategy.",
       "translationStatus": "translated",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-22T05:53:33.307792+00:00"
+      "translatedAt": "2026-12-25T04:59:33.328375+00:00"
     },
     {
       "id": "ecd33be5da742c15ff9a7d34",
@@ -7992,7 +8097,7 @@
       ],
       "articleRead": false,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-24T05:07:04.184231+00:00",
+      "collectedAt": "2026-12-25T04:53:26.551634+00:00",
       "translationProvider": "繁体转简体（保留原文）",
       "translatedAt": "2026-11-04T12:27:06.866299+00:00"
     },
@@ -8059,7 +8164,7 @@
       "evidence": [],
       "articleRead": false,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-24T05:07:04.184231+00:00",
+      "collectedAt": "2026-12-25T04:53:26.551634+00:00",
       "datePrecision": "day",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-04T12:37:36.031964+00:00"
@@ -8093,7 +8198,7 @@
       "evidence": [],
       "articleRead": false,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-24T05:07:04.184231+00:00",
+      "collectedAt": "2026-12-25T04:53:26.551634+00:00",
       "datePrecision": "day",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-04T12:37:40.881409+00:00"
@@ -8284,10 +8389,10 @@
   ],
   "translation": {
     "status": "partial",
-    "at": "2026-12-24T05:08:19.658144+00:00",
-    "translatedThisRun": 29,
+    "at": "2026-12-25T04:55:23.548128+00:00",
+    "translatedThisRun": 21,
     "remaining": 2,
-    "validationFailures": 1,
+    "validationFailures": 2,
     "error": null,
     "phase": "local-fallback",
     "modelLicense": "mit",
