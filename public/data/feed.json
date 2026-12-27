@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "mode": "live",
-  "attemptedAt": "2026-12-26T04:51:10.557192+00:00",
+  "attemptedAt": "2026-12-27T04:39:10.757428+00:00",
   "lastSuccessAt": "2026-12-26T04:51:10.557192+00:00",
-  "status": "ok",
+  "status": "partial",
   "sources": [
     {
       "name": "东京都政府",
@@ -25,31 +25,31 @@
       "name": "韩国政府政策简报（光伏检索）",
       "url": "https://www.korea.kr/news/policyNewsList.do?srchWord=%ED%83%9C%EC%96%91%EA%B4%91",
       "state": "ok",
-      "matched": 6,
+      "matched": 5,
       "language": "ko",
       "sourceType": "government"
     },
     {
       "name": "台湾经济部",
       "url": "https://www.moea.gov.tw/Mns/populace/news/NewsRSSdetail.aspx?Kind=1",
-      "state": "ok",
-      "matched": 0,
+      "state": "error",
+      "error": "HTTPError",
       "language": "zh-Hant",
       "sourceType": "government"
     },
     {
       "name": "台湾经济部能源署",
       "url": "https://www.moeaea.gov.tw/ECW/populace/news/NewsRSSdetail.aspx?Kind=1",
-      "state": "ok",
-      "matched": 0,
+      "state": "error",
+      "error": "HTTPError",
       "language": "zh-Hant",
       "sourceType": "government"
     },
     {
       "name": "台湾能源署业务/补助公告",
       "url": "https://www.moeaea.gov.tw/ECW/populace/news/NewsRSSdetail.aspx?Kind=3",
-      "state": "ok",
-      "matched": 2,
+      "state": "error",
+      "error": "HTTPError",
       "language": "zh-Hant",
       "sourceType": "government"
     },
@@ -65,7 +65,7 @@
       "name": "韩国 Industry News",
       "url": "https://www.industrynews.co.kr/rss/allArticle.xml",
       "state": "ok",
-      "matched": 1,
+      "matched": 0,
       "language": "ko",
       "sourceType": "media"
     },
@@ -138,7 +138,7 @@
     {
       "id": "0ae00a1640e813099b096986",
       "market": "日本",
-      "title": "以协议形成和环境考虑构建的信任 宫城県的区域共生税和经营者的举措",
+      "title": "通过达成共识和环境考虑建立信任：考虑宫城县的地方共存税收和商业举措",
       "originalTitle": "合意形成と環境配慮で築く信頼 宮城県の地域共生税と事業者の取り組みから考える",
       "date": "2026-12-25",
       "publishedAt": "2026-12-25T03:00:15+00:00",
@@ -146,7 +146,7 @@
       "priority": "中",
       "source": "日本 SOLAR JOURNAL",
       "url": "https://solarjournal.jp/policy/68529/",
-      "summary": "主图:2025年8月可再生能源区共生促进税法规规定的非税认可的气仙沼市本吉町寺要害・深区太阳能发电业务完成图(照片提供EDPR JAPAN株式公司) <目> 1.",
+      "summary": "主图：2025年8月根据可再生能源地方共存促进税条例获得免税认证的气仙沼市本吉町寺城和深萩地区的太阳能发电项目竣工图（照片由EDPR JAPAN Co., Ltd.提供）<目录>1.",
       "originalSummary": "メイン画像：2025年8月に再生可能エネルギー地域共生促進税条例に定める非課税認定を受けた気仙沼市本吉町寺要害・深萩地区太陽光発電事業の完成イメージ図（写真提供 EDPR JAPAN株式会社） ＜目次＞ 1.",
       "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
       "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
@@ -164,14 +164,14 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-26T04:51:10.557192+00:00",
-      "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-26T04:55:50.940401+00:00"
+      "collectedAt": "2026-12-27T04:39:10.757428+00:00",
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-27T04:42:08.807832+00:00"
     },
     {
       "id": "2ac6bb724d669683f69573ec",
       "market": "韩国",
-      "title": "南方,公民和公共休假,太阳能发电利润",
+      "title": "全南光州市与市民分享公共闲置土地的太阳能发电收益",
       "originalTitle": "전남광주시, 시민과 공공 유휴부지 태양광 발전수익 나눈다",
       "date": "2026-12-24",
       "publishedAt": "2026-12-24T07:50:34+00:00",
@@ -179,7 +179,7 @@
       "priority": "中",
       "source": "韩国 Industry News",
       "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=92248",
-      "summary": "此前南光通合特别时期23日前KDN、前南发展工厂、前南技术公园和工作合同,利用公共休假区的太阳能发电利润与公民分享",
+      "summary": "[行业新闻记者 Jeong Han-kyo] 全罗南道光州统一特别市23日与韩国电力KDN、全南开发公司、全南科技园区签署了商业协议，与市民分享使用公共闲置土地的太阳能发电利润。",
       "originalSummary": "[인더스트리뉴스 정한교 기자] 전남광주통합특별시는 지난 23일 한전KDN, 전남개발공사, 전남테크노파크와 업무협약을 하고 공공 유휴부지를 활용한 태양광 발전수익을 시민과 나누는 사업에 나선다고 밝혔다.",
       "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
       "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
@@ -198,14 +198,14 @@
         {
           "label": "项目/合作/产品原文线索",
           "original": "전남광주시, 시민과 공공 유휴부지 태양광 발전수익 나눈다 [인더스트리뉴스 정한교 기자] 전남광주통합특별시는 지난 23일 한전KDN, 전남개발공사, 전남테크노파크와 업무협약을 하고 공공 유휴부지를 활용한 태양광 발전수익을 시민과 나누는 사업에 나선다고 밝혔다.。",
-          "chinese": "前南光주시,公民和公共休假区太阳能发电利润分开 [印德斯特里新闻正汉教记者] 前南光주联合特别时期上周23日前KDN,前南发展工厂,前南技术公园和工作协议"
+          "chinese": "全罗南道光州市与市民分享公共闲置土地的太阳能发电收益 [行业新闻记者 Jeong Han-kyo] 全南光州综合特别城与韩国电力 KDN、全南开发公团、全南科技园区 23 日签署了商业协议。"
         }
       ],
       "articleRead": true,
       "translationStatus": "translated",
       "collectedAt": "2026-12-26T04:51:10.557192+00:00",
-      "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-26T04:53:58.120229+00:00"
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-27T04:41:25.866940+00:00"
     },
     {
       "id": "82f03d503044f825d13b7183",
@@ -242,7 +242,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-26T04:51:10.557192+00:00",
+      "collectedAt": "2026-12-27T04:39:10.757428+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-24T05:08:27.090324+00:00"
     },
@@ -281,7 +281,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-26T04:51:10.557192+00:00",
+      "collectedAt": "2026-12-27T04:39:10.757428+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-24T05:08:33.148026+00:00"
     },
@@ -320,14 +320,14 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-26T04:51:10.557192+00:00",
+      "collectedAt": "2026-12-27T04:39:10.757428+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-24T05:08:39.208075+00:00"
     },
     {
       "id": "f0b968afdb4374306dfe85a4",
       "market": "日本",
-      "title": "高断热和太阳能电池板的我们的“哈洛基蒂和发现!‘燃料好家’更快乐和生态的每一天!”",
+      "title": "具有高隔热性和太阳能电池板的房子“与 Hello Kitty 一起发现！通过节能的房子让每一天都更快乐、更环保！”",
       "originalTitle": "高断熱＆太陽光パネルのあるおウチ 「ハローキティと発見！『燃費のいい家』でもっとハッピー＆エコな毎日に！」",
       "date": "2026-12-24",
       "publishedAt": "2026-12-23T15:00:00+00:00",
@@ -335,7 +335,7 @@
       "priority": "高",
       "source": "东京都政府",
       "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026122409",
-      "summary": "每次,我们与公司桑里奥的角色“哈洛基蒂”合作,制作了一段视频,让您有乐趣了解高热分解性能的住宅和太阳能电池板的住宅的好处。",
+      "summary": "我们与三丽鸥株式会社的卡通人物“Hello Kitty”合作制作了一个视频，让您可以享受了解具有高隔热性能和太阳能电池板的房屋的好处。",
       "originalSummary": "このたび、株式会社サンリオのキャラクター「ハローキティ」とコラボレーションし、断熱性能の高い住宅や太陽光発電パネルのある住宅のメリットについて楽しく知ることができる動画を制作しました。",
       "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
       "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
@@ -353,9 +353,9 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-26T04:51:10.557192+00:00",
-      "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-26T04:53:06.737512+00:00"
+      "collectedAt": "2026-12-27T04:39:10.757428+00:00",
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-27T04:41:14.593972+00:00"
     },
     {
       "id": "5c8edc33d0d5b8ac261c680a",
@@ -386,7 +386,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-26T04:51:10.557192+00:00",
+      "collectedAt": "2026-12-27T04:39:10.757428+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-24T05:08:44.401872+00:00"
     },
@@ -425,7 +425,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-26T04:51:10.557192+00:00",
+      "collectedAt": "2026-12-27T04:39:10.757428+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-24T05:08:48.939135+00:00"
     },
@@ -464,9 +464,9 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-26T04:51:10.557192+00:00",
+      "collectedAt": "2026-12-27T04:39:10.757428+00:00",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-26T04:54:26.077800+00:00"
+      "translatedAt": "2026-12-27T04:44:05.881924+00:00"
     },
     {
       "id": "4cce6b5a443fa2dd9e0c2210",
@@ -719,7 +719,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-26T04:51:10.557192+00:00",
+      "collectedAt": "2026-12-27T04:39:10.757428+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-24T05:08:46.915159+00:00"
     },
@@ -896,7 +896,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-26T04:51:10.557192+00:00",
+      "collectedAt": "2026-12-27T04:39:10.757428+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-24T05:08:51.824415+00:00"
     },
@@ -1008,7 +1008,7 @@
     {
       "id": "bba9ba4eaffb1f7063dacb37",
       "market": "韩国",
-      "title": "南东发展,国内最大的海南太阳能5819亿元 PF供应",
+      "title": "东南电力公司为韩国最大的海南太阳能发电厂采购 5,819 亿韩元的PF",
       "originalTitle": "남동발전, 국내 최대 해남 태양광에 5819억원 PF 조달",
       "date": "2026-12-21",
       "publishedAt": "2026-12-21T00:55:40+00:00",
@@ -1016,7 +1016,7 @@
       "priority": "中",
       "source": "韩国电气新闻",
       "url": "https://www.electimes.com/news/articleView.html?idxno=376327",
-      "summary": "400MW级太阳光...2028年准备目标 国民增长基金1000亿元支持...太阳光第一位伊希文南东发展主席(左五)上周18日在首尔我们银行总部举行的海南太阳光",
+      "summary": "400MW太阳能发电……目标2028年竣工，1000亿获得国家发展基金支持……第一座太阳能发电厂、东南电力首席执行官李贤彬（左五）18日在首尔友利银行总部开设了海南太阳能发电厂。",
       "originalSummary": "400MW급 태양광…2028년 준공 목표 국민성장펀드 1000억원 지원…태양광 최초 이현빈 남동발전 사장(왼쪽 다섯 번째)이 지난 18일 서울 우리은행 본점에서 열린 해남 태양광 발전사업 금융약정식에 참석해 관계자들과 기념촬영을 하고 있다.",
       "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
       "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
@@ -1035,19 +1035,19 @@
         {
           "label": "项目/合作/产品原文线索",
           "original": "남동발전, 국내 최대 해남 태양광에 5819억원 PF 조달",
-          "chinese": "南东发展,国内最大的海南太阳能5819亿元 PF供应"
+          "chinese": "东南电力公司为韩国最大的海南太阳能发电厂采购 5,819 亿韩元的PF"
         }
       ],
       "articleRead": true,
       "translationStatus": "translated",
       "collectedAt": "2026-12-21T04:18:51.342161+00:00",
-      "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-26T04:54:48.679315+00:00"
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-27T04:41:40.819567+00:00"
     },
     {
       "id": "18d408e4affde83197d38284",
       "market": "韩国",
-      "title": "南东发展,海南400MW太阳能金融承诺...国家增长基金吸引1000亿元",
+      "title": "东南电力、海南400MW太阳能发电融资协议...吸引1000亿韩元国家发展基金",
       "originalTitle": "남동발전, 해남 400MW 태양광 금융약정… 국민성장펀드 1000억원 유치",
       "date": "2026-12-21",
       "publishedAt": "2026-12-21T00:52:23+00:00",
@@ -1055,7 +1055,7 @@
       "priority": "中",
       "source": "韩国 Industry News",
       "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=91890",
-      "summary": "韩国南东发展签署了前南南推进的400MW级太阳能发电业务的财务承诺。",
+      "summary": "【行业新闻记者Lee Geon-oh】韩国东南电力签署了全罗南道海南400兆瓦太阳能发电项目的财务协议。",
       "originalSummary": "[인더스트리뉴스 이건오 기자] 한국남동발전이 전남 해남에서 추진하는 400MW급 태양광 발전사업의 금융약정을 체결했다.",
       "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
       "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
@@ -1074,13 +1074,13 @@
       "articleRead": true,
       "translationStatus": "translated",
       "collectedAt": "2026-12-21T04:18:51.342161+00:00",
-      "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-26T04:55:10.435304+00:00"
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-27T04:41:50.809187+00:00"
     },
     {
       "id": "b4bea0f9a9474d70b1d76f6a",
       "market": "韩国",
-      "title": "此前KDN,私营企业和研究小型企业成立... 太阳能微型转换器国化",
+      "title": "KEPCO KDN成立私营企业和研究所...太阳能微型逆变器的本地生产正式开始",
       "originalTitle": "한전KDN, 민간기업과 연구소기업 설립… 태양광 마이크로인버터 국산화 본격화",
       "date": "2026-12-21",
       "publishedAt": "2026-12-21T00:50:10+00:00",
@@ -1088,7 +1088,7 @@
       "priority": "中",
       "source": "韩国能源日报",
       "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=206364",
-      "summary": "此前KDN总部前景 [照片=前KDN提供] [能源日利 송병훈 记者] 能源ICT专业航空公司前KDN(主席 박상형)与民间企业共同出发,建立研究小型企业,并在公共",
+      "summary": "韩国电力KDN总部全景 [照片=韩国电力KDN提供] [能源日报记者宋秉勋] 韩国电力KDN（代表朴相亨）是一家专门从事能源ICT的公营企业，与一家私营企业共同投资设立研究所并提供公共服务。",
       "originalSummary": "한전KDN 본사 전경 [사진=한전KDN 제공] [에너지데일리 송병훈 기자] 에너지ICT 전문 공기업 한전KDN(사장 박상형)이 민간기업과 공동 출자해 연구소기업을 설립하고 공공 에너지 기술의 사업화와 태양광 핵심 기자재 국산화에 본격적으로 나선다.",
       "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
       "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
@@ -1107,19 +1107,19 @@
         {
           "label": "项目/合作/产品原文线索",
           "original": "이후 국내 태양광 발전사업자와 대규모 에너지 인프라 구축을 담당하는 EPC(설계·조달·시공) 기업을 대상으로 판로를 확대하고 글로벌 태양광 시장 진출도 모색한다는 구상이다.。",
-          "chinese": "从那以后,国内太阳能发电企业和负责大规模能源基础设施建设的EPC(设计、供应、工厂)企业将扩大面板,并寻求全球太阳能市场进展。"
+          "chinese": "该计划旨在将销售渠道扩大到国内太阳能发电公司和负责建设大型能源基础设施的EPC（工程、采购、施工）公司，并寻求进入全球太阳能发电市场。"
         }
       ],
       "articleRead": true,
       "translationStatus": "translated",
       "collectedAt": "2026-12-22T05:46:23.343512+00:00",
-      "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-26T04:55:41.751268+00:00"
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-27T04:42:03.986944+00:00"
     },
     {
       "id": "3d190bdb780bb7223e8b4c69",
       "market": "韩国",
-      "title": "南东发展,太阳能业务“国民增长基金”第一援助...国内最大的太阳能业务金融承诺",
+      "title": "韩国东南电力，首次获得“国家发展基金”对太阳能业务的支持……韩国最大的太阳能业务财务协议",
       "originalTitle": "남동발전, 태양광 사업 '국민성장펀드' 첫 지원… 국내 최대 태양광 사업 금융약정",
       "date": "2026-12-21",
       "publishedAt": "2026-12-21T00:17:31+00:00",
@@ -1127,7 +1127,7 @@
       "priority": "中",
       "source": "韩国能源日报",
       "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=206361",
-      "summary": "韩国南东发展吸引了国民增长基金的第一次太阳能发电业务投资,并成功完成了大型可再生能源项目的资金供应。",
+      "summary": "[照片=韩国东南电力提供] [能源日报记者宋秉勋]韩国东南电力吸引了国家成长基金对太阳能发电项目的首笔投资，成功完成了大型可再生能源项目的融资。",
       "originalSummary": "[사진=한국남동발전 제공] [에너지데일리 송병훈 기자] 한국남동발전이 국민성장펀드의 첫 태양광 발전사업 투자를 유치하며 대규모 재생에너지 프로젝트의 금융조달을 성공적으로 마무리했다.",
       "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
       "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
@@ -1146,14 +1146,14 @@
         {
           "label": "项目/合作/产品原文线索",
           "original": "업 '국민성장펀드' 첫 지원… 국내 최대 태양광 사업 금융약정 [사진=한국남동발전 제공] [에너지데일리 송병훈 기자] 한국남동발전이 국민성장펀드의 첫 태양광 발전사업 투자를 유치하며 대규모 재생에너지 프로젝트의 금융조달을 성공적으로 마무리했다.。",
-          "chinese": "韩国“人民增长基金”首次支持...国内最大的太阳能业务金融承诺 [图片=韩国南东发展提供] [能源日利 송병훈 记者] 韩国南东发展将吸引国民增长基金的第一批太阳能发展业务投资"
+          "chinese": "首次获得“国家成长基金”的支持……韩国最大的太阳能发电业务融资协议 [照片=韩国东南电力提供] [能源日报记者宋秉勋] 韩国东南电力首次吸引了国家成长基金的太阳能发电业务投资。"
         }
       ],
       "articleRead": true,
       "translationStatus": "translated",
       "collectedAt": "2026-12-21T04:18:51.342161+00:00",
-      "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-26T04:56:03.166184+00:00"
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-27T04:42:17.845418+00:00"
     },
     {
       "id": "ca43eff7830a11c3aad5b5e5",
@@ -1197,7 +1197,7 @@
     {
       "id": "ebe0e2439cae704b67688a5b",
       "market": "韩国",
-      "title": "满满,间隔管地116MW太阳能推进... 居民利润共享",
+      "title": "忠清南道在省内填海土地上推广116MW太阳能发电站……居民利润分享",
       "originalTitle": "충남도, 간척 도유지 116MW 태양광 추진… 주민수익 공유",
       "date": "2026-12-18",
       "publishedAt": "2026-12-18T08:26:46+00:00",
@@ -1205,7 +1205,7 @@
       "priority": "中",
       "source": "韩国 Industry News",
       "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=91851",
-      "summary": "满满多将推进在阿桑·加津中间管道建造116MW级太阳能发电单元。",
+      "summary": "[行业新闻记者Lee Geon-oh] 忠清南道正在推动在牙山和唐津的填海土地上建设116兆瓦太阳能发电综合设施。",
       "originalSummary": "[인더스트리뉴스 이건오 기자] 충남도가 아산·당진 간척 도유지에 116MW급 태양광 발전단지 조성을 추진한다.",
       "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
       "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
@@ -1224,13 +1224,13 @@
       "articleRead": true,
       "translationStatus": "translated",
       "collectedAt": "2026-12-20T03:53:30.816609+00:00",
-      "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-26T04:56:16.170216+00:00"
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-27T04:42:23.957042+00:00"
     },
     {
       "id": "18521a6f1135b1dd89edd1a3",
       "market": "韩国",
-      "title": "现代汽车集团,新千金太阳能200MW推进... AI数据中心RE100支持",
+      "title": "现代汽车集团推进200MW新万金太阳能发电……AI数据中心RE100支持",
       "originalTitle": "현대차그룹, 새만금 태양광 200MW 추진… AI 데이터센터 RE100 지원",
       "date": "2026-12-18",
       "publishedAt": "2026-12-18T07:39:22+00:00",
@@ -1238,7 +1238,7 @@
       "priority": "中",
       "source": "韩国 Industry News",
       "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=91838",
-      "summary": "现代汽车集团将在新千元建造200MW规模的太阳能发电设施,为人工智能(AI)数据中心等提供可再生能源。",
+      "summary": "[行业新闻记者Lee Geon-oh]现代汽车集团将在新万金建设一座200兆瓦的太阳能发电设施，并向人工智能（AI）数据中心提供可再生能源电力。",
       "originalSummary": "[인더스트리뉴스 이건오 기자] 현대차그룹이 새만금에 200MW 규모의 태양광 발전설비를 구축해 인공지능(AI) 데이터센터 등에 재생에너지 전력을 공급한다.",
       "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
       "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
@@ -1257,19 +1257,19 @@
         {
           "label": "项目/合作/产品原文线索",
           "original": "태양광 1단계 사업에는 3442억원을 투입하며, 후속 인허가를 거쳐 2027년 말 착공을 목표로 한다.。",
-          "chinese": "太阳能第一阶段业务将投入3442亿元,随后通过许可证,目的是到2027年底启动。"
+          "chinese": "太阳能发电项目一期将投资3442亿韩元，后续获得批准后计划于2027年底开工。"
         }
       ],
       "articleRead": true,
       "translationStatus": "translated",
       "collectedAt": "2026-12-20T03:53:30.816609+00:00",
-      "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-26T04:56:32.220083+00:00"
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-27T04:42:37.913575+00:00"
     },
     {
       "id": "a4fb5a3058c9faf2c215129a",
       "market": "韩国",
-      "title": "太阳能绿色联合会,商业驱动太阳能电站1487个",
+      "title": "阳光绿色合作社，商业运营1,487个太阳能发电厂",
       "originalTitle": "햇살그린협동조합, 상업운전 태양광발전소 1487개소",
       "date": "2026-12-18",
       "publishedAt": "2026-12-18T07:24:56+00:00",
@@ -1277,7 +1277,7 @@
       "priority": "中",
       "source": "韩国能源日报",
       "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=206339",
-      "summary": "太阳能绿色合作联盟的商业驱动太阳能发电站在一个月增加了60个新单位,记录了1487个单位。",
+      "summary": "【能源日报记者Gook-young Byun】阳光绿色合作社商业运营的太阳能发电厂一个月内增加了60个，达到1,487个。",
       "originalSummary": "[에너지데일리 변국영 기자 ] 햇살그린협동조합의 상업운전 태양광발전소가 한 달 새 60 개소 늘어 1487 개소를 기록했다 .",
       "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
       "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
@@ -1296,19 +1296,19 @@
         {
           "label": "项目/合作/产品原文线索",
           "original": "햇살그린협동조합, 상업운전 태양광발전소 1487개소",
-          "chinese": "太阳能绿色联合会,商业驱动太阳能电站1487个"
+          "chinese": "阳光绿色合作社，商业运营1,487个太阳能发电厂"
         }
       ],
       "articleRead": true,
       "translationStatus": "translated",
       "collectedAt": "2026-12-21T04:18:51.342161+00:00",
-      "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-26T04:56:40.792320+00:00"
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-27T04:42:43.176371+00:00"
     },
     {
       "id": "15c0a22e9e17e5ae5af30273",
       "market": "韩国",
-      "title": "“现代汽车集团,新万 AI 数据中心·太阳光业务将全面化”",
+      "title": "“现代汽车集团、新万金AI数据中心和太阳能业务正式启动”",
       "originalTitle": "“현대차그룹, 새만금 AI 데이터센터·태양광 사업 본격화 된다”",
       "date": "2026-12-18",
       "publishedAt": "2026-12-18T06:36:11+00:00",
@@ -1316,7 +1316,7 @@
       "priority": "中",
       "source": "韩国能源日报",
       "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=206333",
-      "summary": "图片 = 新万金发展局(能源日日利转国记者)现代汽车集团的新万金AI数据中心和太阳能业务进入了全面建设阶段。",
+      "summary": "照片=新万金开发机构[能源日报记者Gook-young Byun]现代汽车集团的新万金AI数据中心和太阳能发电项目已进入全面建设阶段。",
       "originalSummary": "사진 = 새만금개발청 [에너지데일리 변국영 기자 ] 현대차그룹의 새만금 AI 데이터센터 및 태양광 사업이 본격적인 건설 단계에 돌입했다 .",
       "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
       "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
@@ -1335,14 +1335,14 @@
         {
           "label": "项目/合作/产品原文线索",
           "original": "태양광 발전사업을 추진하는 SPC 인 RH1 단계 새만금태양광 ㈜ 는 AI DC 등에 RE100 이행 관련 재생에너지 전력을 공급하기 위해 3442 억원을 투자해 200MW 규모의 태양광 발전설비를 구축한다 .。",
-          "chinese": "推进太阳能发电业务的SPC,RH1阶段新千金太阳能(州)为AI DC等实施RE100相关可再生能源供应投资3442亿元,200MW规模"
+          "chinese": "RH1阶段新万金太阳能发电有限公司是一家推动太阳能发电业务的SPC，投资3,442亿韩元，向AI DC等提供与RE100实施相关的可再生能源电力，建设一座200兆瓦的发电厂。"
         }
       ],
       "articleRead": true,
       "translationStatus": "translated",
       "collectedAt": "2026-12-21T04:18:51.342161+00:00",
-      "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-26T04:56:51.612733+00:00"
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2026-12-27T04:42:49.294782+00:00"
     },
     {
       "id": "85c917c172544421c4d173ac",
@@ -1373,7 +1373,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-26T04:51:10.557192+00:00",
+      "collectedAt": "2026-12-27T04:39:10.757428+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-18T04:15:44.078631+00:00"
     },
@@ -1589,7 +1589,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-26T04:51:10.557192+00:00",
+      "collectedAt": "2026-12-27T04:39:10.757428+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-24T05:09:02.677756+00:00"
     },
@@ -1661,7 +1661,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-26T04:51:10.557192+00:00",
+      "collectedAt": "2026-12-27T04:39:10.757428+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-16T11:13:47.389227+00:00"
@@ -1701,7 +1701,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-26T04:51:10.557192+00:00",
+      "collectedAt": "2026-12-27T04:39:10.757428+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-16T11:13:55.165107+00:00"
@@ -2291,7 +2291,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-26T04:51:10.557192+00:00",
+      "collectedAt": "2026-12-27T04:39:10.757428+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-16T11:14:19.142865+00:00"
     },
@@ -2435,7 +2435,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-26T04:51:10.557192+00:00",
+      "collectedAt": "2026-12-27T04:39:10.757428+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-15T18:41:03.777253+00:00"
     },
@@ -2482,7 +2482,7 @@
       "collectedAt": "2026-12-17T04:52:53.904763+00:00",
       "datePrecision": "day",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-26T04:53:45.712544+00:00"
+      "translatedAt": "2026-12-27T04:43:38.358633+00:00"
     },
     {
       "id": "9ee69cdd5a217609a62c2f85",
@@ -2527,7 +2527,7 @@
       "collectedAt": "2026-12-18T04:13:10.840857+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-26T04:54:16.674799+00:00"
+      "translatedAt": "2026-12-27T04:43:56.340261+00:00"
     },
     {
       "id": "ae2331407c9055f1341b9a3a",
@@ -2961,7 +2961,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-26T04:51:10.557192+00:00",
+      "collectedAt": "2026-12-27T04:39:10.757428+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-11T13:58:15.078793+00:00"
     },
@@ -3183,10 +3183,10 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-26T04:51:10.557192+00:00",
+      "collectedAt": "2026-12-27T04:39:10.757428+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-26T04:53:16.909532+00:00"
+      "translatedAt": "2026-12-27T04:43:12.577355+00:00"
     },
     {
       "id": "616199ca48b4faa0269d61df",
@@ -3487,7 +3487,7 @@
       "collectedAt": "2026-12-10T13:20:17.192318+00:00",
       "datePrecision": "day",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-26T04:54:38.552970+00:00"
+      "translatedAt": "2026-12-27T04:44:17.846085+00:00"
     },
     {
       "id": "d0e067cf514a8beb0f08ba95",
@@ -3745,7 +3745,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-26T04:51:10.557192+00:00",
+      "collectedAt": "2026-12-27T04:39:10.757428+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-04T02:02:41.142841+00:00"
@@ -3788,7 +3788,7 @@
       "collectedAt": "2026-12-08T10:02:10.481182+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-26T04:55:05.162698+00:00"
+      "translatedAt": "2026-12-27T04:44:33.584374+00:00"
     },
     {
       "id": "581545910c474a3e90148a7e",
@@ -3821,7 +3821,7 @@
       "translationStatus": "translated",
       "collectedAt": "2026-12-04T02:00:32.969145+00:00",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-26T04:56:10.860026+00:00"
+      "translatedAt": "2026-12-27T04:44:56.441028+00:00"
     },
     {
       "id": "09272d4d6406fce5fa91226e",
@@ -4103,7 +4103,7 @@
       "translationStatus": "translated",
       "collectedAt": "2026-12-02T01:44:28.483816+00:00",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-26T04:57:05.068516+00:00"
+      "translatedAt": "2026-12-27T04:45:16.424586+00:00"
     },
     {
       "id": "e5b834b30da6b6df1d9c5e53",
@@ -4395,7 +4395,7 @@
       "evidence": [],
       "articleRead": false,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-26T04:51:10.557192+00:00",
+      "collectedAt": "2026-12-27T04:39:10.757428+00:00",
       "datePrecision": "day",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-02T01:46:47.954292+00:00"
@@ -5051,7 +5051,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-22T05:46:23.343512+00:00",
+      "collectedAt": "2026-12-27T04:39:10.757428+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-30T00:58:20.615570+00:00"
     },
@@ -5462,7 +5462,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-26T04:51:10.557192+00:00",
+      "collectedAt": "2026-12-27T04:39:10.757428+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-21T00:56:03.033951+00:00"
@@ -7383,7 +7383,7 @@
       "collectedAt": "2026-11-09T00:47:14.595159+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-26T04:55:27.039348+00:00"
+      "translatedAt": "2026-12-27T04:44:49.340884+00:00"
     },
     {
       "id": "01996e8c12d8548b3e10a1f6",
@@ -7486,7 +7486,7 @@
       "evidence": [],
       "articleRead": false,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-26T04:51:10.557192+00:00",
+      "collectedAt": "2026-12-27T04:39:10.757428+00:00",
       "datePrecision": "day",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-04T12:42:43.281521+00:00"
@@ -7994,7 +7994,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-22T05:46:23.343512+00:00",
+      "collectedAt": "2026-12-27T04:39:10.757428+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-07T00:46:47.799702+00:00"
     },
@@ -8020,7 +8020,7 @@
       "originalSummary": "South Korea’s Ministry of Climate, Energy and Environment (MCEE) has unveiled its KRW1,000 trillion (US$747 billion) Korean Green Transformation (K-GX) industrial strategy.",
       "translationStatus": "translated",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2026-12-26T04:57:11.327892+00:00"
+      "translatedAt": "2026-12-27T04:45:22.504045+00:00"
     },
     {
       "id": "ecd33be5da742c15ff9a7d34",
@@ -8164,7 +8164,7 @@
       "evidence": [],
       "articleRead": false,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-26T04:51:10.557192+00:00",
+      "collectedAt": "2026-12-27T04:39:10.757428+00:00",
       "datePrecision": "day",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-04T12:37:36.031964+00:00"
@@ -8198,7 +8198,7 @@
       "evidence": [],
       "articleRead": false,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-26T04:51:10.557192+00:00",
+      "collectedAt": "2026-12-27T04:39:10.757428+00:00",
       "datePrecision": "day",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-04T12:37:40.881409+00:00"
@@ -8389,7 +8389,7 @@
   ],
   "translation": {
     "status": "partial",
-    "at": "2026-12-26T04:52:52.617679+00:00",
+    "at": "2026-12-27T04:41:10.750770+00:00",
     "translatedThisRun": 21,
     "remaining": 2,
     "validationFailures": 2,
