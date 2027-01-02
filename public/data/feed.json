@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "mode": "live",
-  "attemptedAt": "2027-01-01T05:40:36.815680+00:00",
-  "lastSuccessAt": "2027-01-01T05:40:36.815680+00:00",
+  "attemptedAt": "2027-01-02T05:04:34.395838+00:00",
+  "lastSuccessAt": "2027-01-02T05:04:34.395838+00:00",
   "status": "ok",
   "sources": [
     {
@@ -121,7 +121,7 @@
       "name": "PV magazine（补充）",
       "url": "https://www.pv-magazine.com/feed/",
       "state": "ok",
-      "matched": 0,
+      "matched": 2,
       "language": "en",
       "sourceType": "media"
     },
@@ -135,6 +135,84 @@
     }
   ],
   "items": [
+    {
+      "id": "e8ff9e512caee74696cf0e40",
+      "market": "日本",
+      "title": "太阳能年鉴 2026：日本押注钙钛矿重塑太阳能产业",
+      "originalTitle": "Solar Yearbook 2026: Japan bets on perovskites to reshape its solar industry",
+      "date": "2027-01-01",
+      "publishedAt": "2027-01-01T15:00:00+00:00",
+      "topic": "竞争动态",
+      "priority": "中",
+      "source": "PV magazine（补充）",
+      "url": "https://www.pv-magazine.com/2027/01/01/solar-yearbook-2026-japan-bets-on-perovskites-to-reshape-its-solar-industry/",
+      "summary": "随着政策制定者和制造商越来越多地将注意力从传统的晶体硅光伏转向钙钛矿太阳能技术，日本太阳能行业将在 2026 年进入一个新阶段。",
+      "originalSummary": "Japan’s solar industry entered a new phase in 2026 as policymakers and manufacturers increasingly shifted their attention from conventional crystalline-silicon photovoltaics toward perovskite solar technology.",
+      "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
+      "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
+      "watch": "核对合作对象、MOU与正式合同的区别、项目容量、供货方和实际投运日期；产品发布另查功率、认证、质保与本地准入。",
+      "tech": "钙钛矿叠层",
+      "dataKind": "live",
+      "analysisKind": "evidence-cues",
+      "language": "en",
+      "sourceType": "media",
+      "jurisdiction": "地域适用性待复核",
+      "marketBasis": "正文明确提及市场",
+      "eventType": "项目签约/建设",
+      "policyDirection": "未判定",
+      "policyStage": "法规效力/执行阶段待核实",
+      "evidence": [
+        {
+          "label": "项目/合作/产品原文线索",
+          "original": "NEDO introduced design and construction guidelines covering flexible perovskite, chalcopyrite and thin crystalline-silicon solar cells.。",
+          "chinese": "NEDO推出了涵盖柔性钙钛矿、黄铜矿和薄晶硅太阳能电池的设计和施工指南。"
+        }
+      ],
+      "articleRead": true,
+      "translationStatus": "translated",
+      "collectedAt": "2027-01-02T05:04:34.395838+00:00",
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2027-01-02T05:06:50.915886+00:00"
+    },
+    {
+      "id": "bd4efbda8f5576fbf995b993",
+      "market": "韩国",
+      "title": "韩国投资者购买澳大利亚太阳能园区 220 MWh BESS",
+      "originalTitle": "South Korean investors buy into Australian solar park with 220 MWh BESS",
+      "date": "2027-01-01",
+      "publishedAt": "2027-01-01T07:45:00+00:00",
+      "topic": "竞争动态",
+      "priority": "中",
+      "source": "PV magazine（补充）",
+      "url": "https://www.pv-magazine.com/2027/01/01/south-korean-investors-buy-into-australian-solar-park-with-220-mwh-bess/",
+      "summary": "丹麦可再生能源开发商European Energy已将其位于澳大利亚维多利亚州Winton North太阳能和电池项目的部分股份出售给韩国海外基础设施和城市发展公司。",
+      "originalSummary": "Danish renewables developer European Energy has sold a share of its Winton North solar and battery project in Victoria, Australia, to Korea Overseas Infrastructure & Urban Development Corp.",
+      "importance": "该条目由原文关键词归类，不代表政策已生效或商业重要性已确认。",
+      "impact": "尚未生成经人工复核的晶科业务影响分析；请结合原文适用地区、项目阶段、产品认证及客户渠道评估。",
+      "watch": "核对合作对象、MOU与正式合同的区别、项目容量、供货方和实际投运日期；产品发布另查功率、认证、质保与本地准入。",
+      "tech": "未分类",
+      "dataKind": "live",
+      "analysisKind": "evidence-cues",
+      "language": "en",
+      "sourceType": "media",
+      "jurisdiction": "地域适用性待复核",
+      "marketBasis": "正文明确提及市场",
+      "eventType": "项目签约/建设",
+      "policyDirection": "未判定",
+      "policyStage": "法规效力/执行阶段待核实",
+      "evidence": [
+        {
+          "label": "项目/合作/产品原文线索",
+          "original": "The investors will co-fund the remaining construction of the project, which combines 130 MW of solar with a 100 MW/220 MWh battery energy storage system near Glenrowan in northern Victoria.。",
+          "chinese": "投资者将共同资助该项目的剩余建设，该项目将维多利亚州北部格伦罗旺附近的130兆瓦太阳能与100兆瓦/220兆瓦时电池储能系统结合起来。"
+        }
+      ],
+      "articleRead": true,
+      "translationStatus": "translated",
+      "collectedAt": "2027-01-02T05:04:34.395838+00:00",
+      "translationProvider": "Google 网页机译（未经人工校核）",
+      "translatedAt": "2027-01-02T05:06:42.147396+00:00"
+    },
     {
       "id": "cd45a90a2056ec737115de24",
       "market": "台湾",
@@ -164,7 +242,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2027-01-01T05:40:36.815680+00:00",
+      "collectedAt": "2027-01-02T05:04:34.395838+00:00",
       "translationProvider": "繁体转简体（保留原文）",
       "translatedAt": "2027-01-01T05:42:18.323523+00:00"
     },
@@ -608,7 +686,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2027-01-01T05:40:36.815680+00:00",
+      "collectedAt": "2027-01-02T05:04:34.395838+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-30T05:16:01.557889+00:00"
@@ -831,7 +909,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2027-01-01T05:40:36.815680+00:00",
+      "collectedAt": "2027-01-02T05:04:34.395838+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-27T04:42:08.807832+00:00"
     },
@@ -1133,7 +1211,7 @@
       "translationStatus": "translated",
       "collectedAt": "2026-12-27T04:39:10.757428+00:00",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2027-01-01T05:43:56.237418+00:00"
+      "translatedAt": "2027-01-02T05:07:47.770953+00:00"
     },
     {
       "id": "4cce6b5a443fa2dd9e0c2210",
@@ -1386,7 +1464,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2027-01-01T05:40:36.815680+00:00",
+      "collectedAt": "2027-01-02T05:04:34.395838+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-24T05:08:46.915159+00:00"
     },
@@ -1563,7 +1641,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2027-01-01T05:40:36.815680+00:00",
+      "collectedAt": "2027-01-02T05:04:34.395838+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-24T05:08:51.824415+00:00"
     },
@@ -2040,7 +2118,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2027-01-01T05:40:36.815680+00:00",
+      "collectedAt": "2027-01-02T05:04:34.395838+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-18T04:15:44.078631+00:00"
     },
@@ -2223,7 +2301,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-30T05:14:04.926809+00:00",
+      "collectedAt": "2027-01-02T05:04:34.395838+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-18T04:15:51.977609+00:00"
     },
@@ -2256,7 +2334,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2027-01-01T05:40:36.815680+00:00",
+      "collectedAt": "2027-01-02T05:04:34.395838+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-24T05:09:02.677756+00:00"
     },
@@ -2328,7 +2406,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2027-01-01T05:40:36.815680+00:00",
+      "collectedAt": "2027-01-02T05:04:34.395838+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-16T11:13:47.389227+00:00"
@@ -2368,7 +2446,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2027-01-01T05:40:36.815680+00:00",
+      "collectedAt": "2027-01-02T05:04:34.395838+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-16T11:13:55.165107+00:00"
@@ -2958,7 +3036,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2027-01-01T05:40:36.815680+00:00",
+      "collectedAt": "2027-01-02T05:04:34.395838+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-16T11:14:19.142865+00:00"
     },
@@ -3102,7 +3180,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2027-01-01T05:40:36.815680+00:00",
+      "collectedAt": "2027-01-02T05:04:34.395838+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-15T18:41:03.777253+00:00"
     },
@@ -3149,7 +3227,7 @@
       "collectedAt": "2026-12-17T04:52:53.904763+00:00",
       "datePrecision": "day",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2027-01-01T05:43:18.910215+00:00"
+      "translatedAt": "2027-01-02T05:07:16.413544+00:00"
     },
     {
       "id": "9ee69cdd5a217609a62c2f85",
@@ -3194,7 +3272,7 @@
       "collectedAt": "2026-12-18T04:13:10.840857+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2027-01-01T05:43:47.026758+00:00"
+      "translatedAt": "2027-01-02T05:07:34.111427+00:00"
     },
     {
       "id": "ae2331407c9055f1341b9a3a",
@@ -3628,7 +3706,7 @@
       "evidence": [],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2027-01-01T05:40:36.815680+00:00",
+      "collectedAt": "2027-01-02T05:04:34.395838+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-11T13:58:15.078793+00:00"
     },
@@ -3810,7 +3888,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2027-01-01T05:40:36.815680+00:00",
+      "collectedAt": "2027-01-02T05:04:34.395838+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-11T13:57:59.411290+00:00"
@@ -3850,10 +3928,10 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2027-01-01T05:40:36.815680+00:00",
+      "collectedAt": "2027-01-02T05:04:34.395838+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2027-01-01T05:43:28.721327+00:00"
+      "translatedAt": "2027-01-02T05:07:22.667736+00:00"
     },
     {
       "id": "616199ca48b4faa0269d61df",
@@ -4154,7 +4232,7 @@
       "collectedAt": "2026-12-10T13:20:17.192318+00:00",
       "datePrecision": "day",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2027-01-01T05:44:08.344255+00:00"
+      "translatedAt": "2027-01-02T05:07:42.073328+00:00"
     },
     {
       "id": "d0e067cf514a8beb0f08ba95",
@@ -4368,7 +4446,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2026-12-30T05:14:04.926809+00:00",
+      "collectedAt": "2027-01-02T05:04:34.395838+00:00",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-11T13:58:41.789639+00:00"
     },
@@ -4412,7 +4490,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2027-01-01T05:40:36.815680+00:00",
+      "collectedAt": "2027-01-02T05:04:34.395838+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-04T02:02:41.142841+00:00"
@@ -4455,7 +4533,7 @@
       "collectedAt": "2026-12-08T10:02:10.481182+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2027-01-01T05:44:30.418777+00:00"
+      "translatedAt": "2027-01-02T05:07:57.884565+00:00"
     },
     {
       "id": "581545910c474a3e90148a7e",
@@ -4488,7 +4566,7 @@
       "translationStatus": "translated",
       "collectedAt": "2026-12-04T02:00:32.969145+00:00",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2027-01-01T05:45:07.813383+00:00"
+      "translatedAt": "2027-01-02T05:08:24.980150+00:00"
     },
     {
       "id": "09272d4d6406fce5fa91226e",
@@ -4770,7 +4848,7 @@
       "translationStatus": "translated",
       "collectedAt": "2026-12-02T01:44:28.483816+00:00",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2027-01-01T05:44:37.902420+00:00"
+      "translatedAt": "2027-01-02T05:08:16.445122+00:00"
     },
     {
       "id": "e5b834b30da6b6df1d9c5e53",
@@ -5062,7 +5140,7 @@
       "evidence": [],
       "articleRead": false,
       "translationStatus": "translated",
-      "collectedAt": "2027-01-01T05:40:36.815680+00:00",
+      "collectedAt": "2027-01-02T05:04:34.395838+00:00",
       "datePrecision": "day",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-12-02T01:46:47.954292+00:00"
@@ -6129,7 +6207,7 @@
       ],
       "articleRead": true,
       "translationStatus": "translated",
-      "collectedAt": "2027-01-01T05:40:36.815680+00:00",
+      "collectedAt": "2027-01-02T05:04:34.395838+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-21T00:56:03.033951+00:00"
@@ -8050,7 +8128,7 @@
       "collectedAt": "2026-11-09T00:47:14.595159+00:00",
       "datePrecision": "timestamp",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2027-01-01T05:44:54.102244+00:00"
+      "translatedAt": "2027-01-02T05:08:11.738791+00:00"
     },
     {
       "id": "01996e8c12d8548b3e10a1f6",
@@ -8153,7 +8231,7 @@
       "evidence": [],
       "articleRead": false,
       "translationStatus": "translated",
-      "collectedAt": "2027-01-01T05:40:36.815680+00:00",
+      "collectedAt": "2027-01-02T05:04:34.395838+00:00",
       "datePrecision": "day",
       "translationProvider": "Google 网页机译（未经人工校核）",
       "translatedAt": "2026-11-04T12:42:43.281521+00:00"
@@ -8687,7 +8765,7 @@
       "originalSummary": "South Korea’s Ministry of Climate, Energy and Environment (MCEE) has unveiled its KRW1,000 trillion (US$747 billion) Korean Green Transformation (K-GX) industrial strategy.",
       "translationStatus": "translated",
       "translationProvider": "M2M100-418M 本地开源机译",
-      "translatedAt": "2027-01-01T05:45:00.394668+00:00"
+      "translatedAt": "2027-01-02T05:08:20.347419+00:00"
     },
     {
       "id": "ecd33be5da742c15ff9a7d34",
@@ -9056,8 +9134,8 @@
   ],
   "translation": {
     "status": "partial",
-    "at": "2027-01-01T05:42:18.323170+00:00",
-    "translatedThisRun": 11,
+    "at": "2027-01-02T05:06:38.020328+00:00",
+    "translatedThisRun": 12,
     "remaining": 2,
     "validationFailures": 2,
     "error": null,
